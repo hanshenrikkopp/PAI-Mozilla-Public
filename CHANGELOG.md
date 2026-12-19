@@ -11,6 +11,7 @@
 - Draft user-interface requirements U1–U16 for PAI Connect, tied to goals C1–C5 and accessibility standards.
 - Review LR-003 of existing technologies and solutions from neighbouring fields, with a source verification status file.
 - Protocol P-007 (signed capsule as a QR code, test T1 software part), Base45 (RFC 9285) and run 1 with 15,360 decode attempts: all messages fit in QR version 5–10 at level M, no setting met the pre-registered robustness rule, and there were 0 false verifications.
+- Protocol P-008 (signed capsule as data over sound through broadcast audio coding, test T2), with amendment 1 and run 1 of 4,320 decode attempts: single-frame messages survive MP2 and AAC at broadcast bit rates, the two-frame authority bundle is fragile, and there were 0 false verifications.
 
 ## 0.3 (19 December 2026)
 - Open licences: Apache-2.0 for code, CC BY 4.0 for documentation.

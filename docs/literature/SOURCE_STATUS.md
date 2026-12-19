@@ -12,6 +12,7 @@ Statuses:
 | Source | Status |
 |---|---|
 | OpenAlex API | reachable |
+| OpenAlex connector (claude.ai) | connected by the project lead on 19 Dec 2026 at 19:31 UTC; to be used as the primary tool for literature search, citation look-ups and reference checks in later reviews (decision of the project lead) |
 | Crossref API | verified (used for DOI checks) |
 | Europe PMC REST API | reachable |
 | NCBI E-utilities | reachable |
