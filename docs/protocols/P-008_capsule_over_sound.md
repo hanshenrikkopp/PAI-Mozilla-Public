@@ -86,4 +86,19 @@ All attempts are reported.
 - **The broadcaster side is not covered.** Whether a broadcaster would air such tones, and how listeners would react to them, is not tested. These are organisational and user questions.
 
 ## Amendments
-None.
+
+### Amendment 1, 19 December 2026, before the grid was run
+The checks of §5 were run with the new code, and check 1 failed. No grid result had been seen.
+
+**What was found:**
+- With the Normal protocol, ggwave does not decode the first half of M3 (103 bytes), even from clean audio with no codec and no noise. The second half decodes.
+- With 60 random payloads for each of five sizes (60–140 bytes), Normal failed on clean audio for 0–4 of 60 payloads. Fast and Fastest failed for none.
+- This is a property of the modem for certain payloads. It is not a fault in the test harness.
+- In the same investigation, the first half of M3 also failed with Fast when its sound began at the very first sample of the recording. A real receiver never starts in step with the sender.
+
+**Changes:**
+1. Each transmission now begins with 0.5 s of silence (pre-roll) from the sender, before the random 0–0.5 s of §2.4.
+2. Check 1 now requires a verified read on clean audio for every message and protocol **except M3 with Normal**. For that pair, it requires that the failure is reproduced.
+3. The grid is run as registered, including M3 with Normal. Its result is reported as it comes out.
+
+The rules in §4 are unchanged.

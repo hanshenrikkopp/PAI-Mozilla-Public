@@ -1,0 +1,6 @@
+# Pinned for protocol P-008 (docs/protocols/P-008_capsule_over_sound.md).
+# Licences checked in each project's own repository on 19 December 2026.
+# The messages are built by connect/qr/qr_experiment.py, so P-007's libraries are needed too.
+-r ../qr/requirements-p007.txt
+ggwave==0.4.3       # MIT, sound modem
+# ffmpeg (system tool, LGPL/GPL) is also needed; run 1 used ffmpeg 6.1.1 from Ubuntu.
