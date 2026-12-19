@@ -95,6 +95,12 @@ Status labels: **[done]** carried out and verified as stated; **[planned]** deci
   - CER-loven § 6, beredskabsloven § 28 and the GDPR assessment: from LexBot, not yet checked on Retsinformation.
   - Costs: not estimated.
 - **[done]** Draft decision paper (Danish) for politicians and authorities on citizens' crisis communication: [policy/BESLUTNINGSOPLAEG_KRISEKOMMUNIKATION.md](policy/BESLUTNINGSOPLAEG_KRISEKOMMUNIKATION.md). It separates current law, what can be permitted today, and proposed changes (F1–F6). Sources were read on 19 December. A legal review is still needed before the paper is sent anywhere.
+- **[registered]** Protocol [P-007](protocols/P-007_capsule_as_qr.md): the signed capsule as a QR code (test T1 from LR-002, software part). It measures QR size for four PAI messages with binary and Base45 encoding, and verified-read rates under blur, noise, occlusion and low resolution at four error-correction levels (15,360 decode attempts with zxing-cpp). Registered before any code was written. The bench part with real phones comes later.
+- **[done]** P-007 run 1 ([evidence](../evidence/sim/P-007/2026-12-19_run1/README.md)), with code frozen in `ecc8205` and 15,360 decode attempts.
+  - All PAI messages fit in QR version 5–10 at level M, which is 22.5–32.5 mm wide printed at 0.5 mm per module. Binary and Base45 gave the same size.
+  - No setting met the pre-registered robustness rule. Noise at σ = 80 per pixel defeated every setting, and 4–8 % occlusion fell below 95 %.
+  - **0 false verifications.** Damaged symbols were read exactly or not at all.
+  - The damage levels were not calibrated. The bench test with phones is needed.
 
 ## Known limitations of the work recorded above
 - All test sets and the rules baseline were written by the same party (the project lead working with an AI assistant). No set is independent.
