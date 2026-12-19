@@ -16,6 +16,8 @@ The system must be usable by people with no technical knowledge (plug and play).
 | C4 | Simple two-way communication | A reply or acknowledgement can travel back along any available path; replies are never shown as "delivered" without an end-to-end receipt | Simulation (existing simulator already separates these states) |
 | C5 | Receive messages from authorities and from health personnel and know they are genuine | Every such message is shown as *verified*, *not verifiable* or *rejected*; forged, altered, replayed and expired messages are never shown as verified | Simulation with test vectors |
 
+User-interface requirements tied to C1–C5 are drafted in [UI_REQUIREMENTS.md](UI_REQUIREMENTS.md).
+
 ## 2. Architecture in layers
 
 1. **Local entry.** People use what they already have: phone, tablet, PC. In a home or block, the existing router can carry local Wi-Fi traffic **in its normal, unchanged role**. Any router change is a later, separate step that needs the owner's consent, is reversible and documented, and never involves exploits or bypassing restrictions (see [LAYER_MODEL.md](../LAYER_MODEL.md)).

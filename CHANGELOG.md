@@ -8,6 +8,7 @@
 - Protocol P-005 (selective relays and a separate business channel), run 1 with 6,120 runs; selective relaying met the pre-registered design goal in 7 of 24 combinations, all at SF7.
 - Literature review LR-001 (registered protocol and review) on crisis communication without networks, LoRa capacity, relaying, authenticated alerts, post-quantum options and older adults.
 - Mapping LR-002 (registered protocol and mapping) of communication pathways without internet or mobile networks, with a recommended combination and next tests.
+- Draft user-interface requirements U1–U16 for PAI Connect, tied to goals C1–C5 and accessibility standards.
 
 ## 0.3 (19 December 2026)
 - Open licences: Apache-2.0 for code, CC BY 4.0 for documentation.
