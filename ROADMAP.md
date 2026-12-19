@@ -8,7 +8,9 @@ This roadmap follows the milestones proposed in our Mozilla Fellowship letter of
 - [x] Continuous integration on Linux, macOS and Windows
 - [x] Publish the communication simulator (versions 0.1–0.3, 55 tests)
 - [ ] Public threat model for the demonstrator
-- [ ] Small offline AI demonstrator on synthetic notices, with an honest evaluation script
+- [x] Offline notice assistant: rules baseline, optional local-model backend and evaluation on synthetic notices
+- [ ] Evaluate one or more local language models against the rules baseline
+- [ ] Held-out notice set written by other people, ideally with intended users
 
 ## Q1: June–August 2027
 Needs assessment and participatory design with citizens, vulnerable groups and enterprises. Research methods, technical requirements, security principles and evaluation criteria.
