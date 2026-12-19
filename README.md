@@ -51,6 +51,9 @@ We report negative and blocked results alongside passing ones. Passing tests sho
 - [docs/LAYER_MODEL.md](docs/LAYER_MODEL.md): people-first layered research model
 - [docs/RELATED_WORK.md](docs/RELATED_WORK.md): existing work PAI builds on and compares against
 - [docs/THREAT_MODEL.md](docs/THREAT_MODEL.md): what the preview protects against, and what it does not
+- [docs/RESEARCH_LOG.md](docs/RESEARCH_LOG.md): dated record of what was done and where the evidence is
+- [docs/protocols/](docs/protocols/): pre-registered evaluation protocols
+- [docs/DATA_STATEMENT.md](docs/DATA_STATEMENT.md) and [docs/AI_USE.md](docs/AI_USE.md): data and AI-use statements
 - [ROADMAP.md](ROADMAP.md): planned work by quarter
 - [CHANGELOG.md](CHANGELOG.md): what changed, version by version
 - [demo/](demo/): synthetic demonstrator and tests
@@ -70,4 +73,4 @@ Source code is licensed under the [Apache License 2.0](LICENSE). Documentation, 
 
 ## Status and provenance
 
-PAI is led by Hans-Henrik Julius Kopp as an independent research and development initiative. It has no external funding and no formal partnerships at this time. AI-assisted development and editing tools are used under the initiative's direction. All reported tests are internal and have not been independently peer reviewed.
+PAI is led by Hans-Henrik Julius Kopp as an independent research and development initiative. It has no external funding and no formal partnerships at this time. AI-assisted development and editing tools are used under the initiative's direction; see [docs/AI_USE.md](docs/AI_USE.md). All reported tests are internal and have not been independently peer reviewed.
