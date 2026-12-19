@@ -87,4 +87,11 @@ The simulator's code is frozen at a commit, recorded in the research log, before
   - the trust simulation for authority messages (S3).
 
 ## Amendments
-None.
+
+### Amendment 1, 19 December 2026, before any simulator code or result existed
+The datasheet check in section 3 has been done. The source is the Semtech SX1276/77/78/79 datasheet, Rev. 7 (May 2020), read from a copy hosted by SparkFun (cdn.sparkfun.com/assets/7/7/3/2/2/SX1276_Datasheet.pdf), not from semtech.com.
+
+- **SNR limits.** Table 14, "LoRa Demodulator SNR", gives −7.5, −10, −12.5, −15, −17.5 and −20 dB for SF7 to SF12. These match section 3.
+- **Sensitivity.** The datasheet's measured sensitivity, RFS_L125_HF for band 1 at 125 kHz, is −123, −126, −129, −132, −133 and −136 dBm for SF7 to SF12. This differs from the formula in section 3 by 0.5 to 1.5 dB. The formula gives −124.5, −127, −129.5, −132, −134.5 and −137 dBm.
+
+As section 3 requires, the simulation therefore uses the datasheet values. For the spreading factors in the grid these are −123 dBm (SF7), −129 dBm (SF9) and −136 dBm (SF12).
