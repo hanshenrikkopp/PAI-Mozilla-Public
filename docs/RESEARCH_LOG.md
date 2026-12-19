@@ -81,6 +81,14 @@ Status labels: **[done]** carried out and verified as stated; **[planned]** deci
 - **[lesson]** Retsinformation's PDF addresses (`/eli/lta/<year>/<no>/pdf`) can be read by the fetch tool, although the HTML pages cannot. Earlier notes that legal texts were unreachable should be revisited.
 - **[done]** Draft [UI requirements](connect/UI_REQUIREMENTS.md) U1–U16, tied to C1–C5, WCAG 2.2, EN 301 549, the easy-to-read rules and the register's accessibility section. The design direction comes from eight AI-generated concept images that the project lead shared. They are recorded as illustrations only, not as evidence of user testing. No requirement has been tested with users.
 - **[decision]** Project name fixed by the project lead on 19 December 2026: PAI stands for *Personal Accessibility Initiative*. The repository already used this name throughout; the Danish summary and the reviewer tour now spell it out. Internal material that says "Personal AI" (the source register and the concept images; other internal files not checked) is outside this repository and is to be corrected by the project lead.
+- **[done]** Protocol [LR-003](literature/LR-003_protocol.md) registered (commit 6c63829) before the searches, at the project lead's request for a broad, cross-disciplinary search for existing solutions.
+- **[done]** [LR-003 review](literature/LR-003_solutions.md): 20 technologies from the register (licence, maturity, older-user suitability, what to reuse, contradictions) and 11 solutions from neighbouring fields. Main lessons:
+  - Berlin's Katastrophenschutz-Leuchttürme already tested a two-level help-point model in which citizens use a local Wi-Fi page in any browser.
+  - Ukraine's Points of Invincibility show that a help point needs two monitored backhauls.
+  - The Protective Action Decision Model supports showing confirmation from several sources.
+  - Meshtastic trusts the first key it sees and accepts unsigned packets by default, so PAI must verify capsules itself.
+  - Apple's Multipeer Connectivity stops in the background.
+- **[done]** Research APIs tested: OpenAlex, Crossref, Europe PMC, E-utilities, arXiv and GitHub search work; eleven others are blocked by the environment's network policy, and two need keys. Link status is recorded in [SOURCE_STATUS.md](literature/SOURCE_STATUS.md).
 - **[done]** Draft [ENTERPRISE_LAYER.md](connect/ENTERPRISE_LAYER.md) written. It covers what businesses would contribute and what they would get, and how NIS2 Art. 21(2)(c) and (j), the Danish NIS 2-loven and CER-loven, and beredskabsloven § 28 relate to business relay stations. Source status per rule:
   - NIS2 wording: read in a reproduction of the Official Journal.
   - NIS 2-loven: title and number only.
