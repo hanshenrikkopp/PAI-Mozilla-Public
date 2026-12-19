@@ -27,6 +27,9 @@ There are three distinct router roles, and test reports must keep them apart: (a
 
 ## 3. Physical and legal limits (Denmark)
 
+**Correction, 19 December 2026.** The Danish orders cited in this section, BEK nr. 941 af 18/06/2025 (radio interfaces) and BEK nr. 939 af 18/06/2025 (licence-free use and amateur radio), are now marked historical on Retsinformation. The licence-free order was replaced by BEK nr. 1423/2025 and then by BEK nr. 499 af 29/05/2026 (in force 1 July 2026), which was later amended by BEK nr. 1035 af 23/11/2026 (not yet read). The figures below must be re-checked against the orders in force before any physical test. The 869.40–869.65 MHz band was not found in any of the Danish orders read so far.
+
+
 | Technology | Legal limit in Denmark | Practical consequence | Source |
 |---|---|---|---|
 | Wi-Fi 2.4 GHz (routers) | 100 mW e.i.r.p. | Typically tens to a few hundred metres; raising power or using other antennas beyond the limit is not lawful | Bekendtgørelse om radiogrænseflader, BEK nr. 941 af 18/06/2025, bilag 14 |
@@ -133,6 +136,45 @@ The vendor prefix gives the manufacturer, not the model. Recognition is then mat
 
 **Other routes in the internal notes that need checking.** Data carried as tones over PMR446 or CB voice radios (from the masterplan) is attractive for accessibility. The rules for data on these voice bands are not yet checked, and must be checked before any test.
 
+## 3c. Shortwave (HF): reaching far with little power
+
+The project lead's reference point: during the Second World War, a hidden transmitter with a few metres of wire as an antenna could reach London. That worked because of the **frequency and how it propagates**, not because of high power. Shortwave signals (3–30 MHz) are reflected by the ionosphere. On low HF frequencies (around 3.5–7 MHz), signals sent almost straight up come down again within a few hundred kilometres. This near-vertical incidence skywave (NVIS) could in principle cover all of Denmark from one station. On higher frequencies, single hops reach thousands of kilometres. Propagation changes with time of day, season and the solar cycle, so it can be predicted statistically but never guaranteed.
+
+**Modern technology helps a lot.** Narrow-band digital modes decode signals far below the noise:
+
+| Mode | Payload | Duration | Decodes down to | Source |
+|---|---|---|---|---|
+| FT8 | 77 bits | 12.64 s | about −20 to −21 dB SNR in 2,500 Hz | Wikipedia "FT8"; WSJT-X user guide |
+| WSPR | Call sign, locator, power | about 2 min | about −31 dB SNR in 2,500 Hz | WSJT-X user guide 2.7.0 |
+
+WSJT-X, which implements both, is free software under the GNU GPL v3. A status code such as *I am OK* plus a short identifier fits in one 77-bit FT8 frame. A 64-byte Ed25519 signature (512 bits) does not fit: it needs about seven frames, roughly 1.5 minutes.
+
+**What the law allows in Denmark (checked 19 December 2026; legal clarification still needed):**
+- **There is no licence-free HF band suitable for data, apart from CB.** CB radio (26.960–27.410 MHz) is licence-free. The harmonised European limits are 4 W for FM/AM and 12 W PEP for SSB (ECC/DEC/(11)03). The decision notes that "some administrations" allow data, and the Danish order does not say whether data is allowed. CB mostly reaches tens of kilometres, with long-distance openings at some times.
+- **Amateur radio needs a certificate** (category A, B or D). On 3.5 and 7 MHz, category A may use up to 1,000 W PEP and category B 100 W. Content is limited to amateur-radio matters and remarks of a personal nature. Transmissions must be in clear language or use publicly available protocols, and must not be encrypted (Danish order, bilag 4, item 3.3; ITU RR 25.2A).
+- **Open questions** that need a written answer from Digitaliseringsstyrelsen before any test:
+  - Is relaying status messages for other citizens (third-party traffic) allowed? The order does not address it.
+  - Is there a Danish operating rule for emergency traffic? It appears only as an exam subject.
+  - Is a publicly documented digital *signature* compatible with the rules? A signature does not hide the meaning, but this needs confirmation.
+- **A licensed authority network** (for example emergency services under their own frequency licence) is not bound by the amateur rules. PAI could design the message format for such a network.
+
+**What this means for PAI.**
+- A plug-and-play HF device for every citizen is **not realistic**. It needs a licence, a proper antenna and skill, and HF bands are shared and unprotected.
+- HF is realistic as a **regional backbone between help points**, operated by licensed volunteers or authorities, carrying short, open, signed (not encrypted) status bulletins. An example is "Help point Rudersdal: 214 *OK*, 12 *help wanted*". Personal health details would stay off the air.
+
+**What can be measured and simulated without transmitting:**
+- *Prediction:* ITU-R Recommendation P.533 describes the standard HF prediction method. Open implementations of it (for example VOACAP or ITU-HFBC) are to be identified, and their licences checked.
+- *Real propagation data:* the public WSPRnet database records millions of reports of who heard whom, on which band and at what time. Reports from Danish and nearby stations can show, hour by hour, how often paths within Denmark actually worked. This is passive use of open data and needs no transmitter.
+- *Message design:* the frame count and airtime for preset messages, with and without signatures, can be calculated exactly.
+
+**What cannot be promised:** coverage at a given hour, delivery time, or availability during a severe geomagnetic storm, which can black out HF.
+
+**Recommendation.** HF should be a separate, smaller research track ("HF bridge"), next to the local network. It is not a replacement. It requires:
+1. written legal clarification;
+2. a partnership with licensed radio amateurs or an authority;
+3. a WSPRnet data study and propagation simulation first;
+4. physical tests only by licensed operators, after approval.
+
 ## 4. Message size and airtime
 
 Common LoRa radio chips (Semtech SX127x/SX126x family) carry at most 255 bytes per packet. Airtime per packet, computed with the formula in Semtech application note AN1200.13 (125 kHz bandwidth, coding rate 4/5, 8 preamble symbols, explicit header, CRC on). These are **calculations, not measurements**:
@@ -228,6 +270,11 @@ All tests follow the project's standards: protocols registered before results ar
 - Radio horizon and Fresnel-zone figures: standard formulas (4/3 earth radius; first Fresnel zone), calculated by the authors.
 - TU Darmstadt, Telekooperation, CityMesh project page: https://www.informatik.tu-darmstadt.de/telekooperation/research_tk/completed_projects_tk/citymesh/index.en.jsp (publications listed there not yet read).
 - Internal (not public): PAI Ultimate Masterplan V2.1 candidate (9 December 2026), router ladder, model recognition and Danish ISP router list; PAI Research Inventory V0.27 (12 December 2026), component register (OpenWrt, mesh11sd, batman-adv).
+- BEK nr. 499 af 29/05/2026, Bekendtgørelse om anvendelse af radiofrekvenser uden tilladelse samt om amatørradioprøver og kaldesignaler m.v., bilag 4 (amateur radio) and bilag 5 (CB): https://www.retsinformation.dk/api/pdf/256437 (marked historical when read; amended by BEK nr. 1035 af 23/11/2026, not yet read).
+- ECC/DEC/(11)03 on Citizens' Band radio: https://docdb.cept.org/download/2672
+- WSJT-X user guide 2.7.0 (GPL v3; WSPR −31 dB, FT8 about −20 dB in 2,500 Hz): https://wsjt.sourceforge.io/wsjtx-doc/wsjtx-main-2.7.0.pdf
+- FT8 (77-bit messages, 12.64 s transmissions): https://en.wikipedia.org/wiki/FT8 (secondary source; primary: Franke, Somerville and Taylor, QEX 2020, not yet read).
+- LexBot query 19 December 2026 on amateur third-party traffic, signatures, CB data and 869 MHz: low source certainty, recommends written clarification from Digitaliseringsstyrelsen. AI answers are not legal sources.
 - RFC 9964, ML-DSA for JOSE and COSE (key and signature sizes, table 1): https://datatracker.ietf.org/doc/html/rfc9964
 - RFC 8032, Edwards-Curve Digital Signature Algorithm (Ed25519, 64-byte signatures).
 - draft-sharma-oepb-01, Offline Emergency Peer-to-Peer Broadcast Protocol (Internet-Draft, work in progress).
