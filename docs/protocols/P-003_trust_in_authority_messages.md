@@ -80,4 +80,18 @@ The three results are *verified*, *not verifiable* and *rejected*. All non-genui
 - Post-quantum signatures are not tested. Certificates distributed before a crisis could carry larger post-quantum signatures, but messages on air cannot (CONCEPT.md section 4).
 
 ## Amendments
-None.
+
+### Amendment 1, 19 December 2026, before any code for this protocol existed
+While designing the verifier, two expected results in the table of section 2.2 turned out to depend on which byte is altered:
+
+- **M3.** Altering the sender key ID makes the message unattributable (*not verifiable*). Altering the version or kind makes it malformed.
+- **M4.** Altering the issuer or the subject key in a certificate makes the certificate unattributable (*not verifiable*).
+
+For M3 and M4, the correct result is therefore **"not verified"**, which means either *rejected* or *not verifiable*. The byte stays a random position, so the test is not limited to positions that give *rejected*.
+
+Three further rules are fixed here:
+- A device may hold several certificates for the same key. It shows a message as *verified* if at least one certificate validates it.
+- In the generated corpus, the manipulated certificates (M2, M4, M7, M8, M11, M12) are the only certificates for their subject key.
+- Each manipulated message is checked on a fresh device. For M5, the device first receives the original message and then the replay. The genuine messages are checked in order on one device.
+
+The primary outcome is unchanged.
