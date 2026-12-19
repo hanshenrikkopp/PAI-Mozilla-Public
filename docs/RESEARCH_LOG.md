@@ -94,6 +94,7 @@ Status labels: **[done]** carried out and verified as stated; **[planned]** deci
   - NIS 2-loven: title and number only.
   - CER-loven § 6, beredskabsloven § 28 and the GDPR assessment: from LexBot, not yet checked on Retsinformation.
   - Costs: not estimated.
+- **[done]** Draft decision paper (Danish) for politicians and authorities on citizens' crisis communication: [policy/BESLUTNINGSOPLAEG_KRISEKOMMUNIKATION.md](policy/BESLUTNINGSOPLAEG_KRISEKOMMUNIKATION.md). It separates current law, what can be permitted today, and proposed changes (F1–F6). Sources were read on 19 December. A legal review is still needed before the paper is sent anywhere.
 
 ## Known limitations of the work recorded above
 - All test sets and the rules baseline were written by the same party (the project lead working with an AI assistant). No set is independent.
