@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- PAI Connect step S1: compact signed capsule format version 1 (`connect/capsule/`), reference primitives in plain Python checked against published test vectors and pyca/cryptography, 26 tests, capsule test vectors, and a CI step.
+
 ## 0.3 (19 December 2026)
 - Open licences: Apache-2.0 for code, CC BY 4.0 for documentation.
 - Communication simulator versions 0.1–0.3 published (55 tests), with a script that reproduces the recorded results exactly; checked in CI on Linux, macOS and Windows.

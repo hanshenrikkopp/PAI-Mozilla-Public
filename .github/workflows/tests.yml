@@ -30,6 +30,13 @@ jobs:
           python -m unittest discover -s assistant -v
           python assistant/evaluate.py
           python assistant/evaluate.py --set challenge
+      - name: PAI Connect capsule tests (standard library only)
+        run: python -m unittest discover -s connect/capsule -v
+      - name: PAI Connect capsule cross-check against pyca/cryptography
+        if: matrix.os == 'ubuntu-latest' && matrix.python-version == '3.13'
+        run: |
+          python -m pip install "cryptography==51.0.1"
+          python -m unittest discover -s connect/capsule -v
       - name: Reproduce simulator results (55 tests)
         run: python tools/reproduce_simulator.py
       - name: Check published hashes

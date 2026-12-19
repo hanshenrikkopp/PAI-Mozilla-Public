@@ -187,7 +187,7 @@ Common LoRa radio chips (Semtech SX127x/SX126x family) carry at most 255 bytes p
 
 A higher spreading factor (SF) reaches further but uses much more airtime.
 
-### Draft compact capsule (for discussion, not implemented)
+### Draft compact capsule (for discussion; now specified in [connect/capsule](../../connect/capsule/README.md), where the encrypted size is 133 bytes because the nonce is derived instead of sent)
 
 | Field | Bytes | Purpose |
 |---|---|---|
@@ -242,7 +242,7 @@ All tests follow the project's standards: protocols registered before results ar
 
 | Step | What | Status |
 |---|---|---|
-| S1 | Compact capsule format with test vectors: size, signature, encryption, tamper, replay and expiry tests | Planned |
+| S1 | Compact capsule format with test vectors: size, signature, encryption, tamper, replay and expiry tests | Draft implemented in [connect/capsule](../../connect/capsule/README.md), 26 tests |
 | S2 | Pre-registered protocol P-002: simulated radio channel with airtime and duty-cycle limits, collisions and path loss (parameters varied, not assumed), comparing direct links, flooding and store-and-forward | Planned |
 | S3 | Trust simulation for C5 with forged, altered, replayed, expired and revoked messages | Planned |
 | S4 | Physical step G3: two computers on an isolated local network the project lead owns, no internet | Needs the project lead's approval |
