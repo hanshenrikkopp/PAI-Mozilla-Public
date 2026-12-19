@@ -25,3 +25,17 @@ These choices were made before the grid was run and are recorded here so a reade
 
 ## Development note
 During development, one smoke run of eight configurations (seed 1, D1, n = 3.5, P1, SF7 and SF12, all four strategies) was looked at to find defects, before this code was frozen. The research log records this. No protocol parameter was changed because of it. The smoke run found one defect: transmissions still held by the duty cycle at the end were not counted. That defect is fixed.
+
+## Business relay stations (protocol P-004)
+`relay_sim.py` extends the P-002 model without changing it. It adds K business nodes that may have an extra link gain G, with four matched scenarios from hypothesis R4:
+- **A:** citizens only.
+- **B:** businesses only.
+- **C:** both, but isolated from each other.
+- **D:** businesses forward citizen capsules and receipts once.
+
+`test_relay_sim.py` holds the checks in P-004 §5. One of them checks that scenario A reproduces the published P-002 runs. `run_p004.py` runs the 4,680-run grid.
+
+The protocol leaves some choices open. The code makes these:
+- Business nodes are placed after the households, with the same random generator. Household placement and shadowing between households are therefore identical across scenarios for a given seed.
+- In scenario B the households are placed but stay silent.
+- Unreachable households are counted over households only. In D, business nodes may be on the path; in A–C they may not.
