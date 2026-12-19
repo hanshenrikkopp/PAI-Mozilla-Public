@@ -25,6 +25,8 @@ jobs:
         run: python -m unittest discover -s demo -v
       - name: Run demonstrator
         run: python demo/model.py
+      - name: Reproduce simulator results (55 tests)
+        run: python tools/reproduce_simulator.py
       - name: Check published hashes
         shell: python
         run: |

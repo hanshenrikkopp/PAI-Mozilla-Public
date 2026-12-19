@@ -15,6 +15,7 @@ PAI is an independent research initiative from Denmark. It asks one question: ca
 |---|---|---|
 | Research design | Research questions R1–R6, evaluation criteria and a 12-month plan ([docs/RESEARCH_PLAN.md](docs/RESEARCH_PLAN.md)); a seven-layer research model ([docs/LAYER_MODEL.md](docs/LAYER_MODEL.md)) | Pre-registered metrics, ethics approval, participant protocol |
 | Demonstrator | A small, deterministic Python model of message acceptance, relay authorisation and delivery states, with 15 tests ([demo/](demo/)) | Real cryptography, real networking, radio, physical devices |
+| Communication simulator | A deterministic model of delayed, relayed delivery with separate delivery and receipt states; three versions with 55 tests ([simulator/](simulator/)) | Physical range, transmission time, energy, real devices |
 | Offline AI | Nothing yet. The demo uses fixed text, not an AI model | The offline AI prototype is the main proposed fellowship deliverable |
 | Users | Nothing yet | Participatory design and accessibility testing with real users |
 | Independent review | Nothing yet. All tests are internal | Independent reproduction and review |
@@ -28,6 +29,7 @@ Requires Python 3.10 or newer and nothing else. From the repository root:
 ```sh
 python -m unittest discover -s demo -v
 python demo/model.py
+python tools/reproduce_simulator.py
 ```
 
 The tests run automatically on Linux, macOS and Windows on every change (see the badge above). The demo prints a synthetic practice notice and two route states. "Route available" and "delivered" are deliberately kept as different states.
@@ -37,7 +39,7 @@ The tests run automatically on Linux, macOS and Windows on every change (see the
 | Statement | Where to check it | Status |
 |---|---|---|
 | 15/15 public demonstrator tests | [demo/test_model.py](demo/test_model.py), run log and hashes in [evidence/candidate-v0.2-run.md](evidence/candidate-v0.2-run.md), per-test register in [evidence/candidate-v0.2-register.csv](evidence/candidate-v0.2-register.csv), and the CI badge | Reproducible from this repository |
-| 55/55 reproduced simulator tests | The communication simulator is not yet public | Cannot be checked here yet. Publication is planned after a review of rights and personal data |
+| 55/55 reproduced simulator tests | [simulator/](simulator/): 13 + 18 + 24 tests in versions 0.1–0.3; run `python tools/reproduce_simulator.py`; recorded results in [evidence/simulator/](evidence/simulator/) | Reproducible from this repository, and checked in CI against the recorded results |
 
 We report negative and blocked results alongside passing ones. Passing tests show that the model behaves as specified. They say nothing about real-world security, accessibility or performance.
 
@@ -49,6 +51,7 @@ We report negative and blocked results alongside passing ones. Passing tests sho
 - [docs/RELATED_WORK.md](docs/RELATED_WORK.md): existing work PAI builds on and compares against
 - [ROADMAP.md](ROADMAP.md): planned work by quarter
 - [demo/](demo/): synthetic demonstrator and tests
+- [simulator/](simulator/): communication simulator, versions 0.1–0.3
 - [evidence/](evidence/): test run records
 
 ## Working in the open

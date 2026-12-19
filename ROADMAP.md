@@ -6,7 +6,7 @@ This roadmap follows the milestones proposed in our Mozilla Fellowship letter of
 - [x] Public research preview with a synthetic demonstrator and 15 tests
 - [x] Open licences (Apache-2.0 for code, CC BY 4.0 for documentation)
 - [x] Continuous integration on Linux, macOS and Windows
-- [ ] Publish the communication simulator after a rights and personal-data review
+- [x] Publish the communication simulator (versions 0.1–0.3, 55 tests)
 - [ ] Public threat model for the demonstrator
 - [ ] Small offline AI demonstrator on synthetic notices, with an honest evaluation script
 
