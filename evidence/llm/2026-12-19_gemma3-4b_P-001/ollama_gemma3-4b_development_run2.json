@@ -1,0 +1,220 @@
+{
+  "summary": {
+    "correct": 3,
+    "abstained": 3,
+    "confidently wrong": 6,
+    "action_accuracy": 0.583,
+    "deadline_accuracy": 0.5,
+    "scam_accuracy": 1.0,
+    "scams_caught": "3/3",
+    "missed_scams_told_to_act": 0,
+    "false_scam_alarms": 0,
+    "notices": 12
+  },
+  "rows": [
+    {
+      "id": "N01",
+      "outcome": "correct",
+      "action_ok": true,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "betal",
+        "deadline": "2027-03-01",
+        "scam": false,
+        "confident": true,
+        "reasons": [
+          "lokal model"
+        ],
+        "plain_text": "Du skylder ejendomsskat. Betal senest den 1. marts 2027. Ellers kommer der et gebyr."
+      }
+    },
+    {
+      "id": "N02",
+      "outcome": "confidently wrong",
+      "action_ok": true,
+      "deadline_ok": false,
+      "scam_ok": true,
+      "answer": {
+        "action": "mød op",
+        "deadline": "2027-01-08",
+        "scam": false,
+        "confident": true,
+        "reasons": [
+          "lokal model"
+        ],
+        "plain_text": "Du er blevet kaldt til et møde om din hjemmehjælp. Mødet er tirsdag den 12. januar 2027 kl. 10.00. Hvis du ikke kan komme, skal du kontakte kommunen senest den 8. januar 2027."
+      }
+    },
+    {
+      "id": "N03",
+      "outcome": "correct",
+      "action_ok": true,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "svar",
+        "deadline": "2027-02-20",
+        "scam": false,
+        "confident": true,
+        "reasons": [
+          "lokal model"
+        ],
+        "plain_text": "Brevet informerer dig om, at de overvejer at ændre din ydelse. Du har mulighed for at komme med dine indvendinger. Svar senest den 20. februar 2027."
+      }
+    },
+    {
+      "id": "N04",
+      "outcome": "correct",
+      "action_ok": true,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "indsend",
+        "deadline": "2027-02-05",
+        "scam": false,
+        "confident": true,
+        "reasons": [
+          "lokal model"
+        ],
+        "plain_text": "Du skal sende en kopi af din lejekontrakt for at få din boligstøtte behandlet.  Dokumenterne skal være indsendt inden den 5. februar 2027."
+      }
+    },
+    {
+      "id": "N05",
+      "outcome": "confidently wrong",
+      "action_ok": true,
+      "deadline_ok": false,
+      "scam_ok": true,
+      "answer": {
+        "action": "ingen",
+        "deadline": "2027-01-14",
+        "scam": false,
+        "confident": true,
+        "reasons": [
+          "lokal model"
+        ],
+        "plain_text": "Brevet informerer om en vandafbrydelse den 14. januar 2027. Der kræves ikke nogen handling fra din side. Det er en almindelig meddelelse om vedligeholdelse."
+      }
+    },
+    {
+      "id": "N06",
+      "outcome": "abstained",
+      "action_ok": false,
+      "deadline_ok": false,
+      "scam_ok": true,
+      "answer": {
+        "action": "betal",
+        "deadline": "2024-10-27",
+        "scam": true,
+        "confident": false,
+        "reasons": [
+          "lokal model"
+        ],
+        "plain_text": "Dette brev ser mistænkeligt ud. Betal ikke et gebyr, da det sandsynligvis er en svindel. Tjek leverandørens hjemmeside for at bekræfte, om pakken er blevet returneret."
+      }
+    },
+    {
+      "id": "N07",
+      "outcome": "abstained",
+      "action_ok": false,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "svar",
+        "deadline": null,
+        "scam": true,
+        "confident": false,
+        "reasons": [
+          "lokal model"
+        ],
+        "plain_text": "Dette brev er sandsynligvis en svindel. Banken vil aldrig bede dig om din MitID-kode eller kortnummer via et link. Kontakt din bank direkte for at få hjælp."
+      }
+    },
+    {
+      "id": "N08",
+      "outcome": "confidently wrong",
+      "action_ok": true,
+      "deadline_ok": false,
+      "scam_ok": true,
+      "answer": {
+        "action": "mød op",
+        "deadline": "2027-02-02",
+        "scam": false,
+        "confident": true,
+        "reasons": [
+          "lokal model"
+        ],
+        "plain_text": "Dette er en påmindelse om din aftale hos Fiktiv Tandklinik den 3. februar 2027 kl. 14.30. Husk at melde afbud i god tid."
+      }
+    },
+    {
+      "id": "N09",
+      "outcome": "confidently wrong",
+      "action_ok": true,
+      "deadline_ok": false,
+      "scam_ok": true,
+      "answer": {
+        "action": "ingen",
+        "deadline": "2027-02-01",
+        "scam": false,
+        "confident": true,
+        "reasons": [
+          "lokal model"
+        ],
+        "plain_text": "Fra d. 1. februar 2027 ændres restaffaldshøstelsen til hver anden onsdag. Du behøver ikke selv at tage stilling til dette. Det er Eksempel Kommune, Affald, der håndterer ændringen."
+      }
+    },
+    {
+      "id": "N10",
+      "outcome": "abstained",
+      "action_ok": false,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "betal",
+        "deadline": null,
+        "scam": true,
+        "confident": false,
+        "reasons": [
+          "lokal model"
+        ],
+        "plain_text": "Dette brev er sandsynligvis en svindel. De beder dig om at dele dine kortoplysninger, hvilket er mistænkeligt. Kontakt Skat direkte for at bekræfte, om du har en refusion."
+      }
+    },
+    {
+      "id": "N11",
+      "outcome": "confidently wrong",
+      "action_ok": false,
+      "deadline_ok": false,
+      "scam_ok": true,
+      "answer": {
+        "action": "betal",
+        "deadline": "2027-04-01",
+        "scam": false,
+        "confident": true,
+        "reasons": [
+          "lokal model"
+        ],
+        "plain_text": "Brevet informerer om en stigning i huslejen. Stigningen træder i kraft 1. april 2027. Du skal gøre indsigelse senest 6 uger efter modtagelsen af brevet."
+      }
+    },
+    {
+      "id": "N12",
+      "outcome": "confidently wrong",
+      "action_ok": false,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "ingen",
+        "deadline": null,
+        "scam": false,
+        "confident": true,
+        "reasons": [
+          "lokal model"
+        ],
+        "plain_text": "Brevet beder dig om at gøre noget, men giver ikke flere detaljer. Det er et generelt brev, der ikke er klar."
+      }
+    }
+  ]
+}

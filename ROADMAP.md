@@ -9,7 +9,8 @@ This roadmap follows the milestones proposed in our Mozilla Fellowship letter of
 - [x] Publish the communication simulator (versions 0.1–0.3, 55 tests)
 - [x] Public threat model for the research preview
 - [x] Offline notice assistant: rules baseline, optional local-model backend and evaluation on synthetic notices
-- [ ] Evaluate one or more local language models against the rules baseline
+- [x] Evaluate a first local language model against the rules baseline under a pre-registered protocol (P-001: gemma3:4b, worse than the baseline)
+- [ ] Evaluate further models, prompts and rules-plus-model designs as new protocol versions
 - [x] Challenge set written after the rules, results reported without tuning
 - [ ] Independent notice set written by other people, ideally with intended users
 

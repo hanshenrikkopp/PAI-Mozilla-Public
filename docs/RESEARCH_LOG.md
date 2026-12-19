@@ -21,6 +21,11 @@ Status labels: **[done]** carried out and verified as stated; **[planned]** deci
 - **[done]** Challenge set of 10 synthetic notices written after the rules and evaluated without changing the rules (PR #5, merge 1f3d42c). Result: 4 correct, 6 abstained, 0 confidently wrong; 2/5 scams caught; one missed scam (C08) where the reader is told to pay.
 - **[done]** Public issues #6–#10 opened for open work.
 - **[planned]** Evaluation of a real local language model under the pre-registered protocol [P-001](protocols/P-001_local_llm_evaluation.md), on the project lead's own computer. The protocol was committed before any model output was seen.
+- **[done]** P-001 merged to main at 11:48 (PR #14, merge e61acf5), before any model output existed.
+- **[done]** P-001 run 1, 11:55–11:58, on the project lead's computer (GTX 980 Ti 6 GB, Windows, Python 3.12.10, Ollama 0.40.24). Model `gemma3:4b`, Q4_K_M, digest `68ceab7e…38df7`, chosen before the first run. Code at e61acf5; `assistant/` byte-identical to 1f3d42c. All four runs exited 0. Result under §5: the model is worse than the rules baseline on both sets. It gave 6 and 2 confidently wrong answers against 0 and 0, and 3 and 3 fully correct against 11 and 4. Record: [evidence/llm/2026-12-19_gemma3-4b_P-001](../evidence/llm/2026-12-19_gemma3-4b_P-001/).
+- **[done]** P-001 run 2 (repeat, model only), 11:58–12:00. Same outcome on all 22 notices, and the scored fields are identical. The unscored free text differs for N06 and C07.
+- **[done]** Rules results cross-checked independently on Linux (Python 3.13.18, fresh clone at e61acf5): the JSON is identical to the files from the Windows run. Summaries recounted from the per-notice rows. Nvidia-smi process table removed before publication (unrelated desktop applications); no other evidence file edited.
+- **[deviation]** None from P-001. The run used commit e61acf5 instead of 1f3d42c, but the evaluated code is byte-identical. The hardware differs from an earlier internal plan (GTX 1070), but P-001 only required the hardware to be recorded.
 
 ## Known limitations of the work recorded above
 - All test sets and the rules baseline were written by the same party (the project lead working with an AI assistant). No set is independent.

@@ -27,6 +27,7 @@ The same commands run automatically on Linux, macOS and Windows; see the badge i
 
 ## 4. How we handle uncertainty (1 minute)
 - [assistant/README.md](../assistant/README.md): results on a development set and on a harder challenge set, including failures.
+- [evidence/llm/](../evidence/llm/): a first local language model evaluated under a protocol registered before the run ([P-001](protocols/P-001_local_llm_evaluation.md)). It did worse than the rules, and we report that in full.
 - [docs/THREAT_MODEL.md](THREAT_MODEL.md): what is protected today and what is not.
 - [docs/RELATED_WORK.md](RELATED_WORK.md): existing work, including the closest prior art.
 

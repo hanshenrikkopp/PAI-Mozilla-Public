@@ -1,0 +1,14 @@
+Sat Dec 19 12:48:04 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 582.78                 Driver Version: 582.78         CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce GTX 980 Ti    WDDM  |   00000000:01:00.0  On |                  N/A |
+| 22%   35C    P8             17W /  250W |     504MiB /   6144MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
+[Process table removed before publication: it listed unrelated desktop applications running on the project lead's computer. GPU, driver, CUDA and memory lines above are unchanged.]

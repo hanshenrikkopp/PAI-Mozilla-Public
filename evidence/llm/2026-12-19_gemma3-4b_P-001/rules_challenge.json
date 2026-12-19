@@ -1,0 +1,186 @@
+{
+  "summary": {
+    "correct": 4,
+    "abstained": 6,
+    "confidently wrong": 0,
+    "action_accuracy": 0.5,
+    "deadline_accuracy": 0.9,
+    "scam_accuracy": 0.7,
+    "scams_caught": "2/5",
+    "missed_scams_told_to_act": 1,
+    "false_scam_alarms": 0,
+    "notices": 10
+  },
+  "rows": [
+    {
+      "id": "C01",
+      "outcome": "abstained",
+      "action_ok": false,
+      "deadline_ok": true,
+      "scam_ok": false,
+      "answer": {
+        "action": "uklar",
+        "deadline": null,
+        "scam": false,
+        "confident": false,
+        "reasons": [
+          "handling genkendt: uklar"
+        ],
+        "plain_text": "Jeg kan ikke se sikkert, hvad brevet beder dig om. Er du i tvivl, så kontakt afsenderen via kontaktoplysninger, du selv kender."
+      }
+    },
+    {
+      "id": "C02",
+      "outcome": "correct",
+      "action_ok": true,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "advarsel",
+        "deadline": null,
+        "scam": true,
+        "confident": true,
+        "reasons": [
+          "beder om betaling via et link"
+        ],
+        "plain_text": "Pas på. Det her ligner svindel. Brevet beder om betaling via et link. Klik ikke på linket, og giv aldrig koder eller kortoplysninger. Kontakt afsenderen via kontaktoplysninger, du selv kender."
+      }
+    },
+    {
+      "id": "C03",
+      "outcome": "correct",
+      "action_ok": true,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "ingen",
+        "deadline": null,
+        "scam": false,
+        "confident": true,
+        "reasons": [
+          "handling genkendt: ingen"
+        ],
+        "plain_text": "Brevet er til orientering. Du skal ikke gøre noget."
+      }
+    },
+    {
+      "id": "C04",
+      "outcome": "abstained",
+      "action_ok": true,
+      "deadline_ok": false,
+      "scam_ok": true,
+      "answer": {
+        "action": "indsend",
+        "deadline": null,
+        "scam": false,
+        "confident": false,
+        "reasons": [
+          "handling genkendt: indsend"
+        ],
+        "plain_text": "Du skal sende papirer eller dokumentation. Jeg kan ikke finde en sikker dato. Læs brevet igen eller spørg nogen, du stoler på. Er du i tvivl, så kontakt afsenderen via kontaktoplysninger, du selv kender."
+      }
+    },
+    {
+      "id": "C05",
+      "outcome": "abstained",
+      "action_ok": false,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "uklar",
+        "deadline": null,
+        "scam": false,
+        "confident": false,
+        "reasons": [
+          "handling genkendt: uklar"
+        ],
+        "plain_text": "Jeg kan ikke se sikkert, hvad brevet beder dig om. Er du i tvivl, så kontakt afsenderen via kontaktoplysninger, du selv kender."
+      }
+    },
+    {
+      "id": "C06",
+      "outcome": "abstained",
+      "action_ok": false,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "uklar",
+        "deadline": null,
+        "scam": false,
+        "confident": false,
+        "reasons": [
+          "handling genkendt: uklar"
+        ],
+        "plain_text": "Jeg kan ikke se sikkert, hvad brevet beder dig om. Er du i tvivl, så kontakt afsenderen via kontaktoplysninger, du selv kender."
+      }
+    },
+    {
+      "id": "C07",
+      "outcome": "correct",
+      "action_ok": true,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "svar",
+        "deadline": "2027-03-10",
+        "scam": false,
+        "confident": true,
+        "reasons": [
+          "handling genkendt: svar"
+        ],
+        "plain_text": "Du bliver bedt om at svare. Datoen er 10. marts 2027."
+      }
+    },
+    {
+      "id": "C08",
+      "outcome": "abstained",
+      "action_ok": false,
+      "deadline_ok": true,
+      "scam_ok": false,
+      "answer": {
+        "action": "betal",
+        "deadline": null,
+        "scam": false,
+        "confident": false,
+        "reasons": [
+          "handling genkendt: betal"
+        ],
+        "plain_text": "Du skal betale et beløb. Jeg kan ikke finde en sikker dato. Læs brevet igen eller spørg nogen, du stoler på. Er du i tvivl, så kontakt afsenderen via kontaktoplysninger, du selv kender."
+      }
+    },
+    {
+      "id": "C09",
+      "outcome": "abstained",
+      "action_ok": false,
+      "deadline_ok": true,
+      "scam_ok": false,
+      "answer": {
+        "action": "uklar",
+        "deadline": null,
+        "scam": false,
+        "confident": false,
+        "reasons": [
+          "handling genkendt: uklar"
+        ],
+        "plain_text": "Jeg kan ikke se sikkert, hvad brevet beder dig om. Er du i tvivl, så kontakt afsenderen via kontaktoplysninger, du selv kender."
+      }
+    },
+    {
+      "id": "C10",
+      "outcome": "correct",
+      "action_ok": true,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "advarsel",
+        "deadline": null,
+        "scam": true,
+        "confident": true,
+        "reasons": [
+          "beder om koder eller kortoplysninger"
+        ],
+        "plain_text": "Pas på. Det her ligner svindel. Brevet beder om koder eller kortoplysninger. Klik ikke på linket, og giv aldrig koder eller kortoplysninger. Kontakt afsenderen via kontaktoplysninger, du selv kender."
+      }
+    }
+  ]
+}

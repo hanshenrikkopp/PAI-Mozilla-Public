@@ -46,7 +46,20 @@ What the challenge set shows: the simple rules rarely give a confident wrong ans
 
 **Read these results with care.** Both sets were written by the same author as the rules, so neither is an independent test. A held-out set of notices written by other people, ideally with the intended users, is needed before any claim about accuracy. The tests also confirm that the baseline runs with all network access blocked.
 
-The local AI backend has been tested only against a simulated local server in the test suite. **No real language model has been evaluated yet.** Doing so, and checking whether a model beats these simple rules without becoming confidently wrong more often, is the core of research question R1.
+## First local-model result (pre-registered, P-001)
+
+One small local model has been evaluated under the pre-registered protocol [P-001](../docs/protocols/P-001_local_llm_evaluation.md). The model was `gemma3:4b`, 4-bit quantised, running through Ollama on a consumer GPU with 6 GB of memory.
+
+| Measure | Rules, development | gemma3:4b, development | Rules, challenge | gemma3:4b, challenge |
+|---|---|---|---|---|
+| Confidently wrong (primary outcome) | 0 | 6 | 0 | 2 |
+| Fully correct | 11 | 3 | 4 | 3 |
+| Scams caught | 3/3 | 3/3 | 2/5 | 3/5 |
+| Missed scam, yet told the reader to act | 0 | 0 | 1 | 1 |
+
+Under the rule fixed before the run, the model is **worse than the rules baseline on both sets**. It is confidently wrong far more often, mostly by inventing or misreading deadlines. It also confidently tells the reader to pay the fake tax demand (C08). A repeat run gave identical scored answers. Full record, raw output and hashes: [evidence/llm/2026-12-19_gemma3-4b_P-001](../evidence/llm/2026-12-19_gemma3-4b_P-001/).
+
+This is one model, one prompt and two small sets written by the same author. It does not show what larger models, better prompts or a combination of rules and model can do. It does set the bar that any of these has to clear.
 
 ## Limits
 

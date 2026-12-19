@@ -1,0 +1,56 @@
+[
+  {
+    "run": "rules_development",
+    "command": "python assistant/evaluate.py --set development --json",
+    "start_utc": "2026-12-19T11:55:15.7728053Z",
+    "end_utc": "2026-12-19T11:55:16.8097393Z",
+    "seconds": 1,
+    "exit_code": 0,
+    "run_no": 1
+  },
+  {
+    "run": "rules_challenge",
+    "command": "python assistant/evaluate.py --set challenge --json",
+    "start_utc": "2026-12-19T11:55:16.8297388Z",
+    "end_utc": "2026-12-19T11:55:17.8374605Z",
+    "seconds": 1,
+    "exit_code": 0,
+    "run_no": 1
+  },
+  {
+    "run": "ollama_gemma3-4b_development",
+    "command": "python assistant/evaluate.py --backend ollama --model gemma3:4b --set development --json",
+    "start_utc": "2026-12-19T11:55:17.8374605Z",
+    "end_utc": "2026-12-19T11:57:02.5970426Z",
+    "seconds": 104.8,
+    "exit_code": 0,
+    "run_no": 1
+  },
+  {
+    "run": "ollama_gemma3-4b_challenge",
+    "command": "python assistant/evaluate.py --backend ollama --model gemma3:4b --set challenge --json",
+    "start_utc": "2026-12-19T11:57:02.5970426Z",
+    "end_utc": "2026-12-19T11:57:28.8000845Z",
+    "seconds": 26.2,
+    "exit_code": 0,
+    "run_no": 1
+  },
+  {
+    "run": "ollama_gemma3-4b_development_run2",
+    "command": "python assistant/evaluate.py --backend ollama --model gemma3:4b --set development --json",
+    "start_utc": "2026-12-19T11:58:51.9783282Z",
+    "end_utc": "2026-12-19T11:59:24.2162129Z",
+    "seconds": 32.2,
+    "exit_code": 0,
+    "run_no": 2
+  },
+  {
+    "run": "ollama_gemma3-4b_challenge_run2",
+    "command": "python assistant/evaluate.py --backend ollama --model gemma3:4b --set challenge --json",
+    "start_utc": "2026-12-19T11:59:24.2301922Z",
+    "end_utc": "2026-12-19T11:59:52.4772642Z",
+    "seconds": 28.2,
+    "exit_code": 0,
+    "run_no": 2
+  }
+]
