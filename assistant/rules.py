@@ -18,6 +18,7 @@ MONTHS = {
 _MONTH_NAMES = "|".join(MONTHS)
 DATE_WORDS = re.compile(rf"\b(\d{{1,2}})\.\s*({_MONTH_NAMES})\s+(\d{{4}})", re.IGNORECASE)
 DATE_NUMERIC = re.compile(r"\b(\d{1,2})\.(\d{1,2})\.(\d{4})\b")
+DATE_SHORT = re.compile(r"\b(\d{1,2})/(\d{1,2})-(\d{4})\b")
 LINK = re.compile(r"\b(?:https?://|www\.)\S+", re.IGNORECASE)
 
 SECRET_REQUEST = re.compile(r"mitid-kode|nemid|adgangskode|kortnummer|kortoplysninger|pinkode|cvv", re.IGNORECASE)
@@ -60,11 +61,12 @@ def _dates(text: str) -> list[tuple[int, date]]:
     found = []
     for m in DATE_WORDS.finditer(text):
         found.append((m.start(), date(int(m.group(3)), MONTHS[m.group(2).lower()], int(m.group(1)))))
-    for m in DATE_NUMERIC.finditer(text):
-        try:
-            found.append((m.start(), date(int(m.group(3)), int(m.group(2)), int(m.group(1)))))
-        except ValueError:
-            continue
+    for pattern in (DATE_NUMERIC, DATE_SHORT):
+        for m in pattern.finditer(text):
+            try:
+                found.append((m.start(), date(int(m.group(3)), int(m.group(2)), int(m.group(1)))))
+            except ValueError:
+                continue
     return sorted(found)
 
 

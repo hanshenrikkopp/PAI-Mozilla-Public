@@ -24,15 +24,33 @@ class RulesBaseline(unittest.TestCase):
         self.assertEqual((s["correct"], s["abstained"], s["confidently wrong"]), (11, 1, 0))
         self.assertEqual((s["scams_caught"], s["false_scam_alarms"]), ("3/3", 0))
 
-    def test_recorded_challenge_scores_without_tuning(self):
+    def test_recorded_post_hoc_challenge_scores(self):
         notices = json.loads((evaluate.HERE / "notices" / "challenge_da.json").read_text(encoding="utf-8"))["notices"]
         s = evaluate.evaluate(rules.explain, notices)["summary"]
-        self.assertEqual((s["correct"], s["abstained"], s["confidently wrong"]), (4, 6, 0))
+        self.assertEqual((s["correct"], s["abstained"], s["confidently wrong"]), (5, 5, 0))
         self.assertEqual((s["scams_caught"], s["missed_scams_told_to_act"]), ("2/5", 1))
 
     def test_numeric_and_word_dates(self):
         self.assertEqual(rules.explain("Send dit svar senest 20.02.2027.").deadline, "2027-02-20")
         self.assertEqual(rules.explain("Beløbet skal betales senest den 1. marts 2027.").deadline, "2027-03-01")
+
+    def test_short_danish_dates(self):
+        for value, expected in (
+            ("7/4-2028", "2028-04-07"),
+            ("07/04-2028", "2028-04-07"),
+            ("29/2-2028", "2028-02-29"),
+        ):
+            with self.subTest(value=value):
+                e = rules.explain(f"Send dit svar senest {value}.")
+                self.assertEqual(e.deadline, expected)
+                self.assertTrue(e.confident)
+
+    def test_impossible_short_danish_dates(self):
+        for value in ("31/4-2028", "29/2-2027", "7/13-2028"):
+            with self.subTest(value=value):
+                e = rules.explain(f"Send dit svar senest {value}.")
+                self.assertIsNone(e.deadline)
+                self.assertFalse(e.confident)
 
     def test_impossible_date_is_ignored(self):
         e = rules.explain("Send dit svar senest 31.02.2027.")
