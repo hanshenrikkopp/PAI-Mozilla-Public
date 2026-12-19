@@ -3,7 +3,7 @@
 This deliberately small dependency-free Python model illustrates requirements, not a working PAI device or an AI model. It has no network calls, real authority verification, credentials, personal data, real messages, radio, cryptography, actual delivery, emergency instructions or private PAI imports. A fixture flag does not verify a signature. A simulated endpoint receipt is stipulated, not measured. The local view uses fixed training text, not an AI model.
 
 ## Reproduce
-With Python 3.12 (standard library only), from this directory:
+With Python 3.10 or newer (standard library only; recorded run used 3.12.16), from this directory:
 
     python model.py
     python -m unittest -v test_model

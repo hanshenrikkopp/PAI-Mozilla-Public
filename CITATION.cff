@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you refer to this work, please cite it as below."
+title: "Personal Accessibility Initiative (PAI): research preview"
+type: software
+authors:
+  - family-names: "Julius Kopp"
+    given-names: "Hans-Henrik"
+version: "0.2"
+date-released: "2026-12-17"
+repository-code: "https://github.com/hanshenrikkopp/PAI-Mozilla-Public"
+license: Apache-2.0
+abstract: "Research preview on digital agency, accessible offline AI and communication resilience, with a synthetic demonstrator."
+keywords:
+  - accessibility
+  - offline AI
+  - digital inclusion
+  - emergency preparedness
+  - delay-tolerant networking

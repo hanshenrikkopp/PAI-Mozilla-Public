@@ -1,49 +1,66 @@
 # Personal Accessibility Initiative (PAI)
 
-## Digital agency, accessible offline AI and communication resilience
+**Digital agency, accessible offline AI and communication resilience**
 
-Research preview, version 0.2 | 17 December 2026
+[![tests](https://github.com/hanshenrikkopp/PAI-Mozilla-Public/actions/workflows/tests.yml/badge.svg)](https://github.com/hanshenrikkopp/PAI-Mozilla-Public/actions/workflows/tests.yml)
+Code: [Apache-2.0](LICENSE) · Documentation: [CC BY 4.0](LICENSE-docs) · Stage: early research preview
 
-### Research rationale
+PAI is an independent research initiative from Denmark. It asks one question: can locally executed, accessible AI and alternative communication paths help people keep control of their digital lives, including when internet or mobile networks fail, without creating new dependencies on central services? The focus is on people who are most easily left behind: older people, people with disabilities, and people with limited money or digital skills.
 
-The Personal Accessibility Initiative (PAI) is an independent research and development initiative concerned with the conditions under which individuals can retain digital agency, particularly when access to conventional digital services is limited, disrupted or unavailable. The research brings together human-centred computing, accessible artificial intelligence, data sovereignty and communication resilience.
+[Kort resumé på letlæst dansk](docs/RESUME_DA.md)
 
-The central research question is whether locally executed, accessible AI and alternative communication mechanisms can strengthen individual autonomy without introducing new dependencies on centralised services. Particular attention is given to older people, people with disabilities, individuals with limited digital literacy and those otherwise at risk of digital exclusion. Accessibility is therefore a foundational design and evaluation requirement.
+## What exists today, and what does not
 
-### Research programme
+| Area | In this repository today | Not yet done |
+|---|---|---|
+| Research design | Research questions R1–R6, evaluation criteria and a 12-month plan ([docs/RESEARCH_PLAN.md](docs/RESEARCH_PLAN.md)); a seven-layer research model ([docs/LAYER_MODEL.md](docs/LAYER_MODEL.md)) | Pre-registered metrics, ethics approval, participant protocol |
+| Demonstrator | A small, deterministic Python model of message acceptance, relay authorisation and delivery states, with 15 tests ([demo/](demo/)) | Real cryptography, real networking, radio, physical devices |
+| Offline AI | Nothing yet. The demo uses fixed text, not an AI model | The offline AI prototype is the main proposed fellowship deliverable |
+| Users | Nothing yet | Participatory design and accessibility testing with real users |
+| Independent review | Nothing yet. All tests are internal | Independent reproduction and review |
 
-The initial research programme proposes the development of an independently usable, offline AI prototype operating on existing consumer devices. Using synthetic examples of important notices, the project will investigate whether local assistance improves comprehension, supports informed decision-making and communicates uncertainty appropriately. Evaluation will address accessibility, privacy, error rates, resource requirements and the practical limitations of local AI.
+This is a research preview. It is not a product, not an emergency tool and not an independently validated system. It complements official warning systems and emergency services and does not replace them.
 
-A complementary strand examines communication continuity during disruptions to internet and mobile infrastructure. This encompasses preparedness, user-controlled information sharing, the interpretation of message authenticity and delivery status, and accessible mechanisms for requesting assistance.
+## Try it in two minutes
 
-The research also considers a parallel enterprise pathway. Small and medium-sized enterprises may have an interest in maintaining their own communication capabilities while voluntarily contributing authorised relay capacity to their local communities. The study will examine whether limited interoperability between otherwise independent citizen and enterprise domains can improve communication resilience while preserving consent, access controls and data separation. The benefits and limitations of such arrangements remain empirical questions.
+Requires Python 3.10 or newer and nothing else. From the repository root:
 
-### Preliminary demonstrator and evaluation
+```sh
+python -m unittest discover -s demo -v
+python demo/model.py
+```
 
-The present demonstrator is a deterministic Python model using synthetic scenarios. It examines selected aspects of message acceptance, relay authorisation and the distinction between route availability and a stipulated endpoint receipt.
+The tests run automatically on Linux, macOS and Windows on every change (see the badge above). The demo prints a synthetic practice notice and two route states. "Route available" and "delivered" are deliberately kept as different states.
 
-All 15 specified assertions passed in two separate runs within the same execution environment. These results establish consistency with the defined test conditions; they do not establish the performance, security or accessibility of a functioning communication system.
+## How the numbers in our application map to this repository
 
-Subsequent research would extend this preliminary work through participatory design, implementation of local AI, controlled device and communication experiments, and evaluation of user comprehension and autonomy. Physical trials and independent review would be undertaken subject to feasibility, consent and appropriate safeguards. The initial experiments use no personal data or genuine emergency messages.
+| Statement | Where to check it | Status |
+|---|---|---|
+| 15/15 public demonstrator tests | [demo/test_model.py](demo/test_model.py), run log and hashes in [evidence/candidate-v0.2-run.md](evidence/candidate-v0.2-run.md), per-test register in [evidence/candidate-v0.2-register.csv](evidence/candidate-v0.2-register.csv), and the CI badge | Reproducible from this repository |
+| 55/55 reproduced simulator tests | The communication simulator is not yet public | Cannot be checked here yet. Publication is planned after a review of rights and personal data |
 
-The research is intended to complement established emergency communication infrastructure. It does not purport to replace official warning systems or emergency services.
+We report negative and blocked results alongside passing ones. Passing tests show that the model behaves as specified. They say nothing about real-world security, accessibility or performance.
 
-### Research independence and dissemination
+## Repository map
 
-PAI seeks to make the non-confidential results of the proposed research independently reproducible and usable without reliance on a proprietary PAI service. Anticipated outputs include documented experimental methods, reference implementations and transparent reporting of both positive and negative findings.
+- [docs/RESEARCH_RATIONALE.md](docs/RESEARCH_RATIONALE.md): background and research rationale
+- [docs/RESEARCH_PLAN.md](docs/RESEARCH_PLAN.md): research questions, evaluation criteria and proposed milestones
+- [docs/LAYER_MODEL.md](docs/LAYER_MODEL.md): people-first layered research model
+- [docs/RELATED_WORK.md](docs/RELATED_WORK.md): existing work PAI builds on and compares against
+- [ROADMAP.md](ROADMAP.md): planned work by quarter
+- [demo/](demo/): synthetic demonstrator and tests
+- [evidence/](evidence/): test run records
 
-This repository contains the public research outline and the standalone synthetic demonstrator. Pre-existing intellectual property and confidential research remain outside its scope. An open-source licence has not yet been assigned to this preview; any future fellowship outputs would be released under appropriately agreed open licences following rights and safety review.
+## Working in the open
 
-## Research documentation
+- Contributions and questions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
+- Security issues: see [SECURITY.md](SECURITY.md).
+- Citing this work: see [CITATION.cff](CITATION.cff).
 
-- [People-centred seven-layer research model](docs/LAYER_MODEL.md)
-- [Research questions, evaluation criteria and proposed twelve-month programme](docs/RESEARCH_PLAN.md)
-- [Synthetic demonstrator and reproduction instructions](demo/README.md)
-- [Experimental results and reproducibility record](evidence/candidate-v0.2-run.md)
-- [Detailed synthetic test register](evidence/candidate-v0.2-register.csv)
+## Licensing and scope
+
+Source code is licensed under the [Apache License 2.0](LICENSE). Documentation, research texts and evidence records (`docs/`, `evidence/` and Markdown files) are licensed under [Creative Commons Attribution 4.0 International](LICENSE-docs). Pre-existing PAI work that is not in this repository is not covered by these licences.
 
 ## Status and provenance
 
-This is an early-stage research preview, not a funded fellowship, a grant award, an operational product or an independently validated emergency communication system. Future development is contingent on research resources, participant consent, technical feasibility and review.
-
-AI-assisted development and editorial tools have been used under the initiative's direction. The reported tests are internal and have not undergone independent peer review.
+PAI is led by Hans-Henrik Julius Kopp as an independent research and development initiative. It has no external funding and no formal partnerships at this time. AI-assisted development and editing tools are used under the initiative's direction. All reported tests are internal and have not been independently peer reviewed.
