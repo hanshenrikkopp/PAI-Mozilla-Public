@@ -97,6 +97,7 @@ Status labels: **[done]** carried out and verified as stated; **[planned]** deci
 - **[done]** Draft decision paper (Danish) for politicians and authorities on citizens' crisis communication: [policy/BESLUTNINGSOPLAEG_KRISEKOMMUNIKATION.md](policy/BESLUTNINGSOPLAEG_KRISEKOMMUNIKATION.md). It separates current law, what can be permitted today, and proposed changes (F1–F6). Sources were read on 19 December. A legal review is still needed before the paper is sent anywhere.
 - **[registered]** Protocol [P-009](protocols/P-009_adaptive_spreading_factor.md): adaptive spreading factor per household (margins 3 and 6 dB) against the best fixed SF of P-002, 600 runs. Registered before any code was written.
 - **[done]** P-009 run 1 ([evidence](../evidence/sim/P-009/2026-12-19_run1/README.md)), code frozen in `720749a`, 600 runs. Adaptive SF (3 dB margin) matched the best fixed SF in 11 of 12 cells and beat it in 3, but did not remove the need to choose (pre-registered verdict: no). Where it failed, delivery rose but receipts fell, because the help point spent its 1 % duty cycle on receipts at high SF. Negative result kept.
+- **[registered]** Protocol [P-010](protocols/P-010_collective_receipts_and_scale.md): collective signed receipts and scaling from 100 to 1,000 households, 30 seeds with paired 95 % confidence intervals, 1,440 runs. Registered before any code was written.
 
 ## Known limitations of the work recorded above
 - All test sets and the rules baseline were written by the same party (the project lead working with an AI assistant). No set is independent.
