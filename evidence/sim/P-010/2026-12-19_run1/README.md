@@ -21,7 +21,7 @@
 - They lowered delivery by more than 2 points in no cell. Delivery rose by up to 5.1 points, because fewer receipts left more airtime.
 - They did not help:
   - where receipts were already near 100 %;
-  - in the spread area with the steepest path loss (D2, n = 4.0), where most households have no link at all;
+  - in most cells of the spread area with the steepest path loss (D2, n = 4.0), where most households have no link at all. The exception is SF9 with 1,000 households, where receipts rose by 8.3 points;
   - in several adaptive-SF cells, as described under the interpretation below.
 
 **Rule 2: largest N that holds** (mean delivery and receipts both at least 80 %).
