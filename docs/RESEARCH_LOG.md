@@ -101,6 +101,7 @@ Status labels: **[done]** carried out and verified as stated; **[planned]** deci
   - No setting met the pre-registered robustness rule. Noise at σ = 80 per pixel defeated every setting, and 4–8 % occlusion fell below 95 %.
   - **0 false verifications.** Damaged symbols were read exactly or not at all.
   - The damage levels were not calibrated. The bench test with phones is needed.
+- **[registered]** Protocol [P-008](protocols/P-008_capsule_over_sound.md): the signed capsule as data over sound (ggwave) through broadcast audio coding (MP2 as in DAB, AAC-LC as a stand-in for DAB+, Opus) with added noise; 4,320 decode attempts. Registered before any code was written. During setup, ggwave was seen to cut input longer than 140 bytes without an error; the protocol adds a guard and splits M3 in two.
 
 ## Known limitations of the work recorded above
 - All test sets and the rules baseline were written by the same party (the project lead working with an AI assistant). No set is independent.
