@@ -58,6 +58,8 @@ jobs:
                         if isinstance(v, float) and isinstance(w, (int, float)) else v == w)
                   assert ok, (i, k, v, w)
           print("12 sampled P-002 runs match the published results")
+      - name: PAI Connect trust checks (P-003 section 5)
+        run: python -m unittest discover -s connect/trust -v
       - name: Reproduce simulator results (55 tests)
         run: python tools/reproduce_simulator.py
       - name: Check published hashes
