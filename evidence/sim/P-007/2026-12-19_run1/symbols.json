@@ -1,0 +1,290 @@
+[
+ {
+  "message": "M1",
+  "bytes": 85,
+  "encoding": "B",
+  "level": "L",
+  "version": 5,
+  "modules": 37,
+  "print_side_mm": 22.5
+ },
+ {
+  "message": "M1",
+  "bytes": 85,
+  "encoding": "B",
+  "level": "M",
+  "version": 6,
+  "modules": 41,
+  "print_side_mm": 24.5
+ },
+ {
+  "message": "M1",
+  "bytes": 85,
+  "encoding": "B",
+  "level": "Q",
+  "version": 7,
+  "modules": 45,
+  "print_side_mm": 26.5
+ },
+ {
+  "message": "M1",
+  "bytes": 85,
+  "encoding": "B",
+  "level": "H",
+  "version": 9,
+  "modules": 53,
+  "print_side_mm": 30.5
+ },
+ {
+  "message": "M1",
+  "bytes": 85,
+  "encoding": "A",
+  "level": "L",
+  "version": 5,
+  "modules": 37,
+  "print_side_mm": 22.5
+ },
+ {
+  "message": "M1",
+  "bytes": 85,
+  "encoding": "A",
+  "level": "M",
+  "version": 6,
+  "modules": 41,
+  "print_side_mm": 24.5
+ },
+ {
+  "message": "M1",
+  "bytes": 85,
+  "encoding": "A",
+  "level": "Q",
+  "version": 8,
+  "modules": 49,
+  "print_side_mm": 28.5
+ },
+ {
+  "message": "M1",
+  "bytes": 85,
+  "encoding": "A",
+  "level": "H",
+  "version": 9,
+  "modules": 53,
+  "print_side_mm": 30.5
+ },
+ {
+  "message": "M2",
+  "bytes": 133,
+  "encoding": "B",
+  "level": "L",
+  "version": 6,
+  "modules": 41,
+  "print_side_mm": 24.5
+ },
+ {
+  "message": "M2",
+  "bytes": 133,
+  "encoding": "B",
+  "level": "M",
+  "version": 8,
+  "modules": 49,
+  "print_side_mm": 28.5
+ },
+ {
+  "message": "M2",
+  "bytes": 133,
+  "encoding": "B",
+  "level": "Q",
+  "version": 10,
+  "modules": 57,
+  "print_side_mm": 32.5
+ },
+ {
+  "message": "M2",
+  "bytes": 133,
+  "encoding": "B",
+  "level": "H",
+  "version": 11,
+  "modules": 61,
+  "print_side_mm": 34.5
+ },
+ {
+  "message": "M2",
+  "bytes": 133,
+  "encoding": "A",
+  "level": "L",
+  "version": 7,
+  "modules": 45,
+  "print_side_mm": 26.5
+ },
+ {
+  "message": "M2",
+  "bytes": 133,
+  "encoding": "A",
+  "level": "M",
+  "version": 8,
+  "modules": 49,
+  "print_side_mm": 28.5
+ },
+ {
+  "message": "M2",
+  "bytes": 133,
+  "encoding": "A",
+  "level": "Q",
+  "version": 10,
+  "modules": 57,
+  "print_side_mm": 32.5
+ },
+ {
+  "message": "M2",
+  "bytes": 133,
+  "encoding": "A",
+  "level": "H",
+  "version": 11,
+  "modules": 61,
+  "print_side_mm": 34.5
+ },
+ {
+  "message": "M3",
+  "bytes": 205,
+  "encoding": "B",
+  "level": "L",
+  "version": 9,
+  "modules": 53,
+  "print_side_mm": 30.5
+ },
+ {
+  "message": "M3",
+  "bytes": 205,
+  "encoding": "B",
+  "level": "M",
+  "version": 10,
+  "modules": 57,
+  "print_side_mm": 32.5
+ },
+ {
+  "message": "M3",
+  "bytes": 205,
+  "encoding": "B",
+  "level": "Q",
+  "version": 13,
+  "modules": 69,
+  "print_side_mm": 38.5
+ },
+ {
+  "message": "M3",
+  "bytes": 205,
+  "encoding": "B",
+  "level": "H",
+  "version": 15,
+  "modules": 77,
+  "print_side_mm": 42.5
+ },
+ {
+  "message": "M3",
+  "bytes": 205,
+  "encoding": "A",
+  "level": "L",
+  "version": 9,
+  "modules": 53,
+  "print_side_mm": 30.5
+ },
+ {
+  "message": "M3",
+  "bytes": 205,
+  "encoding": "A",
+  "level": "M",
+  "version": 10,
+  "modules": 57,
+  "print_side_mm": 32.5
+ },
+ {
+  "message": "M3",
+  "bytes": 205,
+  "encoding": "A",
+  "level": "Q",
+  "version": 13,
+  "modules": 69,
+  "print_side_mm": 38.5
+ },
+ {
+  "message": "M3",
+  "bytes": 205,
+  "encoding": "A",
+  "level": "H",
+  "version": 15,
+  "modules": 77,
+  "print_side_mm": 42.5
+ },
+ {
+  "message": "M4",
+  "bytes": 81,
+  "encoding": "B",
+  "level": "L",
+  "version": 5,
+  "modules": 37,
+  "print_side_mm": 22.5
+ },
+ {
+  "message": "M4",
+  "bytes": 81,
+  "encoding": "B",
+  "level": "M",
+  "version": 5,
+  "modules": 37,
+  "print_side_mm": 22.5
+ },
+ {
+  "message": "M4",
+  "bytes": 81,
+  "encoding": "B",
+  "level": "Q",
+  "version": 7,
+  "modules": 45,
+  "print_side_mm": 26.5
+ },
+ {
+  "message": "M4",
+  "bytes": 81,
+  "encoding": "B",
+  "level": "H",
+  "version": 8,
+  "modules": 49,
+  "print_side_mm": 28.5
+ },
+ {
+  "message": "M4",
+  "bytes": 81,
+  "encoding": "A",
+  "level": "L",
+  "version": 5,
+  "modules": 37,
+  "print_side_mm": 22.5
+ },
+ {
+  "message": "M4",
+  "bytes": 81,
+  "encoding": "A",
+  "level": "M",
+  "version": 5,
+  "modules": 37,
+  "print_side_mm": 22.5
+ },
+ {
+  "message": "M4",
+  "bytes": 81,
+  "encoding": "A",
+  "level": "Q",
+  "version": 7,
+  "modules": 45,
+  "print_side_mm": 26.5
+ },
+ {
+  "message": "M4",
+  "bytes": 81,
+  "encoding": "A",
+  "level": "H",
+  "version": 8,
+  "modules": 49,
+  "print_side_mm": 28.5
+ }
+]
