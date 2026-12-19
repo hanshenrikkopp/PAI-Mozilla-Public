@@ -1,15 +1,13 @@
 # Changelog
 
-## Unreleased
-- Research log, pre-registered evaluation protocol P-001, data statement and AI-use statement.
-- First local language model evaluation under P-001 (gemma3:4b): worse than the rules baseline on both sets; all runs, raw output and hashes in `evidence/llm/`.
-
-## 0.3 (December 2026)
+## 0.3 (19 December 2026)
 - Open licences: Apache-2.0 for code, CC BY 4.0 for documentation.
 - Communication simulator versions 0.1–0.3 published (55 tests), with a script that reproduces the recorded results exactly; checked in CI on Linux, macOS and Windows.
 - Offline notice assistant: rules baseline, optional local-model backend restricted to the local machine, evaluation on a development set and a harder challenge set.
 - Public threat model, related work, roadmap, reviewer tour, plain-language Danish summary.
 - Contribution guide, code of conduct, security policy, citation file and issue templates.
+- Research log, pre-registered evaluation protocol P-001, data statement and AI-use statement.
+- First local language model evaluation under P-001 (gemma3:4b): worse than the rules baseline on both sets; all runs, raw output and hashes in `evidence/llm/`.
 
 ## 0.2 (17 December 2026)
 - Public research preview: research plan, layered research model and a synthetic demonstrator with 15 tests.
