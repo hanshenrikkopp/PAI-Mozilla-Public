@@ -53,6 +53,7 @@ We report negative and blocked results alongside passing ones. Passing tests sho
 - [docs/THREAT_MODEL.md](docs/THREAT_MODEL.md): what the preview protects against, and what it does not
 - [docs/connect/CONCEPT.md](docs/connect/CONCEPT.md): PAI Connect, the long-term communication research direction (concept, limits and test path; not the fellowship deliverable)
 - [connect/capsule](connect/capsule/README.md): PAI Connect step S1, a signed crisis message of 85 bytes (133 encrypted) with reference code, published test vectors and 26 tests
+- [connect/sim](connect/sim/README.md): PAI Connect step S2, a simulated LoRa channel under the pre-registered protocol P-002; results in [evidence/sim/P-002](evidence/sim/P-002/2026-12-19_run1/README.md)
 - [docs/RESEARCH_LOG.md](docs/RESEARCH_LOG.md): dated record of what was done and where the evidence is
 - [docs/protocols/](docs/protocols/): pre-registered evaluation protocols
 - [docs/DATA_STATEMENT.md](docs/DATA_STATEMENT.md) and [docs/AI_USE.md](docs/AI_USE.md): data and AI-use statements

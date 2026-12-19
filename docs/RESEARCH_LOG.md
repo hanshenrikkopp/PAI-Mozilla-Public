@@ -33,6 +33,16 @@ Status labels: **[done]** carried out and verified as stated; **[planned]** deci
 - **[deviation]** The concept draft counted 145 bytes for an encrypted capsule. The nonce is now derived from the per-message ephemeral key instead of sent, which gives 133 bytes. Reason and risk are stated in the capsule README.
 - **[done]** One defect found by the tests before publication: the replay memory was pruned only after the age check, so an expired capsule left old entries in memory. Fixed by pruning first; the test that found it is kept.
 - **[planned]** The reference primitives are slow and not constant-time and are for specification and tests only; a device must use an audited library. Open questions recorded in the README: metadata in clear text, clock source, persistent replay memory, post-quantum signatures, signed traffic on amateur bands.
+- **[done]** Protocol [P-002](protocols/P-002_simulated_radio_channel.md) registered at 14:22 UTC (commit ede6042, pushed to branch `claude/connect-p002`) before any simulator code for it existed. Amendment 1 at 14:22 UTC (commit 50470c9), also before any code: the receiver sensitivities are taken from the SX1276 datasheet, Rev. 7, because they differ by 0.5–1.5 dB from the formula in the protocol, as §3 required.
+- **[deviation]** During development of the simulator, one smoke run was looked at before the code was frozen, to find defects. It covered eight configurations: seed 1, D1, n = 3.5, P1, SF7 and SF12, all four strategies. It showed one defect: transmissions still held by the duty cycle at the end were not counted. That was fixed. No protocol parameter was changed. P-002 did not foresee a smoke run, so this is recorded as a deviation.
+- **[done]** Simulator, the six checks required by P-002 §7 (all pass) and the grid runner were frozen at commit 1017055 at 14:25 UTC, before the grid was run.
+- **[done]** P-002 run 1, 14:26–14:30 UTC, Linux, Python 3.13.18. There were 1,680 runs (1,440 primary and 240 sensitivity) and none failed. Record: [evidence/sim/P-002/2026-12-19_run1](../evidence/sim/P-002/2026-12-19_run1/README.md). All results below are from the model.
+  - The slowest spreading factor (SF12) delivered the fewest messages: 12–45 % within 10 minutes. The channel was overloaded by airtime.
+  - At SF7 and SF9, direct sending with retries reached 90–100 % in the village, except SF7 with P1 at n = 4.0 (69 %).
+  - In the spread area with the weakest links, flooding with retries reached 88 %, against 11 % for direct sending, at roughly 30–100 times the number of transmissions.
+  - Receipts and the help point's 1 % duty cycle were the main bottleneck.
+  - Pre-registered comparisons as generated: flooding with retries was better at SF7, direct sending was better at SF12, and SF9 was mixed in the spread area.
+- **[planned]** Design proposals that follow from the run, to be tested under a new protocol: batch receipts, more airtime or channels for help points, and flooding used only as a fallback.
 
 ## Known limitations of the work recorded above
 - All test sets and the rules baseline were written by the same party (the project lead working with an AI assistant). No set is independent.

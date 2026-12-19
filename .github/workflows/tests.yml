@@ -39,6 +39,25 @@ jobs:
           python -m unittest discover -s connect/capsule -v
       - name: PAI Connect radio-channel simulation checks (P-002 section 7)
         run: python -m unittest discover -s connect/sim -v
+      - name: Re-run a sample of the P-002 grid and compare with the published runs
+        shell: python
+        run: |
+          import json, math, sys
+          sys.path.insert(0, "connect/sim")
+          import lora_sim as L
+          rows = [json.loads(l) for l in open("evidence/sim/P-002/2026-12-19_run1/runs.jsonl", encoding="utf-8")]
+          assert len(rows) == 1680
+          for i in range(0, 1680, 140):
+              rec = rows[i]
+              cfg = L.Config(rec["strategy"], rec["density"], rec["n"], rec["power"], rec["sf"], rec["seed"],
+                             sigma_db=rec["sigma_db"], capture=rec["capture"])
+              got = L.simulate(cfg)
+              for k, v in got.items():
+                  w = rec[k]
+                  ok = (math.isclose(v, w, rel_tol=1e-9, abs_tol=1e-9)
+                        if isinstance(v, float) and isinstance(w, (int, float)) else v == w)
+                  assert ok, (i, k, v, w)
+          print("12 sampled P-002 runs match the published results")
       - name: Reproduce simulator results (55 tests)
         run: python tools/reproduce_simulator.py
       - name: Check published hashes
