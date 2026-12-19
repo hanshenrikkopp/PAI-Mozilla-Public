@@ -51,6 +51,7 @@ We report negative and blocked results alongside passing ones. Passing tests sho
 - [docs/LAYER_MODEL.md](docs/LAYER_MODEL.md): people-first layered research model
 - [docs/RELATED_WORK.md](docs/RELATED_WORK.md): existing work PAI builds on and compares against
 - [docs/THREAT_MODEL.md](docs/THREAT_MODEL.md): what the preview protects against, and what it does not
+- [docs/connect/CONCEPT.md](docs/connect/CONCEPT.md): PAI Connect, the long-term communication research direction (concept, limits and test path; not the fellowship deliverable)
 - [docs/RESEARCH_LOG.md](docs/RESEARCH_LOG.md): dated record of what was done and where the evidence is
 - [docs/protocols/](docs/protocols/): pre-registered evaluation protocols
 - [docs/DATA_STATEMENT.md](docs/DATA_STATEMENT.md) and [docs/AI_USE.md](docs/AI_USE.md): data and AI-use statements

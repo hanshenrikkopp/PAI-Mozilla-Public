@@ -27,6 +27,9 @@ Status labels: **[done]** carried out and verified as stated; **[planned]** deci
 - **[done]** Rules results cross-checked independently on Linux (Python 3.13.18, fresh clone at e61acf5): the JSON is identical to the files from the Windows run. Summaries recounted from the per-notice rows. Nvidia-smi process table removed before publication (unrelated desktop applications); no other evidence file edited.
 - **[deviation]** None from P-001. The run used commit e61acf5 instead of 1f3d42c, but the evaluated code is byte-identical. The hardware differs from an earlier internal plan (GTX 1070), but P-001 only required the hardware to be recorded.
 
+- **[done]** PAI Connect concept 0.1 written ([connect/CONCEPT.md](connect/CONCEPT.md)). Scope: the project lead's five goals (C1–C5) turned into draft requirements, Danish radio limits, message-size and airtime calculations, the trust model for messages from authorities, open-source candidates and a test path. Regulatory figures were read from the primary sources on 19 December. The 869.40–869.65 MHz limit is confirmed at CEPT level but not yet in the Danish order. Licences of the candidate projects are not yet verified. Airtime figures are calculated with Semtech's AN1200.13 formula, not measured.
+- **[planned]** Next steps: S1 compact capsule format with test vectors, S2 pre-registered protocol P-002 for a simulated radio channel, S3 trust simulation.
+
 ## Known limitations of the work recorded above
 - All test sets and the rules baseline were written by the same party (the project lead working with an AI assistant). No set is independent.
 - All tests are internal; no external review has taken place.
