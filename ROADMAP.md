@@ -7,7 +7,7 @@ This roadmap follows the milestones proposed in our Mozilla Fellowship letter of
 - [x] Open licences (Apache-2.0 for code, CC BY 4.0 for documentation)
 - [x] Continuous integration on Linux, macOS and Windows
 - [x] Publish the communication simulator (versions 0.1–0.3, 55 tests)
-- [ ] Public threat model for the demonstrator
+- [x] Public threat model for the research preview
 - [x] Offline notice assistant: rules baseline, optional local-model backend and evaluation on synthetic notices
 - [ ] Evaluate one or more local language models against the rules baseline
 - [ ] Held-out notice set written by other people, ideally with intended users
