@@ -1,0 +1,908 @@
+{
+ "downloaded_utc": "2026-12-19T22:14:38Z",
+ "files": {
+  "b10_202512_rx.tsv": {
+   "rows": 2978,
+   "sha256": "485fdbe5536b819c03072434efae1fc3ab72e5c012530748e128f0f63bb6f349"
+  },
+  "b10_202512_spots.tsv": {
+   "rows": 5015,
+   "sha256": "1cfb5006d6cd9547812ff378b4f4c6ee8b4a8de20355bc504f6b8925f6723fc9"
+  },
+  "b10_202512_tx.tsv": {
+   "rows": 7003,
+   "sha256": "7b055c4bf4a05436b424653f2120e6b4558771d162808d7c4131feff0ee4a2ea"
+  },
+  "b10_202601_rx.tsv": {
+   "rows": 2517,
+   "sha256": "bb6cc13e1479fa926ea7e3166d4232c616ea163dbe5b68c36f3994fc8fb69b4e"
+  },
+  "b10_202601_spots.tsv": {
+   "rows": 4485,
+   "sha256": "7922fe5c75fcd538f9319848c162989abf4b74468c2967d0742eb46fc13bebb7"
+  },
+  "b10_202601_tx.tsv": {
+   "rows": 8057,
+   "sha256": "353544666f855d976283dce7b4535204bcf2b8ba113da95d8c53844119c9776b"
+  },
+  "b10_202602_rx.tsv": {
+   "rows": 3330,
+   "sha256": "bf1620f3e993791920d75a311013872e5101069f75c4ce8a8d72fbd16006d4f5"
+  },
+  "b10_202602_spots.tsv": {
+   "rows": 5611,
+   "sha256": "17664d196f0adcb2d69252d2df5a2b1f00825947f1cd48bbcf6d702f25c35071"
+  },
+  "b10_202602_tx.tsv": {
+   "rows": 7275,
+   "sha256": "eacf55533cf7c917a5e5ebe06c48e10fbf4c26fdaa16032c3eaf69f998ba8d40"
+  },
+  "b10_202603_rx.tsv": {
+   "rows": 3889,
+   "sha256": "73453b2abd3e3eed6ee4a7a383f73de58ff2983917008ddb7182edbc35b9328a"
+  },
+  "b10_202603_spots.tsv": {
+   "rows": 5614,
+   "sha256": "f8bb131caac8ad628ea6cab7b13d137cf518494912cd83dbe7846c2fcfc5bd5d"
+  },
+  "b10_202603_tx.tsv": {
+   "rows": 7598,
+   "sha256": "21983780e4d22de8e27ca5500baa631e21523b0af612ef09a0e8c2edc5c9a114"
+  },
+  "b10_202604_rx.tsv": {
+   "rows": 4444,
+   "sha256": "b5b595a41ab2c53c146b18010c427fb9965439ec478cbb52a6886171055cd744"
+  },
+  "b10_202604_spots.tsv": {
+   "rows": 4249,
+   "sha256": "a1a7030639dcadb9ea28c424a6e2f05926e8a27f14067af29c860278f08a634f"
+  },
+  "b10_202604_tx.tsv": {
+   "rows": 7864,
+   "sha256": "48234ef64ae86494d01689e0788b6b71f503601eeea168b58c2a7f584fd26ec8"
+  },
+  "b10_202605_rx.tsv": {
+   "rows": 4316,
+   "sha256": "fab26417e3cbddd40fa2a82f5144dca86f1b54cbc045f7762154679edd295bbe"
+  },
+  "b10_202605_spots.tsv": {
+   "rows": 4337,
+   "sha256": "e06de68282db0fdbf135ebaa3af72fba1f0cdb40f3ba48b6c4d26d7f6dbbc839"
+  },
+  "b10_202605_tx.tsv": {
+   "rows": 9368,
+   "sha256": "daf4b4f49afe4115d73f0036594856fdda288cc7e49b94892145ffe2844744a5"
+  },
+  "b10_202606_rx.tsv": {
+   "rows": 3604,
+   "sha256": "f71750cbddb3011baa28c072366e4933dc589b948ac2669176785b5a0c554d2d"
+  },
+  "b10_202606_spots.tsv": {
+   "rows": 2756,
+   "sha256": "f8887ec54f4af4477c7989679c65ed32b3eb1792eb07f1be0eb99e63649483e0"
+  },
+  "b10_202606_tx.tsv": {
+   "rows": 8669,
+   "sha256": "23ff5729a215cd6280f48324aa9f5dfd8c67ba5a5c8580e9e91805dfc675c2b1"
+  },
+  "b10_202607_rx.tsv": {
+   "rows": 1643,
+   "sha256": "3051057017134c5084ff9415f40e8cdb8c61d0ab80d5bd1a005331bcb54cd1ab"
+  },
+  "b10_202607_spots.tsv": {
+   "rows": 574,
+   "sha256": "1e442c5b5f39c7f6aa8f83c6d54e35cf9ad69f848f6fa1becd0cf47174c7342b"
+  },
+  "b10_202607_tx.tsv": {
+   "rows": 7921,
+   "sha256": "e55ec5776311e2b7c11088ed4375fb29f5e73cc76811c04ab1e2e452560e7854"
+  },
+  "b10_202608_rx.tsv": {
+   "rows": 4303,
+   "sha256": "34c38ae770d70dfc574714c0802c504a17951f77e454c1f231f15df6c9035bea"
+  },
+  "b10_202608_spots.tsv": {
+   "rows": 4722,
+   "sha256": "6f5aa5d07021e16e7e4309096d23736d0f68732194a717a3da7c57cf3b4a799e"
+  },
+  "b10_202608_tx.tsv": {
+   "rows": 9970,
+   "sha256": "a6e6a45cce557d2fdc67cb4b63bffd918862ff4f1c97f19291f8cbffa26986ea"
+  },
+  "b10_202609_rx.tsv": {
+   "rows": 4147,
+   "sha256": "d77c5c4a03b657412ca40055c58675c10886eb4a367e9679a31fc9061112e9bf"
+  },
+  "b10_202609_spots.tsv": {
+   "rows": 3359,
+   "sha256": "015cfbe0b80e125714f36534b29b9bf3283b63befdff637dab9897ea60599c48"
+  },
+  "b10_202609_tx.tsv": {
+   "rows": 8226,
+   "sha256": "d41d8abc78e638eec164ad4f032d02d763ddaae3f41fb7e2f258f7a35bab3a16"
+  },
+  "b10_202610_rx.tsv": {
+   "rows": 4789,
+   "sha256": "e628a2ec97c4777e927b96ce25034e4a7425d98dbf019c64cfc93532b63f5855"
+  },
+  "b10_202610_spots.tsv": {
+   "rows": 5439,
+   "sha256": "4cb9831f7ac46b0e424a704f2b7c1a38cccf7001d1d00805e46bb73beda6124d"
+  },
+  "b10_202610_tx.tsv": {
+   "rows": 7932,
+   "sha256": "26c7449b4a4f4cda7802164a246351ddaee1eb532fb337c47d4963fb06009252"
+  },
+  "b10_202611_rx.tsv": {
+   "rows": 5268,
+   "sha256": "2a238a04f26388d0af23fed24d7008e0094c49b4dd113dbeabd907eb77955946"
+  },
+  "b10_202611_spots.tsv": {
+   "rows": 11744,
+   "sha256": "93fd4ad3092bb12f8260445d04dde2f27f2bebb72ad14b6b35ba1498139d79b0"
+  },
+  "b10_202611_tx.tsv": {
+   "rows": 7005,
+   "sha256": "bf2f65032401ec21e8dd6b3a8071fe0028b582a9743bc92a258f81bb9753c219"
+  },
+  "b1_202512_rx.tsv": {
+   "rows": 2884,
+   "sha256": "2bb4183bbd3ddce7bcf34443a123969c8179bbd4103b005652816291e618f8eb"
+  },
+  "b1_202512_spots.tsv": {
+   "rows": 8346,
+   "sha256": "89d97f58c158f6bb817f5ea9fce8c5c7d764f008a7135abd851ad97eb235c091"
+  },
+  "b1_202512_tx.tsv": {
+   "rows": 2665,
+   "sha256": "7c404890db585299ef319433643e054ef764768b165919a13e916350a47e5369"
+  },
+  "b1_202601_rx.tsv": {
+   "rows": 2401,
+   "sha256": "95845a7ccff248bac4a3561638663466ee75fddb997c2cb64d127b5a339700e0"
+  },
+  "b1_202601_spots.tsv": {
+   "rows": 4535,
+   "sha256": "18bfbe3fa2cb90e4fda5f906044ed563fd42aaa414ef4fe5631918b60d3001ae"
+  },
+  "b1_202601_tx.tsv": {
+   "rows": 2700,
+   "sha256": "8a7befc7fbaef3d6126b45643c50eb11bf8ffeda4c55653083a5655bbc41bc80"
+  },
+  "b1_202602_rx.tsv": {
+   "rows": 2693,
+   "sha256": "185644609ffe4b26922b797e55535e6bcda8555dc21f14e2f5a2c7950784ebcb"
+  },
+  "b1_202602_spots.tsv": {
+   "rows": 7402,
+   "sha256": "15220d5f11622846da0917af34d9fa042cea26e58bbc5801376fac99775ad61a"
+  },
+  "b1_202602_tx.tsv": {
+   "rows": 2940,
+   "sha256": "20a26c05e75ffde282ac4e25f0b4a9bfa3a43c332679bcc48c191a9f1abe1487"
+  },
+  "b1_202603_rx.tsv": {
+   "rows": 1774,
+   "sha256": "6f6a7d8cbacd0a158c06361d5dcbd8ddb7861c46846ccd5b2f0c30989f35454d"
+  },
+  "b1_202603_spots.tsv": {
+   "rows": 2143,
+   "sha256": "51a49720093b4bb95601b19c2e742cd26d0598147e7e5acc082c22c0a2b5ccb3"
+  },
+  "b1_202603_tx.tsv": {
+   "rows": 2187,
+   "sha256": "4f7fb80ffc7a616be112ea89481764cc5c49983052797eb206cf86a811175151"
+  },
+  "b1_202604_rx.tsv": {
+   "rows": 1972,
+   "sha256": "9fa305e7f916bf10b1ed8423485e60dd6cf0beb07879083c3a715e342e9fc2e9"
+  },
+  "b1_202604_spots.tsv": {
+   "rows": 3067,
+   "sha256": "b2591a155aa1a3aadf3e5b0391bbf143f67a3200c15ce90197d22383c63c580a"
+  },
+  "b1_202604_tx.tsv": {
+   "rows": 2177,
+   "sha256": "fea457b34591c1e83da551a17b13424a323576620742415d3b1125bf1c6171a8"
+  },
+  "b1_202605_rx.tsv": {
+   "rows": 2306,
+   "sha256": "e344ba265578584d7e1d35bd229c5ed0b051d8f5e16daaf956786fcc0a3213e9"
+  },
+  "b1_202605_spots.tsv": {
+   "rows": 4265,
+   "sha256": "2e28dfb833c8254a458a62d57224d5043307c6b700c8386c0c880d1bfcb25972"
+  },
+  "b1_202605_tx.tsv": {
+   "rows": 2079,
+   "sha256": "b9eab7fade08ce6847117992e6a1fda5bda90ef342e7c6723eaecfb434a0a216"
+  },
+  "b1_202606_rx.tsv": {
+   "rows": 1862,
+   "sha256": "0c09aaebfaeb579398f31057b19d4ee19b3e61bba06e0f7cb540c7b49ae3ef6a"
+  },
+  "b1_202606_spots.tsv": {
+   "rows": 2754,
+   "sha256": "ccecc70af89aa943e894fcefe767c62f5e38b0970665b8933b40fcff71402778"
+  },
+  "b1_202606_tx.tsv": {
+   "rows": 1554,
+   "sha256": "e034ae3c5f039a5bc495cd189f1755b019297519dd0e37545778ad3791c23012"
+  },
+  "b1_202607_rx.tsv": {
+   "rows": 865,
+   "sha256": "43a1da760b59f8a6546a4113ce68c06bcc4801e1b22a31668e96ce996b64991e"
+  },
+  "b1_202607_spots.tsv": {
+   "rows": 1055,
+   "sha256": "54b2c93735e17f3509b35efff705c052914596492852ea6e12f582d845ccdf05"
+  },
+  "b1_202607_tx.tsv": {
+   "rows": 1092,
+   "sha256": "d5d63eb6efbd6c11e5d38d5781c941fcad13e0833ee1deb741f1f188015d9bf5"
+  },
+  "b1_202608_rx.tsv": {
+   "rows": 2731,
+   "sha256": "1120ac6e7b0e14dbeea7f0fea1a76ffc45361a6ffcf565c17abc8a2736c6be84"
+  },
+  "b1_202608_spots.tsv": {
+   "rows": 7786,
+   "sha256": "28565b258d933130b9f0bf716a76a1ee9281aa1800c9b98cffa506b5a1d105d0"
+  },
+  "b1_202608_tx.tsv": {
+   "rows": 2471,
+   "sha256": "d502a9657eccb8f3006328ccf344942e52505a794e113e025c3517b09c5b1806"
+  },
+  "b1_202609_rx.tsv": {
+   "rows": 2848,
+   "sha256": "4390b8677137cf7b5f3730469c44ca3a5563f78f1bd22c2d9fbf8e63e905c9c2"
+  },
+  "b1_202609_spots.tsv": {
+   "rows": 6902,
+   "sha256": "0ba30a0e6ff83b8087eeaaa88dbac03e1dcf05213c02c21c5a59a7bbef93e83e"
+  },
+  "b1_202609_tx.tsv": {
+   "rows": 2475,
+   "sha256": "2c1bd620e526d40e0f8704cb6e7eae544a3ac6080f5e5cf606f67e24bd39a198"
+  },
+  "b1_202610_rx.tsv": {
+   "rows": 3624,
+   "sha256": "035df9cfee58c8242f90e286ee07520a499b5cf47d4c4a09681a94f9cc245703"
+  },
+  "b1_202610_spots.tsv": {
+   "rows": 5343,
+   "sha256": "d15a4edf3c6b860f97968c636b5349fafc714917cad2305434e31ea25f939f4a"
+  },
+  "b1_202610_tx.tsv": {
+   "rows": 2380,
+   "sha256": "272c6f5324770ded73ab3fa6ec979221c158e302be0458ba87f4f0c686206b17"
+  },
+  "b1_202611_rx.tsv": {
+   "rows": 3132,
+   "sha256": "2bc58f41bbcf5ddf57d9fe2779273038898a736720aacc431c07a55e00ba3af9"
+  },
+  "b1_202611_spots.tsv": {
+   "rows": 5522,
+   "sha256": "04a426164d1602953358268bf7f5e5db2a7571a989ecce71153f77a8ebdd630a"
+  },
+  "b1_202611_tx.tsv": {
+   "rows": 2746,
+   "sha256": "47d0df170fa0a3cfa5cb849bfcb9fb36540eb5bce9671a3b07a3b488c9af970b"
+  },
+  "b3_202512_rx.tsv": {
+   "rows": 2885,
+   "sha256": "a5a77d24885c094498aa8a485311adaf86fa9e306d0106320733ff7ff24c08c3"
+  },
+  "b3_202512_spots.tsv": {
+   "rows": 10917,
+   "sha256": "4c5a068501a569c67e9fcbbc4b0c0746b82c048d28f975183e0b47c10f46908f"
+  },
+  "b3_202512_tx.tsv": {
+   "rows": 5551,
+   "sha256": "56e43cba83c18f6473a7bc552cd370aa20cadfe7d6f259f86b919d8e6e8485a1"
+  },
+  "b3_202601_rx.tsv": {
+   "rows": 3081,
+   "sha256": "4a004c65bd2a99442d8715cd309534dc2ac3024572361bb12059a51b88936c55"
+  },
+  "b3_202601_spots.tsv": {
+   "rows": 19622,
+   "sha256": "a9e4c93728087142aabf01b87a0ab234e4af1b240efbd47456f60c5c29664cba"
+  },
+  "b3_202601_tx.tsv": {
+   "rows": 7369,
+   "sha256": "580039300ccf075993b317ca2f99400c5eb19495b6f6c67205a1695407afb1b1"
+  },
+  "b3_202602_rx.tsv": {
+   "rows": 2890,
+   "sha256": "5309f7a695f766918f1eedd86bc535a7b31a7962300bf21189a44372c6f3da45"
+  },
+  "b3_202602_spots.tsv": {
+   "rows": 11409,
+   "sha256": "0d24fcf074ddd3883457c9cef94a0fe997f067fadac7972f59ef432c1dd94ffa"
+  },
+  "b3_202602_tx.tsv": {
+   "rows": 6378,
+   "sha256": "44eb4f7884e907d619985671659f3f6c857f1a457ceddb043fe7b3b5ae12a0ee"
+  },
+  "b3_202603_rx.tsv": {
+   "rows": 2816,
+   "sha256": "83d88c94162d9bc547ac9a6baa8798de8d1f313256f73c9b52f95f99e19e58e2"
+  },
+  "b3_202603_spots.tsv": {
+   "rows": 17271,
+   "sha256": "e070c4bd9374a4d3d2928cf511e3cae3da1129984b5199c24c64a57e5aa5b5a8"
+  },
+  "b3_202603_tx.tsv": {
+   "rows": 6758,
+   "sha256": "17bd5b6378725e983bfbd3ca136cfa989449bd1a8f60e8a88ee843c9af6b83ea"
+  },
+  "b3_202604_rx.tsv": {
+   "rows": 3730,
+   "sha256": "e1c91260fe147d557eac36b887e1bbbfc50dae05bf14f4f79a192277a4c23a2b"
+  },
+  "b3_202604_spots.tsv": {
+   "rows": 17667,
+   "sha256": "bc42d55cf47d65062b43063e4edb6c1f35ce1ed3bd2dea14a6c096d90861ec49"
+  },
+  "b3_202604_tx.tsv": {
+   "rows": 6102,
+   "sha256": "03698c67322afeef6c0b4e4219193587a3d5eaa387bcb4d8aa6831daf853e0aa"
+  },
+  "b3_202605_rx.tsv": {
+   "rows": 3622,
+   "sha256": "66b87d56bcd070a23ea72f30e37c01273db67b7132d5fe00284b2fd32014fa35"
+  },
+  "b3_202605_spots.tsv": {
+   "rows": 20612,
+   "sha256": "173a890b2ab3e9085b7632fb8b3057a1cd9fa3b351120fa1a4e993fc91c58750"
+  },
+  "b3_202605_tx.tsv": {
+   "rows": 6115,
+   "sha256": "cb9c229b5fc9f27c155dc676ea1dbe986f48803d8cf3ee06c2f03239b76b9a84"
+  },
+  "b3_202606_rx.tsv": {
+   "rows": 2955,
+   "sha256": "83b0504a20503e61eafff8b7db0e1d4239aa3931fdea169ca024ae94baf0d620"
+  },
+  "b3_202606_spots.tsv": {
+   "rows": 14248,
+   "sha256": "e45b001b796471434eebfd9d7ad05fa36493717b07e58ae3a33d741f1d981745"
+  },
+  "b3_202606_tx.tsv": {
+   "rows": 4875,
+   "sha256": "eca6318dea61637bb58d54bcc324022a19fd60dfd606b1b281df0887539d58d3"
+  },
+  "b3_202607_rx.tsv": {
+   "rows": 1401,
+   "sha256": "38ec9546523e18e9b94ff7eba9328559e44c350c0235988481639962e3d6b66b"
+  },
+  "b3_202607_spots.tsv": {
+   "rows": 5060,
+   "sha256": "317219c647d8a15f3953bc78862c0d9e3cd09194dd9b32cc7094ca962a44df5e"
+  },
+  "b3_202607_tx.tsv": {
+   "rows": 4365,
+   "sha256": "7e27d5f5a578cb0b944d716b26d0895395d5419e8299ef8e27ddc9e6b259287b"
+  },
+  "b3_202608_rx.tsv": {
+   "rows": 3564,
+   "sha256": "e091d27fb38d42b96bc51c2185755ab1f8b059cfeee2e909d0ab965667f8a05d"
+  },
+  "b3_202608_spots.tsv": {
+   "rows": 18771,
+   "sha256": "6c9f910ee4e7c0d0ac2b686e8cfaa56e1db51f8c355b2669528ee1d3060c8f6f"
+  },
+  "b3_202608_tx.tsv": {
+   "rows": 7029,
+   "sha256": "0c02f2261f9bdd88d1604f852ff41c421c2523bf9d40eaabaeb964c34456732e"
+  },
+  "b3_202609_rx.tsv": {
+   "rows": 3706,
+   "sha256": "3006fb447f75cee11e5cea803bb87f2b078feafcd562cb927a7feb5da880a4ad"
+  },
+  "b3_202609_spots.tsv": {
+   "rows": 23483,
+   "sha256": "ef879f0a593e947fd1251c05214ff05c2671d26994de444ca033438abaf54311"
+  },
+  "b3_202609_tx.tsv": {
+   "rows": 6839,
+   "sha256": "3d4a28410b3ab3be2090757abdadf1ad950a505bcf56df1f16acc6c15352b566"
+  },
+  "b3_202610_rx.tsv": {
+   "rows": 5343,
+   "sha256": "477eafc347cab0e6708a2fd84debc8d09ff6fb893bc8ca294c3d2ec5a73e728e"
+  },
+  "b3_202610_spots.tsv": {
+   "rows": 37331,
+   "sha256": "dc98237b2099ab15fc632b181ff397bf1fc05368da9e53ce3beb77a41017dd92"
+  },
+  "b3_202610_tx.tsv": {
+   "rows": 7852,
+   "sha256": "4f0b4c6174173ede89858791b4711c32e09a856e7956ada3fb5325d8f6309ef6"
+  },
+  "b3_202611_rx.tsv": {
+   "rows": 3678,
+   "sha256": "e49dac035b9ad02307ebb59df52d825f9278f8bcc97561bc1f6d18d778a1a7f1"
+  },
+  "b3_202611_spots.tsv": {
+   "rows": 16830,
+   "sha256": "d31a3e1c2ffc72c3ab46f43c7f550b63580933e0a8ba6c157a84bbca136c10a5"
+  },
+  "b3_202611_tx.tsv": {
+   "rows": 6339,
+   "sha256": "c47bd7b06cdf40ba20bab97100e66430cd15be92701c6987a8d9ac2b0161c5c8"
+  },
+  "b5_202512_rx.tsv": {
+   "rows": 2137,
+   "sha256": "5a53dcc6db776feb0f64aedb507fdab38a22c83e3878cbed5461e6610d7bec13"
+  },
+  "b5_202512_spots.tsv": {
+   "rows": 3122,
+   "sha256": "efe58a95c617b4e9394fc8ebca5c6de8863807b420bd78eb33a29718a39cd89c"
+  },
+  "b5_202512_tx.tsv": {
+   "rows": 3775,
+   "sha256": "866749a011168dcc836ec2e5529b31c15c693cb7c43811704d62870d8c8d479b"
+  },
+  "b5_202601_rx.tsv": {
+   "rows": 2566,
+   "sha256": "db3ee87e2ae8bce25aec0b3317933811a30a11b2ece916f37d279b81c69188e8"
+  },
+  "b5_202601_spots.tsv": {
+   "rows": 5619,
+   "sha256": "acb3112feeddd7b7ae33093cfcf909b87b849380633620039c3a333afc4e4f69"
+  },
+  "b5_202601_tx.tsv": {
+   "rows": 4345,
+   "sha256": "6fdbcd5148d0991b58903dc318cc9eb1cb929c8056374ed8aa1218da50ce1515"
+  },
+  "b5_202602_rx.tsv": {
+   "rows": 3149,
+   "sha256": "c204bdaa0a27123037c86904c8eed7ddf9202e632c9b9e3394b3bd337333688d"
+  },
+  "b5_202602_spots.tsv": {
+   "rows": 6906,
+   "sha256": "4ca2e6fba2ec60edfb2d7d0e2c9341687d1ebc92f214b6a14a3f2a6cc2518b36"
+  },
+  "b5_202602_tx.tsv": {
+   "rows": 4131,
+   "sha256": "44eb4cd737f100081bfd1a134559f5cfa0d7f183363286d50b0aa0bb09683292"
+  },
+  "b5_202603_rx.tsv": {
+   "rows": 2891,
+   "sha256": "e9ba5563ae9bb55d58887094650f48b5216ce7eec8ca249f803e439a3fdbf510"
+  },
+  "b5_202603_spots.tsv": {
+   "rows": 6725,
+   "sha256": "ea031fe470387a3bfdba9fae473b1b11e3e22a74d88e4540a70cbdf61eeb57ba"
+  },
+  "b5_202603_tx.tsv": {
+   "rows": 4204,
+   "sha256": "ec28f42c19030103d410169596c5b795b10ddde59080bfe86bfd8c3a5c469d3f"
+  },
+  "b5_202604_rx.tsv": {
+   "rows": 2596,
+   "sha256": "3e07bf70cdbc7794be4aaca559f97f4c275aa761194d2a374f4eb290654fa016"
+  },
+  "b5_202604_spots.tsv": {
+   "rows": 3931,
+   "sha256": "b04874f2622b6589c62ba20ac52895a73ab18c70338ecfd9a17f94b4f7129a85"
+  },
+  "b5_202604_tx.tsv": {
+   "rows": 3844,
+   "sha256": "5776624fcc96166a4b08495b0b8921c78cd158ae72d3b1bca71670f47a60da66"
+  },
+  "b5_202605_rx.tsv": {
+   "rows": 3009,
+   "sha256": "e70dac9e8e42d563d36750f952b695ffddda7a27d2032eb1fd086e8150a5effb"
+  },
+  "b5_202605_spots.tsv": {
+   "rows": 6058,
+   "sha256": "e19f0821e9d0b0c5e6b4bcb4e012c499efe9eee8fd8679a51d64cd0e056eea9f"
+  },
+  "b5_202605_tx.tsv": {
+   "rows": 4084,
+   "sha256": "454f0f0bdf3cdbfec60484b7a31f7bcf4926f7ae68aa5d7355cc62732c1cca7b"
+  },
+  "b5_202606_rx.tsv": {
+   "rows": 2920,
+   "sha256": "c0e1d7a29d1aa5a12101c04cfa72d4ac798c745cc88ada541cde0736b193abb5"
+  },
+  "b5_202606_spots.tsv": {
+   "rows": 5072,
+   "sha256": "a43b55f7b53d1d039498e95cb4ef34f9a55b8c6d384b6f66775631440c2685b6"
+  },
+  "b5_202606_tx.tsv": {
+   "rows": 3653,
+   "sha256": "d946dbcb8ee62e158a71bc25a2902f1a63de42fe2316fbdaab8ecaa9932f1a91"
+  },
+  "b5_202607_rx.tsv": {
+   "rows": 896,
+   "sha256": "c938ad368491ba7446de87b3852ba6c0e13ac48ecc40506a5bd113d7d7fe48f7"
+  },
+  "b5_202607_spots.tsv": {
+   "rows": 1191,
+   "sha256": "4a719f4a75d4e0a563cdf5ba0041632b03790592f8e52e268afe1232d84e52ee"
+  },
+  "b5_202607_tx.tsv": {
+   "rows": 2857,
+   "sha256": "4fdaa761e90460ed0dad0ecd85f7def6720f7c3ebe011b7167dfd8bfbb6e91c9"
+  },
+  "b5_202608_rx.tsv": {
+   "rows": 2858,
+   "sha256": "a49cd836f6253a00bb6c94f29da7cf38b64ced937061dac4680d128c20fe8579"
+  },
+  "b5_202608_spots.tsv": {
+   "rows": 5264,
+   "sha256": "e443bcbba80e31a4509cf634fa4e4fbd406fb732f00d39083f4c7c931ea743c5"
+  },
+  "b5_202608_tx.tsv": {
+   "rows": 4387,
+   "sha256": "2a792d043948db8e2518314ffb722d330656254883854eafb4ac54d5d08c254e"
+  },
+  "b5_202609_rx.tsv": {
+   "rows": 2185,
+   "sha256": "b2c260a68f72e6fc59937f530654e3fbe8f7549d002ab4265bf2c906fffccbe5"
+  },
+  "b5_202609_spots.tsv": {
+   "rows": 2088,
+   "sha256": "37ec48918047159cdbce6e19036f2903a91131df47bae1f4307c2422b5643de3"
+  },
+  "b5_202609_tx.tsv": {
+   "rows": 3690,
+   "sha256": "c73f3755e675c2bb5a56d6c3efb1bf3dd25f4f5ef2d2d7b015b408c6154454cf"
+  },
+  "b5_202610_rx.tsv": {
+   "rows": 2987,
+   "sha256": "6ad7b6d57a1a695bfec1683d4781c18058b607f56559fc2760d6fa82611ed6c9"
+  },
+  "b5_202610_spots.tsv": {
+   "rows": 2794,
+   "sha256": "d14b44d4e25f38d47468c727300181c68ac1c27d4384356dbccde700c34577e0"
+  },
+  "b5_202610_tx.tsv": {
+   "rows": 3775,
+   "sha256": "6687ac8cfd3b0cf2b504bca737a474a1848cb0a9fd6c6cb0c1c023f7abc84520"
+  },
+  "b5_202611_rx.tsv": {
+   "rows": 2787,
+   "sha256": "5daa0fd7a3768372a8357f1f9d05a099861f216ef53558fed410d1e46091e12c"
+  },
+  "b5_202611_spots.tsv": {
+   "rows": 2741,
+   "sha256": "1b80ce23109b1999ec5eb29e034a9f77ad0f4f80ad324fb9e1b7c3e87a16401b"
+  },
+  "b5_202611_tx.tsv": {
+   "rows": 2665,
+   "sha256": "789224ccf2223e52fcfcc0f078464b7b34b693494dd5763129e749f5023ccbe5"
+  },
+  "b7_202512_rx.tsv": {
+   "rows": 6696,
+   "sha256": "0d7337c249da2f01cf04be727d6bdd3224f459dca26b8c1864ed52f1438f2266"
+  },
+  "b7_202512_spots.tsv": {
+   "rows": 26442,
+   "sha256": "51414001157b783364cf6f0f4a4f0179495da6b8a73718975ecd64c2b14c48f0"
+  },
+  "b7_202512_tx.tsv": {
+   "rows": 7907,
+   "sha256": "6f5d59b1e81682ed97d373231553f696674ddcf64aa20e75b70629a196f52fde"
+  },
+  "b7_202601_rx.tsv": {
+   "rows": 5536,
+   "sha256": "23e4195d8b658fc1d720126911d57a20a343e95eeaa547ac57b681902cd15d00"
+  },
+  "b7_202601_spots.tsv": {
+   "rows": 19002,
+   "sha256": "c25b6c75977d8586bc17fb3c4b36cead7d7ecd93ddb359825ee658243dee120a"
+  },
+  "b7_202601_tx.tsv": {
+   "rows": 8700,
+   "sha256": "b38571d26ff4a7a808f61797d3f85ca7769b1f57b0390b1400c0e9702308c19b"
+  },
+  "b7_202602_rx.tsv": {
+   "rows": 5603,
+   "sha256": "61f93510a20bdebda48be57f9f9c66187f1ff5cfa5230af18130c3f3cdb07d3d"
+  },
+  "b7_202602_spots.tsv": {
+   "rows": 26269,
+   "sha256": "0df8b2672674288546b9f2345e5f1ad1efff5644af9d53a3b0f2d99dc19a41be"
+  },
+  "b7_202602_tx.tsv": {
+   "rows": 8450,
+   "sha256": "1be88b686b41811b49bd7667b9831464ec2b21a4acec7959e6a2d4e64930f97b"
+  },
+  "b7_202603_rx.tsv": {
+   "rows": 5439,
+   "sha256": "2539114865788918a7c8688d6fa6c80c9bfee8b15141d565d8786518ffbf264a"
+  },
+  "b7_202603_spots.tsv": {
+   "rows": 29018,
+   "sha256": "f0254678dd700c7668d5beae78ec09ca8c41c4fa771359e3c42b4c9b0be6db01"
+  },
+  "b7_202603_tx.tsv": {
+   "rows": 9153,
+   "sha256": "5b352039c2a3df4ba6baf79a6e03d8c79ed9caa01c7df4c381eec23ea20bf4e7"
+  },
+  "b7_202604_rx.tsv": {
+   "rows": 5465,
+   "sha256": "1f0cd134120b2e0556cdbec4720485523ab3a9304048af79913d6fb7c8dd0824"
+  },
+  "b7_202604_spots.tsv": {
+   "rows": 8779,
+   "sha256": "01f4080569448cb35fc561c5eed909866de551aa8ab8e72091882d057b562b5a"
+  },
+  "b7_202604_tx.tsv": {
+   "rows": 8448,
+   "sha256": "12df8e6f7dc3c0462bf4052f16e482437562d2ca5b3421d8b1737bb21a527f42"
+  },
+  "b7_202605_rx.tsv": {
+   "rows": 6134,
+   "sha256": "5d94d3a4640f254bce33c3630293d51eea914fde1d44252f0a4176da0813612e"
+  },
+  "b7_202605_spots.tsv": {
+   "rows": 18281,
+   "sha256": "09b20c572195a15afdc7eee2554c167ea0c37834f9f3eb509acfa88f7d7ba967"
+  },
+  "b7_202605_tx.tsv": {
+   "rows": 10452,
+   "sha256": "aaad4455d638e2aee5b4922da1342e4217a9675b012fa256e7120219ef4b15c4"
+  },
+  "b7_202606_rx.tsv": {
+   "rows": 4722,
+   "sha256": "1d1a748d93db1a3b357f989b503c3169b8b165b40d1ad536e55f2bc0adcc1d6b"
+  },
+  "b7_202606_spots.tsv": {
+   "rows": 14809,
+   "sha256": "d14d0aeb5d7701f26890bccd3a734c94eed7d4df98903a9340fa9b750df67c97"
+  },
+  "b7_202606_tx.tsv": {
+   "rows": 9353,
+   "sha256": "d634d040d03fda99fea68cc0b1ed75137dd12cc97876d967492549f7d4dcf983"
+  },
+  "b7_202607_rx.tsv": {
+   "rows": 3739,
+   "sha256": "38112388494d6726644024a3a8d3513cdab64f6020551a63d8c5891a541f4279"
+  },
+  "b7_202607_spots.tsv": {
+   "rows": 10067,
+   "sha256": "260076bbfa909d519d80ea009079a9e797f5cf956bf91612f1db4d27ffb6e997"
+  },
+  "b7_202607_tx.tsv": {
+   "rows": 8705,
+   "sha256": "3bbe7053787eca8517c4cbd93faf6b86208f03fa50bf9db341d16c74b226a8ed"
+  },
+  "b7_202608_rx.tsv": {
+   "rows": 7322,
+   "sha256": "0eb333d27c9a061f1ce9e373a084822ba641e0326817f9e6216c6c44d6c0dd20"
+  },
+  "b7_202608_spots.tsv": {
+   "rows": 25562,
+   "sha256": "38970de316b498fa23342264bdd9b13f50e93b585aa2a4474ee94e5b5198732f"
+  },
+  "b7_202608_tx.tsv": {
+   "rows": 11899,
+   "sha256": "67192e5df474d06ff35f4a6406a5a8024943486e3c6ebbba43bbffc8fe65f9f5"
+  },
+  "b7_202609_rx.tsv": {
+   "rows": 5931,
+   "sha256": "cc6aea5a5498d8e3c29cb5a4f4ef48adbfc85292f9a0d63e76f622cd60ce1f87"
+  },
+  "b7_202609_spots.tsv": {
+   "rows": 15314,
+   "sha256": "394107fbe9ea5f39dcae213c634508ef1b9de774842c8b95d5db2d82aade195a"
+  },
+  "b7_202609_tx.tsv": {
+   "rows": 10163,
+   "sha256": "208909d324fd69dc42de015dfab7027b97f40c25af26e8f40fca2e0fd6de1feb"
+  },
+  "b7_202610_rx.tsv": {
+   "rows": 6467,
+   "sha256": "9428182dc757181b2bffbbed6ad5f702cc0a2bc9b87c6cdfae66e8c7819b0010"
+  },
+  "b7_202610_spots.tsv": {
+   "rows": 14499,
+   "sha256": "0e4bb0f069fdb8de2ea8be9495777ad1572805c0a93839040bd93c2826d7e8aa"
+  },
+  "b7_202610_tx.tsv": {
+   "rows": 8883,
+   "sha256": "6c64378d3da7bfe26ed259dab3b24fa827d0ddf43ac63a16cc18529c7b59c3ef"
+  },
+  "b7_202611_rx.tsv": {
+   "rows": 6177,
+   "sha256": "da76904864928efc2d1a937861a3bd4de7d855a1713e4f71b858373b42de84ab"
+  },
+  "b7_202611_spots.tsv": {
+   "rows": 19827,
+   "sha256": "9ba3a6c980c4359b5f6c1f162aad1c50dcb9292e8d0d139992adc686c2e3a56b"
+  },
+  "b7_202611_tx.tsv": {
+   "rows": 8150,
+   "sha256": "12bb99f170e2417c11b91f4681bbe56e1f718bce21f8399b78847aeff876bb07"
+  }
+ },
+ "queries": {
+  "b10_202512_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 10 AND time >= '2025-12-01 00:00:00' AND time < '2026-01-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b10_202512_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 10 AND time >= '2025-12-01 00:00:00' AND time < '2026-01-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b10_202512_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 10 AND time >= '2025-12-01 00:00:00' AND time < '2026-01-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b10_202601_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 10 AND time >= '2026-01-01 00:00:00' AND time < '2026-02-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b10_202601_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 10 AND time >= '2026-01-01 00:00:00' AND time < '2026-02-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b10_202601_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 10 AND time >= '2026-01-01 00:00:00' AND time < '2026-02-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b10_202602_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 10 AND time >= '2026-02-01 00:00:00' AND time < '2026-03-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b10_202602_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 10 AND time >= '2026-02-01 00:00:00' AND time < '2026-03-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b10_202602_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 10 AND time >= '2026-02-01 00:00:00' AND time < '2026-03-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b10_202603_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 10 AND time >= '2026-03-01 00:00:00' AND time < '2026-04-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b10_202603_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 10 AND time >= '2026-03-01 00:00:00' AND time < '2026-04-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b10_202603_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 10 AND time >= '2026-03-01 00:00:00' AND time < '2026-04-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b10_202604_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 10 AND time >= '2026-04-01 00:00:00' AND time < '2026-05-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b10_202604_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 10 AND time >= '2026-04-01 00:00:00' AND time < '2026-05-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b10_202604_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 10 AND time >= '2026-04-01 00:00:00' AND time < '2026-05-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b10_202605_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 10 AND time >= '2026-05-01 00:00:00' AND time < '2026-06-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b10_202605_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 10 AND time >= '2026-05-01 00:00:00' AND time < '2026-06-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b10_202605_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 10 AND time >= '2026-05-01 00:00:00' AND time < '2026-06-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b10_202606_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 10 AND time >= '2026-06-01 00:00:00' AND time < '2026-07-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b10_202606_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 10 AND time >= '2026-06-01 00:00:00' AND time < '2026-07-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b10_202606_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 10 AND time >= '2026-06-01 00:00:00' AND time < '2026-07-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b10_202607_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 10 AND time >= '2026-07-01 00:00:00' AND time < '2026-08-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b10_202607_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 10 AND time >= '2026-07-01 00:00:00' AND time < '2026-08-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b10_202607_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 10 AND time >= '2026-07-01 00:00:00' AND time < '2026-08-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b10_202608_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 10 AND time >= '2026-08-01 00:00:00' AND time < '2026-09-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b10_202608_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 10 AND time >= '2026-08-01 00:00:00' AND time < '2026-09-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b10_202608_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 10 AND time >= '2026-08-01 00:00:00' AND time < '2026-09-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b10_202609_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 10 AND time >= '2026-09-01 00:00:00' AND time < '2026-10-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b10_202609_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 10 AND time >= '2026-09-01 00:00:00' AND time < '2026-10-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b10_202609_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 10 AND time >= '2026-09-01 00:00:00' AND time < '2026-10-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b10_202610_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 10 AND time >= '2026-10-01 00:00:00' AND time < '2026-11-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b10_202610_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 10 AND time >= '2026-10-01 00:00:00' AND time < '2026-11-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b10_202610_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 10 AND time >= '2026-10-01 00:00:00' AND time < '2026-11-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b10_202611_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 10 AND time >= '2026-11-01 00:00:00' AND time < '2026-12-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b10_202611_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 10 AND time >= '2026-11-01 00:00:00' AND time < '2026-12-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b10_202611_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 10 AND time >= '2026-11-01 00:00:00' AND time < '2026-12-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b1_202512_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 1 AND time >= '2025-12-01 00:00:00' AND time < '2026-01-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b1_202512_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 1 AND time >= '2025-12-01 00:00:00' AND time < '2026-01-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b1_202512_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 1 AND time >= '2025-12-01 00:00:00' AND time < '2026-01-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b1_202601_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 1 AND time >= '2026-01-01 00:00:00' AND time < '2026-02-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b1_202601_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 1 AND time >= '2026-01-01 00:00:00' AND time < '2026-02-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b1_202601_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 1 AND time >= '2026-01-01 00:00:00' AND time < '2026-02-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b1_202602_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 1 AND time >= '2026-02-01 00:00:00' AND time < '2026-03-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b1_202602_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 1 AND time >= '2026-02-01 00:00:00' AND time < '2026-03-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b1_202602_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 1 AND time >= '2026-02-01 00:00:00' AND time < '2026-03-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b1_202603_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 1 AND time >= '2026-03-01 00:00:00' AND time < '2026-04-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b1_202603_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 1 AND time >= '2026-03-01 00:00:00' AND time < '2026-04-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b1_202603_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 1 AND time >= '2026-03-01 00:00:00' AND time < '2026-04-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b1_202604_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 1 AND time >= '2026-04-01 00:00:00' AND time < '2026-05-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b1_202604_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 1 AND time >= '2026-04-01 00:00:00' AND time < '2026-05-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b1_202604_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 1 AND time >= '2026-04-01 00:00:00' AND time < '2026-05-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b1_202605_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 1 AND time >= '2026-05-01 00:00:00' AND time < '2026-06-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b1_202605_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 1 AND time >= '2026-05-01 00:00:00' AND time < '2026-06-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b1_202605_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 1 AND time >= '2026-05-01 00:00:00' AND time < '2026-06-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b1_202606_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 1 AND time >= '2026-06-01 00:00:00' AND time < '2026-07-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b1_202606_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 1 AND time >= '2026-06-01 00:00:00' AND time < '2026-07-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b1_202606_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 1 AND time >= '2026-06-01 00:00:00' AND time < '2026-07-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b1_202607_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 1 AND time >= '2026-07-01 00:00:00' AND time < '2026-08-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b1_202607_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 1 AND time >= '2026-07-01 00:00:00' AND time < '2026-08-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b1_202607_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 1 AND time >= '2026-07-01 00:00:00' AND time < '2026-08-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b1_202608_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 1 AND time >= '2026-08-01 00:00:00' AND time < '2026-09-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b1_202608_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 1 AND time >= '2026-08-01 00:00:00' AND time < '2026-09-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b1_202608_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 1 AND time >= '2026-08-01 00:00:00' AND time < '2026-09-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b1_202609_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 1 AND time >= '2026-09-01 00:00:00' AND time < '2026-10-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b1_202609_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 1 AND time >= '2026-09-01 00:00:00' AND time < '2026-10-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b1_202609_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 1 AND time >= '2026-09-01 00:00:00' AND time < '2026-10-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b1_202610_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 1 AND time >= '2026-10-01 00:00:00' AND time < '2026-11-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b1_202610_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 1 AND time >= '2026-10-01 00:00:00' AND time < '2026-11-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b1_202610_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 1 AND time >= '2026-10-01 00:00:00' AND time < '2026-11-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b1_202611_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 1 AND time >= '2026-11-01 00:00:00' AND time < '2026-12-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b1_202611_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 1 AND time >= '2026-11-01 00:00:00' AND time < '2026-12-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b1_202611_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 1 AND time >= '2026-11-01 00:00:00' AND time < '2026-12-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b3_202512_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 3 AND time >= '2025-12-01 00:00:00' AND time < '2026-01-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b3_202512_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 3 AND time >= '2025-12-01 00:00:00' AND time < '2026-01-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b3_202512_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 3 AND time >= '2025-12-01 00:00:00' AND time < '2026-01-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b3_202601_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 3 AND time >= '2026-01-01 00:00:00' AND time < '2026-02-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b3_202601_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 3 AND time >= '2026-01-01 00:00:00' AND time < '2026-02-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b3_202601_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 3 AND time >= '2026-01-01 00:00:00' AND time < '2026-02-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b3_202602_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 3 AND time >= '2026-02-01 00:00:00' AND time < '2026-03-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b3_202602_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 3 AND time >= '2026-02-01 00:00:00' AND time < '2026-03-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b3_202602_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 3 AND time >= '2026-02-01 00:00:00' AND time < '2026-03-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b3_202603_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 3 AND time >= '2026-03-01 00:00:00' AND time < '2026-04-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b3_202603_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 3 AND time >= '2026-03-01 00:00:00' AND time < '2026-04-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b3_202603_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 3 AND time >= '2026-03-01 00:00:00' AND time < '2026-04-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b3_202604_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 3 AND time >= '2026-04-01 00:00:00' AND time < '2026-05-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b3_202604_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 3 AND time >= '2026-04-01 00:00:00' AND time < '2026-05-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b3_202604_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 3 AND time >= '2026-04-01 00:00:00' AND time < '2026-05-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b3_202605_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 3 AND time >= '2026-05-01 00:00:00' AND time < '2026-06-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b3_202605_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 3 AND time >= '2026-05-01 00:00:00' AND time < '2026-06-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b3_202605_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 3 AND time >= '2026-05-01 00:00:00' AND time < '2026-06-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b3_202606_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 3 AND time >= '2026-06-01 00:00:00' AND time < '2026-07-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b3_202606_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 3 AND time >= '2026-06-01 00:00:00' AND time < '2026-07-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b3_202606_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 3 AND time >= '2026-06-01 00:00:00' AND time < '2026-07-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b3_202607_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 3 AND time >= '2026-07-01 00:00:00' AND time < '2026-08-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b3_202607_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 3 AND time >= '2026-07-01 00:00:00' AND time < '2026-08-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b3_202607_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 3 AND time >= '2026-07-01 00:00:00' AND time < '2026-08-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b3_202608_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 3 AND time >= '2026-08-01 00:00:00' AND time < '2026-09-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b3_202608_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 3 AND time >= '2026-08-01 00:00:00' AND time < '2026-09-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b3_202608_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 3 AND time >= '2026-08-01 00:00:00' AND time < '2026-09-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b3_202609_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 3 AND time >= '2026-09-01 00:00:00' AND time < '2026-10-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b3_202609_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 3 AND time >= '2026-09-01 00:00:00' AND time < '2026-10-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b3_202609_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 3 AND time >= '2026-09-01 00:00:00' AND time < '2026-10-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b3_202610_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 3 AND time >= '2026-10-01 00:00:00' AND time < '2026-11-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b3_202610_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 3 AND time >= '2026-10-01 00:00:00' AND time < '2026-11-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b3_202610_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 3 AND time >= '2026-10-01 00:00:00' AND time < '2026-11-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b3_202611_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 3 AND time >= '2026-11-01 00:00:00' AND time < '2026-12-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b3_202611_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 3 AND time >= '2026-11-01 00:00:00' AND time < '2026-12-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b3_202611_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 3 AND time >= '2026-11-01 00:00:00' AND time < '2026-12-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b5_202512_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 5 AND time >= '2025-12-01 00:00:00' AND time < '2026-01-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b5_202512_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 5 AND time >= '2025-12-01 00:00:00' AND time < '2026-01-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b5_202512_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 5 AND time >= '2025-12-01 00:00:00' AND time < '2026-01-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b5_202601_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 5 AND time >= '2026-01-01 00:00:00' AND time < '2026-02-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b5_202601_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 5 AND time >= '2026-01-01 00:00:00' AND time < '2026-02-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b5_202601_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 5 AND time >= '2026-01-01 00:00:00' AND time < '2026-02-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b5_202602_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 5 AND time >= '2026-02-01 00:00:00' AND time < '2026-03-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b5_202602_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 5 AND time >= '2026-02-01 00:00:00' AND time < '2026-03-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b5_202602_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 5 AND time >= '2026-02-01 00:00:00' AND time < '2026-03-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b5_202603_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 5 AND time >= '2026-03-01 00:00:00' AND time < '2026-04-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b5_202603_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 5 AND time >= '2026-03-01 00:00:00' AND time < '2026-04-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b5_202603_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 5 AND time >= '2026-03-01 00:00:00' AND time < '2026-04-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b5_202604_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 5 AND time >= '2026-04-01 00:00:00' AND time < '2026-05-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b5_202604_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 5 AND time >= '2026-04-01 00:00:00' AND time < '2026-05-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b5_202604_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 5 AND time >= '2026-04-01 00:00:00' AND time < '2026-05-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b5_202605_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 5 AND time >= '2026-05-01 00:00:00' AND time < '2026-06-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b5_202605_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 5 AND time >= '2026-05-01 00:00:00' AND time < '2026-06-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b5_202605_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 5 AND time >= '2026-05-01 00:00:00' AND time < '2026-06-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b5_202606_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 5 AND time >= '2026-06-01 00:00:00' AND time < '2026-07-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b5_202606_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 5 AND time >= '2026-06-01 00:00:00' AND time < '2026-07-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b5_202606_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 5 AND time >= '2026-06-01 00:00:00' AND time < '2026-07-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b5_202607_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 5 AND time >= '2026-07-01 00:00:00' AND time < '2026-08-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b5_202607_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 5 AND time >= '2026-07-01 00:00:00' AND time < '2026-08-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b5_202607_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 5 AND time >= '2026-07-01 00:00:00' AND time < '2026-08-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b5_202608_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 5 AND time >= '2026-08-01 00:00:00' AND time < '2026-09-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b5_202608_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 5 AND time >= '2026-08-01 00:00:00' AND time < '2026-09-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b5_202608_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 5 AND time >= '2026-08-01 00:00:00' AND time < '2026-09-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b5_202609_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 5 AND time >= '2026-09-01 00:00:00' AND time < '2026-10-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b5_202609_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 5 AND time >= '2026-09-01 00:00:00' AND time < '2026-10-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b5_202609_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 5 AND time >= '2026-09-01 00:00:00' AND time < '2026-10-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b5_202610_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 5 AND time >= '2026-10-01 00:00:00' AND time < '2026-11-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b5_202610_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 5 AND time >= '2026-10-01 00:00:00' AND time < '2026-11-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b5_202610_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 5 AND time >= '2026-10-01 00:00:00' AND time < '2026-11-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b5_202611_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 5 AND time >= '2026-11-01 00:00:00' AND time < '2026-12-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b5_202611_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 5 AND time >= '2026-11-01 00:00:00' AND time < '2026-12-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b5_202611_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 5 AND time >= '2026-11-01 00:00:00' AND time < '2026-12-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b7_202512_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 7 AND time >= '2025-12-01 00:00:00' AND time < '2026-01-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b7_202512_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 7 AND time >= '2025-12-01 00:00:00' AND time < '2026-01-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b7_202512_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 7 AND time >= '2025-12-01 00:00:00' AND time < '2026-01-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b7_202601_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 7 AND time >= '2026-01-01 00:00:00' AND time < '2026-02-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b7_202601_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 7 AND time >= '2026-01-01 00:00:00' AND time < '2026-02-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b7_202601_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 7 AND time >= '2026-01-01 00:00:00' AND time < '2026-02-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b7_202602_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 7 AND time >= '2026-02-01 00:00:00' AND time < '2026-03-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b7_202602_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 7 AND time >= '2026-02-01 00:00:00' AND time < '2026-03-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b7_202602_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 7 AND time >= '2026-02-01 00:00:00' AND time < '2026-03-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b7_202603_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 7 AND time >= '2026-03-01 00:00:00' AND time < '2026-04-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b7_202603_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 7 AND time >= '2026-03-01 00:00:00' AND time < '2026-04-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b7_202603_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 7 AND time >= '2026-03-01 00:00:00' AND time < '2026-04-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b7_202604_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 7 AND time >= '2026-04-01 00:00:00' AND time < '2026-05-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b7_202604_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 7 AND time >= '2026-04-01 00:00:00' AND time < '2026-05-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b7_202604_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 7 AND time >= '2026-04-01 00:00:00' AND time < '2026-05-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b7_202605_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 7 AND time >= '2026-05-01 00:00:00' AND time < '2026-06-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b7_202605_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 7 AND time >= '2026-05-01 00:00:00' AND time < '2026-06-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b7_202605_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 7 AND time >= '2026-05-01 00:00:00' AND time < '2026-06-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b7_202606_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 7 AND time >= '2026-06-01 00:00:00' AND time < '2026-07-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b7_202606_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 7 AND time >= '2026-06-01 00:00:00' AND time < '2026-07-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b7_202606_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 7 AND time >= '2026-06-01 00:00:00' AND time < '2026-07-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b7_202607_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 7 AND time >= '2026-07-01 00:00:00' AND time < '2026-08-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b7_202607_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 7 AND time >= '2026-07-01 00:00:00' AND time < '2026-08-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b7_202607_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 7 AND time >= '2026-07-01 00:00:00' AND time < '2026-08-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b7_202608_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 7 AND time >= '2026-08-01 00:00:00' AND time < '2026-09-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b7_202608_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 7 AND time >= '2026-08-01 00:00:00' AND time < '2026-09-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b7_202608_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 7 AND time >= '2026-08-01 00:00:00' AND time < '2026-09-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b7_202609_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 7 AND time >= '2026-09-01 00:00:00' AND time < '2026-10-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b7_202609_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 7 AND time >= '2026-09-01 00:00:00' AND time < '2026-10-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b7_202609_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 7 AND time >= '2026-09-01 00:00:00' AND time < '2026-10-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b7_202610_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 7 AND time >= '2026-10-01 00:00:00' AND time < '2026-11-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b7_202610_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 7 AND time >= '2026-10-01 00:00:00' AND time < '2026-11-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b7_202610_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 7 AND time >= '2026-10-01 00:00:00' AND time < '2026-11-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV",
+  "b7_202611_rx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, rx_sign, any(rx_lat), any(rx_lon) FROM wspr.rx WHERE band = 7 AND time >= '2026-11-01 00:00:00' AND time < '2026-12-01 00:00:00' AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, rx_sign FORMAT TSV",
+  "b7_202611_spots.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, rx_sign, snr FROM wspr.rx WHERE band = 7 AND time >= '2026-11-01 00:00:00' AND time < '2026-12-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 AND rx_lat BETWEEN 54.5 AND 57.8 AND rx_lon BETWEEN 8.0 AND 15.2 FORMAT TSV",
+  "b7_202611_tx.tsv": "SELECT toUnixTimestamp(toStartOfHour(time)) AS h, tx_sign, any(tx_lat), any(tx_lon) FROM wspr.rx WHERE band = 7 AND time >= '2026-11-01 00:00:00' AND time < '2026-12-01 00:00:00' AND tx_lat BETWEEN 54.5 AND 57.8 AND tx_lon BETWEEN 8.0 AND 15.2 GROUP BY h, tx_sign FORMAT TSV"
+ },
+ "source": "https://db1.wspr.live/ table wspr.rx"
+}
