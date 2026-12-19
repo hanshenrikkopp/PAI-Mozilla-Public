@@ -1,1 +1,4 @@
 evidence/llm/** -text
+connect/capsule/vectors/** -text
+evidence/sim/** -text
+evidence/trust/** -text

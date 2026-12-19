@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+- PAI Connect step S1: compact signed capsule format version 1 (`connect/capsule/`), reference primitives in plain Python checked against published test vectors and pyca/cryptography, 26 tests, capsule test vectors, and a CI step.
+- PAI Connect step S2: pre-registered protocol P-002, a deterministic LoRa channel simulator with the six required checks, and run 1 (1,680 runs) with published results; CI re-runs a sample.
+- PAI Connect step S3: pre-registered protocol P-003, role certificates (120 bytes) and revocations (81 bytes), a verifier, and run 1 on 600 generated messages.
+- Hypothesis R4 in simulation: pre-registered protocol P-004 (business relay stations, scenarios A–D), run 1 with 4,680 runs; naive forwarding on one shared channel did not meet the bar.
+- Protocol P-005 (selective relays and a separate business channel), run 1 with 6,120 runs; selective relaying met the pre-registered design goal in 7 of 24 combinations, all at SF7.
+- Literature review LR-001 (registered protocol and review) on crisis communication without networks, LoRa capacity, relaying, authenticated alerts, post-quantum options and older adults.
+- Mapping LR-002 (registered protocol and mapping) of communication pathways without internet or mobile networks, with a recommended combination and next tests.
+- Draft user-interface requirements U1–U16 for PAI Connect, tied to goals C1–C5 and accessibility standards.
+- Review LR-003 of existing technologies and solutions from neighbouring fields, with a source verification status file.
+
 ## 0.3 (19 December 2026)
 - Open licences: Apache-2.0 for code, CC BY 4.0 for documentation.
 - Communication simulator versions 0.1–0.3 published (55 tests), with a script that reproduces the recorded results exactly; checked in CI on Linux, macOS and Windows.

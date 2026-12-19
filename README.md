@@ -50,7 +50,18 @@ We report negative and blocked results alongside passing ones. Passing tests sho
 - [docs/RESEARCH_PLAN.md](docs/RESEARCH_PLAN.md): research questions, evaluation criteria and proposed milestones
 - [docs/LAYER_MODEL.md](docs/LAYER_MODEL.md): people-first layered research model
 - [docs/RELATED_WORK.md](docs/RELATED_WORK.md): existing work PAI builds on and compares against
+- [docs/literature/LR-001_review.md](docs/literature/LR-001_review.md): structured literature review for PAI Connect (protocol LR-001)
+- [docs/literature/LR-002_pathways.md](docs/literature/LR-002_pathways.md): mapping of communication pathways when the internet and mobile networks are down (protocol LR-002)
+- [docs/literature/LR-003_solutions.md](docs/literature/LR-003_solutions.md): existing technologies and solutions from neighbouring fields that PAI can reuse or learn from (protocol LR-003)
+- [docs/connect/UI_REQUIREMENTS.md](docs/connect/UI_REQUIREMENTS.md): draft user-interface requirements for PAI Connect (untested)
 - [docs/THREAT_MODEL.md](docs/THREAT_MODEL.md): what the preview protects against, and what it does not
+- [docs/connect/CONCEPT.md](docs/connect/CONCEPT.md): PAI Connect, the long-term communication research direction (concept, limits and test path; not the fellowship deliverable)
+- [connect/capsule](connect/capsule/README.md): PAI Connect step S1, a signed crisis message of 85 bytes (133 encrypted) with reference code, published test vectors and 26 tests
+- [connect/sim](connect/sim/README.md): PAI Connect step S2, a simulated LoRa channel under the pre-registered protocol P-002; results in [evidence/sim/P-002](evidence/sim/P-002/2026-12-19_run1/README.md)
+- [connect/trust](connect/trust/README.md): PAI Connect step S3, checking messages from authorities and health personnel against certificates stored before a crisis (protocol P-003); results in [evidence/trust/P-003](evidence/trust/P-003/2026-12-19_run1/README.md)
+- [evidence/sim/P-004](evidence/sim/P-004/2026-12-19_run1/README.md): local businesses as relay stations (hypothesis R4, protocol P-004); a negative result for naive forwarding on one shared channel
+- [evidence/sim/P-005](evidence/sim/P-005/2026-12-19_run1/README.md): selective relays and a separate business channel (protocol P-005); they meet the design goal at SF7 only
+- [docs/connect/ENTERPRISE_LAYER.md](docs/connect/ENTERPRISE_LAYER.md): businesses as a second layer, covering their own preparedness, what they would contribute and gain, and the related NIS2, CER and Danish rules (draft)
 - [docs/RESEARCH_LOG.md](docs/RESEARCH_LOG.md): dated record of what was done and where the evidence is
 - [docs/protocols/](docs/protocols/): pre-registered evaluation protocols
 - [docs/DATA_STATEMENT.md](docs/DATA_STATEMENT.md) and [docs/AI_USE.md](docs/AI_USE.md): data and AI-use statements

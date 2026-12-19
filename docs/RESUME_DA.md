@@ -1,7 +1,7 @@
 # PAI kort fortalt (letlæst dansk)
 
 **Hvad er PAI?**
-PAI er et uafhængigt forskningsprojekt fra Danmark. Det handler om, at alle skal kunne bruge digitale tjenester sikkert og selvstændigt. Også når internettet eller mobilnettet ikke virker.
+PAI står for *Personal Accessibility Initiative*. Det er et uafhængigt forskningsprojekt fra Danmark. Det handler om, at alle skal kunne bruge digitale tjenester sikkert og selvstændigt. Også når internettet eller mobilnettet ikke virker.
 
 **Hvem er det for?**
 Især ældre, personer med handicap og personer, der ikke er så vante med teknik. Ingen skal lades i stikken.

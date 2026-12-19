@@ -1,0 +1,54 @@
+[
+  {
+    "format": "PAI capsule v1",
+    "warning": "Test keys derived from public seeds. Never use them for real messages.",
+    "sender_seed": "PAI test vector: Alice",
+    "sender_sign_public_hex": "d7356b7d947918b4a7eed4e177b5085b5f34c5ffe8618b76b2f356cb90b7c869",
+    "sender_key_id_hex": "0cca9c09a51a3e59",
+    "recipient_seed": "PAI test vector: Helper",
+    "recipient_box_public_hex": "dbeeed5546804db00ea3cdbfc6219b26ce530c47dfde898363e39afa72a54377",
+    "receive_time_minutes": 29400010
+  },
+  {
+    "name": "status, clear, Er OK",
+    "size": 85,
+    "capsule_hex": "10000000100001c09bc00cca9c09a51a3e59004201c990f32f0e605aa685acdba8112829cc3a78d95a6e8824ac1a70fec5a678a38e035eb93e61b21aeffa64af488ce53d8a54d91125abdf8adc3e3aa37c3f59ea0e",
+    "ephemeral_secret_hex": null,
+    "expected_preset": 1
+  },
+  {
+    "name": "status, clear, Hjaelp oensket, priority",
+    "size": 85,
+    "capsule_hex": "10020000100101c09bc10cca9c09a51a3e590042024272809fb18b396735ab657f677091287e5927f0ce082f5322d639415a4fc90de6bd2af842e98dcda5739940dfd03b1524e92cbe602cc9540df17100828a070c",
+    "ephemeral_secret_hex": null,
+    "expected_preset": 2
+  },
+  {
+    "name": "status, encrypted, Mangler medicin",
+    "size": 133,
+    "capsule_hex": "10010000100201c09bc20cca9c09a51a3e590042e3030454659487237311e4b79b0e912f584b10f884415b37846f75e9d43527426c10c008f13730b08973c3dab1de68cb322a77f4183b18269c05f71f9e903f0d06b16454b28941d1778694a6fc3dcb3e2336159eef753938addd99d95eb719dae6c899d283019a4eb1a5f4e472208a9600",
+    "ephemeral_secret_hex": "a77eebe2007c07c9c07c66effbe9604dcf62d85dea55cf5201af7fbe9662938c",
+    "expected_preset": 3
+  },
+  {
+    "name": "status, clear, Akut hjaelp, ack requested",
+    "size": 85,
+    "capsule_hex": "10060000100301c09bc30cca9c09a51a3e59004204ebfea65181cf4d905fdea200faa36389249dd4da451128af630a186fdfa3c1f09429e5289af6e9e01ab71f3315a2e22034a08a736250b8ef4e8298917fa73e07",
+    "ephemeral_secret_hex": null,
+    "expected_preset": 4
+  },
+  {
+    "name": "receipt, clear",
+    "size": 89,
+    "capsule_hex": "12000000100401c09bc40cca9c09a51a3e5900420a0b0c0d0026b1bf3f0b3c7312601d134606d5b329e423ac5b97e8b6813084e5a8711900b153cc915f859caaf2911980b2e2f0a94586d9cebc1b90a6f971a46272e2b60f0d",
+    "ephemeral_secret_hex": null,
+    "expected_preset": 0
+  },
+  {
+    "name": "reply, encrypted, Hjaelp er paa vej",
+    "size": 137,
+    "capsule_hex": "11010000100501c09bc50cca9c09a51a3e5900420a0b0c0d50fb9dca95164dc94f0160ecfaa085648d0d75bf99d9e1daec728042388b537fec04185566b5bbd909941744d99d7b3f5aa0a51a3d0bd6718a224c7a4b5db44af133c7ca969b791ee7d50b4b262ad440fd46e09888331b5341bbe99e863f6cd5bff47293d672df0230e88c05bc78da1f0a",
+    "ephemeral_secret_hex": "9aa6dcafc69e3c3e1cee06863655d58fc86fa4770b9f356234b3a93370e133ff",
+    "expected_preset": 1
+  }
+]
