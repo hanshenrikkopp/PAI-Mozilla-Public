@@ -56,6 +56,7 @@ We report negative and blocked results alongside passing ones. Passing tests sho
 - [connect/sim](connect/sim/README.md): PAI Connect step S2, a simulated LoRa channel under the pre-registered protocol P-002; results in [evidence/sim/P-002](evidence/sim/P-002/2026-12-19_run1/README.md)
 - [connect/trust](connect/trust/README.md): PAI Connect step S3, checking messages from authorities and health personnel against certificates stored before a crisis (protocol P-003); results in [evidence/trust/P-003](evidence/trust/P-003/2026-12-19_run1/README.md)
 - [evidence/sim/P-004](evidence/sim/P-004/2026-12-19_run1/README.md): local businesses as relay stations (hypothesis R4, protocol P-004); a negative result for naive forwarding on one shared channel
+- [docs/connect/ENTERPRISE_LAYER.md](docs/connect/ENTERPRISE_LAYER.md): businesses as a second layer, covering their own preparedness, what they would contribute and gain, and the related NIS2, CER and Danish rules (draft)
 - [docs/RESEARCH_LOG.md](docs/RESEARCH_LOG.md): dated record of what was done and where the evidence is
 - [docs/protocols/](docs/protocols/): pre-registered evaluation protocols
 - [docs/DATA_STATEMENT.md](docs/DATA_STATEMENT.md) and [docs/AI_USE.md](docs/AI_USE.md): data and AI-use statements

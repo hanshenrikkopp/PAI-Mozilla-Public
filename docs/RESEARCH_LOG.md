@@ -61,6 +61,11 @@ Status labels: **[done]** carried out and verified as stated; **[planned]** deci
   - Forwarding everything cut receipts by at least 5 points in 100 of 144 cells, by up to 72 points.
   - Sharing one channel cut the businesses' own delivery by up to 76 points, even without forwarding.
 - **[planned]** P-005: selective relaying, and separate channels for the two layers with a controlled bridge.
+- **[done]** Draft [ENTERPRISE_LAYER.md](connect/ENTERPRISE_LAYER.md) written. It covers what businesses would contribute and what they would get, and how NIS2 Art. 21(2)(c) and (j), the Danish NIS 2-loven and CER-loven, and beredskabsloven § 28 relate to business relay stations. Source status per rule:
+  - NIS2 wording: read in a reproduction of the Official Journal.
+  - NIS 2-loven: title and number only.
+  - CER-loven § 6, beredskabsloven § 28 and the GDPR assessment: from LexBot, not yet checked on Retsinformation.
+  - Costs: not estimated.
 
 ## Known limitations of the work recorded above
 - All test sets and the rules baseline were written by the same party (the project lead working with an AI assistant). No set is independent.
