@@ -60,7 +60,14 @@ Status labels: **[done]** carried out and verified as stated; **[planned]** deci
   - Relays raised delivery by up to 70 points where households lacked direct links.
   - Forwarding everything cut receipts by at least 5 points in 100 of 144 cells, by up to 72 points.
   - Sharing one channel cut the businesses' own delivery by up to 76 points, even without forwarding.
-- **[planned]** P-005: selective relaying, and separate channels for the two layers with a controlled bridge.
+- **[done]** Protocol [P-005](protocols/P-005_selective_relays_separate_layers.md) registered at 14:49 UTC (commit 240e248), before any code for it existed. It tests selective relaying (E, F90) and a separate business channel (F) against direct sending (A) and forwarding everything (D). The code was frozen at commit 2895222 at 14:50 UTC. The section 5 checks pass.
+- **[lesson]** The P-004 bar (improve in every cell) could not be met where direct sending already delivered close to 100 %. P-005 therefore uses two rules fixed in advance: do no harm in every cell, and help where A delivers below 80 %. The P-004 verdict stands as it was registered.
+- **[done]** P-005 run 1 at 14:50 UTC: 6,120 runs on Linux, Python 3.13.18. Record: [evidence/sim/P-005/2026-12-19_run1](../evidence/sim/P-005/2026-12-19_run1/README.md).
+  - Pre-registered verdicts: D met the design goal in 0 of 24 combinations; E, F and F90 each met it in 7 of 24, all at SF7.
+  - Selective relaying kept the delivery gain (spread area, SF7: 11 % to 80 %) and removed the receipt loss seen in P-004 at SF7.
+  - At SF9 and SF12, selective relaying still cut receipts by up to 12 points, so it failed "do no harm".
+  - Business own delivery in F comes from P-004 scenario B; the two channels were not simulated together.
+- **[planned]** Next protocol candidates: adaptive SF, a separate relay channel, batched receipts and help-point capacity.
 - **[done]** Draft [ENTERPRISE_LAYER.md](connect/ENTERPRISE_LAYER.md) written. It covers what businesses would contribute and what they would get, and how NIS2 Art. 21(2)(c) and (j), the Danish NIS 2-loven and CER-loven, and beredskabsloven § 28 relate to business relay stations. Source status per rule:
   - NIS2 wording: read in a reproduction of the Official Journal.
   - NIS 2-loven: title and number only.

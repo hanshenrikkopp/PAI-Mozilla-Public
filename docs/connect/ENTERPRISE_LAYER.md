@@ -42,7 +42,7 @@ Costs are not estimated here, because no prices have been checked. This is open 
 
 Whether businesses value these benefits should be asked of them directly. That belongs in interviews (DCDB) and pilots, not in assumptions.
 
-## 5. What the simulation already shows (P-004, model only)
+## 5. What the simulation already shows (P-004 and P-005, model only)
 [P-004 run 1](../../evidence/sim/P-004/2026-12-19_run1/README.md):
 - **Relays helped where needed.** Where households had no direct link to the help point, business relays raised delivery from 11 % to 80 %.
 - **One shared channel hurt both layers.** When everything shared one channel:
@@ -53,7 +53,12 @@ These results give the design requirements:
 1. **Separate channels for the two layers**, with a controlled bridge between them.
 2. **Selective relaying.** A relay forwards only what the help point cannot hear.
 
-Both will be tested under protocol P-005.
+[P-005 run 1](../../evidence/sim/P-005/2026-12-19_run1/README.md) tested both (model only):
+- **Selective relaying worked at the fast setting (SF7).** It kept the gain in delivery and removed the receipt loss. It met the pre-registered design goal in 7 of 24 combinations, all at SF7.
+- **At slower settings (SF9, SF12) it still cost receipts**, by up to 12 points.
+- **A separate channel protects the businesses' own traffic.** This figure is taken from P-004 B; the two channels were not simulated together.
+
+Design requirement 3 follows: relays should use a fast setting, or a channel of their own for forwarding. Adaptive settings are the next candidate to test.
 
 ## 6. Proposals that follow (for the decision paper, pull request #18)
 - **Pilot permits.** Business relay stations in a local pilot could run under a test permit (frekvensloven § 13). The permit could cover a dedicated channel or higher power for fixed, well-placed stations.
