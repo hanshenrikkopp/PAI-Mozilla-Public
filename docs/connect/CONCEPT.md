@@ -79,6 +79,60 @@ The Oulu result used 25 mW. The 869.40–869.65 MHz channel allows 500 mW, about
 
 **Where the real limit lies.** Within the rules, a single link reaches from a few hundred metres indoors to tens of kilometres between well-placed antennas with line of sight. Beyond that, range comes from more nodes (multi-hop and help points on high places) and from time (store and forward), not from more power. What a Danish town or neighbourhood can achieve is an empirical question for simulation (P-002) and later measurement.
 
+## 3b. Using the owner's own router as a crisis radio
+
+The project lead's idea: in a crisis, PAI temporarily uses the household's **own** router as a radio relay, without damaging anything. It recognises the router model itself and logs in with the **owner's own** credentials, which the owner gave PAI before the crisis. Earlier internal work (Masterplan V2.1 candidate, 9 December 2026; Research Inventory V0.27) already describes this as a "router ladder". This section checks that work and adds what is missing.
+
+**What a router's own radio can and cannot do.** A router's Wi-Fi radio is type-approved for its bands and power. Software can choose *which* approved functions it uses, but it cannot create new radio bands or lawfully raise radiated power above the limit (section 3). Within those limits, range can still be improved:
+
+- **Lowest data rate.** The lowest Wi-Fi rates (for example 1 Mbit/s DSSS or MCS0) receive much weaker signals than the high rates used for streaming. Short crisis messages need very little capacity. Receiver figures must be taken from each chipset's datasheet and verified.
+- **Band and channel choice.** 2.4 GHz passes walls better than 5 GHz. Choosing a quiet channel reduces interference.
+- **Placement.** A router near a window or on an upper floor links much better to neighbours than one in a basement cupboard.
+- **Multi-hop between routers.** This turns many short links into a neighbourhood network (see below).
+
+Wi-Fi hops typically span tens of metres between houses, more with line of sight. Gaps such as wide roads, fields and parks break the chain. The router does **not** become a kilometre-range transmitter. For that, a small LoRa radio hosted on the router is the lawful route (section 3a, lever 7).
+
+**The router ladder (from the internal masterplan, checked).**
+
+| Step | Method | Changes on the router | Assessment |
+|---|---|---|---|
+| A | Router unchanged: access point, DHCP, local message cache host | Nothing | Works today; the router is treated as an untrusted carrier |
+| B | Existing menu functions: guest network, repeater/WDS, vendor mesh | Settings | Possible on many models; vendor mesh usually works only between the same vendor's devices |
+| C | Automatic, authorised configuration through a local admin interface (for example TR-064) | A small whitelist of settings, with snapshot and rollback | The key research step. Documented for AVM FRITZ!Box (TR-064, open-source library fritzconnection). Not verified for Danish ISP routers |
+| D | Add packages on routers that already run OpenWrt-based firmware | Packages | Depends on the model and the ISP |
+| E | Replace firmware with OpenWrt (802.11s mesh, batman-adv) | Whole firmware | Real mesh, but risk of bricking. Many ISP routers are owned by the ISP and must be returned, so the owner of the *router* must consent, not only the subscriber |
+| F | Separate small computer or LoRa radio as gateway | Nothing on the router | Low risk, stable |
+
+**Automatic model recognition.** This is feasible from information the router itself announces on the local network:
+- the TR-064 `DeviceInfo` service (manufacturer, model, hardware and firmware version) where it exists;
+- UPnP/SSDP and mDNS announcements;
+- the web interface's title and certificate;
+- the vendor prefix of the MAC address.
+
+The vendor prefix gives the manufacturer, not the model. Recognition is then matched against a list of tested models. **An unknown model is never configured automatically.**
+
+**Login with the owner's credentials: rules PAI must follow.**
+- PAI only uses credentials that the owner has entered or approved during setup, before a crisis. They are stored locally and encrypted.
+- PAI **never tries default passwords, guesses passwords or uses known vulnerabilities**, not even on the owner's own router. That would be indistinguishable from an attack and would make PAI a security risk.
+- Before each change PAI shows the change in plain words ("PAI will switch on a guest network: yes or no?") and saves a snapshot. It rolls back automatically if the connection is not restored within a set time.
+- Only a short whitelist of settings may be changed. The Wi-Fi country setting (Denmark) and power settings are never changed.
+- If the router belongs to the ISP, its terms decide what the subscriber may change.
+
+**How much multi-hop between routers can give in a Danish residential area.** This is not known and must be estimated before anyone relies on it.
+- Internal notes state that Wi-Fi mesh "collapses after 2–3 hops". That is true for *throughput*: on a single radio, throughput roughly halves with each hop. It is much less of a problem for a few small crisis messages.
+- The real limits are:
+  - router density (the share of households that take part);
+  - building materials;
+  - gaps between buildings;
+  - power, because routers stop within minutes of a power cut unless they have a battery or UPS.
+
+  Density varies widely: in apartment blocks, dozens of routers lie within tens of metres; in detached-house areas, routers are perhaps 20–40 m apart, separated by roads and gardens.
+- **Proposed simulation (part of P-002):** use open Danish building data to place one router per household, model Wi-Fi links with a published indoor-to-outdoor path-loss model and a sensitivity analysis on wall losses, and vary the share of participating households. Report what share of households can reach a help point, and in how many hops, for different neighbourhood types.
+
+**Prior art.** TU Darmstadt's *CityMesh* project (2011–2012) studied an emergency switch that turns privately owned home routers into a mesh for first responders (Panitzek et al., ISCRAM 2011; International Journal on Mobile Network Design and Innovation, 2012). PAI's router idea must be compared with this work. It is not new in itself. What PAI could add is the citizen-facing, consent-based, plug-and-play version with verified messages. The CityMesh publications have not yet been read in full.
+
+**Other routes in the internal notes that need checking.** Data carried as tones over PMR446 or CB voice radios (from the masterplan) is attractive for accessibility. The rules for data on these voice bands are not yet checked, and must be checked before any test.
+
 ## 4. Message size and airtime
 
 Common LoRa radio chips (Semtech SX127x/SX126x family) carry at most 255 bytes per packet. Airtime per packet, computed with the formula in Semtech application note AN1200.13 (125 kHz bandwidth, coding rate 4/5, 8 preamble symbols, explicit header, CRC on). These are **calculations, not measurements**:
@@ -172,6 +226,8 @@ All tests follow the project's standards: protocols registered before results ar
 - ISPreview, "Results from new UK field trials show benefits of long range Wi-Fi HaLow tech", December 2026: https://ispreview.co.uk/index.php/2026/12/results-from-new-uk-field-trials-show-benefits-of-long-range-wi-fi-halow-tech.html (vendor-reported results).
 - CEPT ECO, EFIS, Annex 1 (sub-band f1, 169.400–169.475 MHz) and Annex 2 (meter reading): https://efis.cept.org/adhoc_grabber.jsp?annex=5
 - Radio horizon and Fresnel-zone figures: standard formulas (4/3 earth radius; first Fresnel zone), calculated by the authors.
+- TU Darmstadt, Telekooperation, CityMesh project page: https://www.informatik.tu-darmstadt.de/telekooperation/research_tk/completed_projects_tk/citymesh/index.en.jsp (publications listed there not yet read).
+- Internal (not public): PAI Ultimate Masterplan V2.1 candidate (9 December 2026), router ladder, model recognition and Danish ISP router list; PAI Research Inventory V0.27 (12 December 2026), component register (OpenWrt, mesh11sd, batman-adv).
 - RFC 9964, ML-DSA for JOSE and COSE (key and signature sizes, table 1): https://datatracker.ietf.org/doc/html/rfc9964
 - RFC 8032, Edwards-Curve Digital Signature Algorithm (Ed25519, 64-byte signatures).
 - draft-sharma-oepb-01, Offline Emergency Peer-to-Peer Broadcast Protocol (Internet-Draft, work in progress).
