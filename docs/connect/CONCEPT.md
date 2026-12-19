@@ -41,6 +41,44 @@ Consequences for the design:
 - Airtime is the scarce resource. With a 10 % duty cycle, each transmitter has at most 360 seconds of airtime per hour, **shared** with every other user of the same channel through collisions.
 - No coverage or range figure can be promised before field measurements.
 
+## 3a. How far can we reach within the rules?
+
+The project lead's challenge is to get as far as possible. That is the right question. The answer is that range is **not** set mainly by transmit power. Within the legal limits, the power budget is already very large. What limits range is the path: height, line of sight, terrain, buildings and the curvature of the earth. PAI does not exceed power limits or modify equipment unlawfully. Everything below stays inside the rules.
+
+**Link budget (calculated, not measured).** On 869.40–869.65 MHz, 500 mW e.r.p. is 27 dBm e.r.p., or about 29 dBm e.i.r.p. Semtech's datasheet gives a sensitivity of about −137 dBm for LoRa at SF12 and 125 kHz (datasheet value, to be confirmed for the chosen radio). That allows about 166 dB of path loss, before any receive antenna gain. In free space this would be thousands of kilometres. On the ground, the limits are:
+
+| Limit | Effect | Calculated example |
+|---|---|---|
+| Radio horizon | Beyond the horizon, the signal must bend or reflect | Antennas at 2 m and 2 m: about 12 km. 10 m and 10 m: about 26 km. 30 m and 10 m: about 36 km. 100 m (hill or tower) and 10 m: about 54 km. Formula d ≈ 4.12(√h₁ + √h₂) km, standard atmosphere |
+| Fresnel zone | Obstacles near the direct line cost signal even with line of sight | 60 % of the first Fresnel zone at mid-path, 869 MHz: about 12 m over 5 km, 18 m over 10 km, 25 m over 20 km |
+| Buildings and vegetation | Each wall or tree line costs several dB to tens of dB | Must be measured locally |
+
+**Levers that are lawful:**
+
+1. **Height and placement.** This is by far the strongest lever. A radio on a roof, a mast, a church tower or a hill reaches much further than one indoors. Placement needs the owner's permission, and sometimes planning permission.
+2. **Receive antennas with gain.** The power limit is a limit on *radiated* power (e.r.p./e.i.r.p.), so a high-gain antenna on the *transmitter* must be paired with lower transmit power. Gain on the *receiving* side is not limited. A directional or high-gain receive antenna at a help point improves every link to it.
+3. **Lower data rate.** A higher spreading factor gives better sensitivity but uses much more airtime (section 4). This trades capacity for range.
+4. **Multi-hop mesh.** Each household or help point forwards messages. With hops of a few kilometres, a chain covers a town or a region. Each hop costs airtime on a shared channel, so the number of hops and participants must be simulated, not assumed.
+5. **Store and forward.** A device can carry a message until it meets the next one: a person walking, a car, a bus. This has no fixed range limit. Instead, delivery takes longer and becomes less certain.
+6. **Other licence-exempt bands as a complement.**
+   - 169.400–169.475 MHz allows 500 mW e.r.p. at a duty cycle of at most 1 % (CEPT Annex 1, f1). It allows at most 10 % only for meter reading (Annex 2). The lower frequency bends better around obstacles, but the antennas are larger and the airtime is very small.
+   - Wi-Fi HaLow (802.11ah, 863–868 MHz, 25 mW e.r.p.) gives more capacity over short distances (see the measurements below).
+   - 5 GHz Wi-Fi at up to 1 W e.i.r.p. with directional antennas can link two fixed points with line of sight. Power and DFS rules still apply.
+7. **Routers as hosts, not as long-range radios.** Many routers have a USB port and can run open firmware such as OpenWrt. With the owner's consent, a router can power and host a small licence-exempt LoRa radio, act as the household's local Wi-Fi entry, and work as a gateway between the two. This reuses existing equipment lawfully. Its sub-GHz range comes from the added radio, not from the router's own Wi-Fi.
+8. **Licensed options, outside the citizen design.** Licensed radio amateurs may use more power on amateur bands, but encrypted content is not allowed there (ITU RR 25.2A). Municipal or professional radio links need licences. Both can be partners at help points. They cannot be part of a plug-and-play citizen device.
+
+**What has actually been measured (by others):**
+
+| Measurement | Result | Conditions | Source |
+|---|---|---|---|
+| LoRa, ground, Oulu, Finland | Over 15 km on ground, close to 30 km on water | 868 MHz, 14 dBm (25 mW), highest spreading factor; car roof rack and boat mast | Petäjäjärvi et al., ITST 2015, doi:10.1109/ITST.2015.7377400 |
+| LoRa, balloon to ground | 766 km | 25 mW, SF11, balloon at about 24.9 km altitude, receiving gateway on a mountain at about 2,250 m; **air to ground, not ground to ground** | The Things Network, "LoRaWAN distance world record broken, twice" |
+| Wi-Fi HaLow, urban field trials (London, Paris, Bonn, Barcelona, Novi Sad) | Connected at about 60–213 m through obstructions where Wi-Fi 6 failed; one building and courtyard from a single access point | 25 mW e.r.p., 863–868 MHz; London measured with duty-cycle enforcement off | ISPreview, December 2026, reporting Morse Micro trials (vendor-reported) |
+
+The Oulu result used 25 mW. The 869.40–869.65 MHz channel allows 500 mW, about 13 dB more, but that does not translate into a fixed distance. Distances must be measured where PAI would be used.
+
+**Where the real limit lies.** Within the rules, a single link reaches from a few hundred metres indoors to tens of kilometres between well-placed antennas with line of sight. Beyond that, range comes from more nodes (multi-hop and help points on high places) and from time (store and forward), not from more power. What a Danish town or neighbourhood can achieve is an empirical question for simulation (P-002) and later measurement.
+
 ## 4. Message size and airtime
 
 Common LoRa radio chips (Semtech SX127x/SX126x family) carry at most 255 bytes per packet. Airtime per packet, computed with the formula in Semtech application note AN1200.13 (125 kHz bandwidth, coding rate 4/5, 8 preamble symbols, explicit header, CRC on). These are **calculations, not measurements**:
@@ -129,6 +167,11 @@ All tests follow the project's standards: protocols registered before results ar
 - ITU Radio Regulations, Article 25, no. 25.2A and 25.3 (text as reproduced at https://lral.lv/oldwww/hp/yl2dx/S25.html; to be checked against the current ITU edition).
 - Meshtastic documentation, radio settings (EU_868: 869.40–869.65 MHz, 27 dBm e.r.p., 10 % duty cycle): https://meshtastic.org/docs/overview/radio-settings
 - Semtech, SX1272/3/6/7/8 LoRa Modem Designer's Guide, AN1200.13, rev. 1, July 2013.
+- Petäjäjärvi J. et al., "On the coverage of LPWANs: range evaluation and channel attenuation model for LoRa technology", 14th International Conference on ITS Telecommunications (ITST), 2015, pp. 55–59, doi:10.1109/ITST.2015.7377400 (abstract read via SciSpace; full text not yet read).
+- The Things Network, "LoRaWAN distance world record broken, twice. 766 km using 25 mW": https://www.thethingsnetwork.org/article/lorawan-distance-world-record
+- ISPreview, "Results from new UK field trials show benefits of long range Wi-Fi HaLow tech", December 2026: https://ispreview.co.uk/index.php/2026/12/results-from-new-uk-field-trials-show-benefits-of-long-range-wi-fi-halow-tech.html (vendor-reported results).
+- CEPT ECO, EFIS, Annex 1 (sub-band f1, 169.400–169.475 MHz) and Annex 2 (meter reading): https://efis.cept.org/adhoc_grabber.jsp?annex=5
+- Radio horizon and Fresnel-zone figures: standard formulas (4/3 earth radius; first Fresnel zone), calculated by the authors.
 - RFC 9964, ML-DSA for JOSE and COSE (key and signature sizes, table 1): https://datatracker.ietf.org/doc/html/rfc9964
 - RFC 8032, Edwards-Curve Digital Signature Algorithm (Ed25519, 64-byte signatures).
 - draft-sharma-oepb-01, Offline Emergency Peer-to-Peer Broadcast Protocol (Internet-Draft, work in progress).
