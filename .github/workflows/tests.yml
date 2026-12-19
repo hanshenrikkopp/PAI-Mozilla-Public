@@ -37,6 +37,11 @@ jobs:
         run: |
           python -m pip install "cryptography==51.0.1"
           python -m unittest discover -s connect/capsule -v
+      - name: PAI Connect capsule as QR code (P-007 section 5 checks, pinned third-party libraries)
+        if: matrix.os == 'ubuntu-latest' && matrix.python-version == '3.13'
+        run: |
+          python -m pip install -r connect/qr/requirements-p007.txt
+          python -m unittest discover -s connect/qr -v
       - name: PAI Connect radio-channel simulation checks (P-002 section 7)
         run: python -m unittest discover -s connect/sim -v
       - name: Re-run a sample of the P-002 grid and compare with the published runs
