@@ -1,0 +1,55 @@
+{
+ "cells": 1421,
+ "cells_enough": 1291,
+ "hypotheses": {
+  "H1": {
+   "d1": {
+    "hours_80m_higher": 5,
+    "hours_separated": 0,
+    "hours_testable": 6
+   },
+   "d2": {
+    "hours_80m_higher": 6,
+    "hours_separated": 6,
+    "hours_testable": 6
+   },
+   "verdict": "not supported"
+  },
+  "H2": {
+   "hours_40m_ge_80m": 0,
+   "hours_testable": 5,
+   "verdict": "not supported"
+  },
+  "H3": {
+   "30m": {
+    "autumn": 0.0441,
+    "spring": 0.0261,
+    "summer": 0.0146,
+    "winter": 0.008
+   },
+   "40m": {
+    "autumn": 0.0174,
+    "spring": 0.052,
+    "summer": 0.0468,
+    "winter": 0.0756
+   },
+   "60m": {
+    "autumn": 0.006,
+    "spring": 0.0573,
+    "summer": 0.0398,
+    "winter": 0.0627
+   },
+   "80m": {
+    "autumn": 0.1642,
+    "spring": 0.1782,
+    "summer": 0.1949,
+    "winter": 0.1444
+   },
+   "bands_meeting_0.9_all_hours_all_seasons": [],
+   "note": "Min fraction over 24 hours per season for d1; 'not testable' if any hour has too few data.",
+   "verdict": "supported"
+  }
+ },
+ "pair_hours_total": 1760598,
+ "stations": 742
+}
