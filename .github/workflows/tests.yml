@@ -42,3 +42,21 @@ jobs:
               expected = re.search(rf"`demo/{re.escape(name)}`: SHA-256 `([0-9a-f]{{64}})`", record).group(1)
               status = "matches" if actual == expected else "differs (code changed since the recorded run)"
               print(f"{name}: {status}")
+      - name: Check P-001 evidence (hashes and rules baseline output)
+        shell: python
+        run: |
+          import hashlib, json, os, pathlib, re, subprocess, sys
+          run = pathlib.Path("evidence/llm/2026-12-19_gemma3-4b_P-001")
+          table = re.findall(r"\| `([^`]+)` \| `([0-9a-f]{64})` \|", (run / "README.md").read_text(encoding="utf-8"))
+          assert table, "no hash table found"
+          for name, expected in table:
+              actual = hashlib.sha256((run / name).read_bytes()).hexdigest()
+              assert actual == expected, f"{name}: hash differs"
+          print(f"{len(table)} evidence files match their published SHA-256")
+          for s in ("development", "challenge"):
+              out = subprocess.run([sys.executable, "assistant/evaluate.py", "--set", s, "--json"],
+                                   capture_output=True, text=True, encoding="utf-8", check=True,
+                                   env={**os.environ, "PYTHONIOENCODING": "utf-8"}).stdout
+              recorded = json.loads((run / f"rules_{s}.json").read_text(encoding="utf-8-sig"))
+              assert json.loads(out) == recorded, f"rules output on {s} differs from the P-001 record"
+              print(f"rules baseline, {s}: identical to the P-001 record")
