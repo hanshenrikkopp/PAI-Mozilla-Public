@@ -10,6 +10,8 @@
 - Mapping LR-002 (registered protocol and mapping) of communication pathways without internet or mobile networks, with a recommended combination and next tests.
 - Draft user-interface requirements U1–U16 for PAI Connect, tied to goals C1–C5 and accessibility standards.
 - Review LR-003 of existing technologies and solutions from neighbouring fields, with a source verification status file.
+- Research-readiness quality report (19 December 2026), a one-page research dashboard, a fellowship-resources page, and `tools/reproduce_connect.py`, which re-runs the PAI Connect experiments against the published evidence (also in CI).
+- README, reviewer tour, related work, threat model, security policy and AI-use statement brought up to date with the PAI Connect work; "pre-registered" replaced by a precise description of how protocols were registered.
 
 ## 0.3 (19 December 2026)
 - Open licences: Apache-2.0 for code, CC BY 4.0 for documentation.

@@ -60,6 +60,9 @@ jobs:
           print("12 sampled P-002 runs match the published results")
       - name: PAI Connect trust checks (P-003 section 5)
         run: python -m unittest discover -s connect/trust -v
+      - name: Re-run P-002, P-004 and P-005 samples and P-003 in full against the published evidence
+        if: matrix.os == 'ubuntu-latest' && matrix.python-version == '3.13'
+        run: python tools/reproduce_connect.py
       - name: Reproduce simulator results (55 tests)
         run: python tools/reproduce_simulator.py
       - name: Check published hashes
@@ -70,8 +73,8 @@ jobs:
           for name in ("model.py", "test_model.py"):
               actual = hashlib.sha256(pathlib.Path("demo", name).read_bytes()).hexdigest()
               expected = re.search(rf"`demo/{re.escape(name)}`: SHA-256 `([0-9a-f]{{64}})`", record).group(1)
-              status = "matches" if actual == expected else "differs (code changed since the recorded run)"
-              print(f"{name}: {status}")
+              assert actual == expected, f"{name}: SHA-256 differs from evidence/candidate-v0.2-run.md"
+              print(f"{name}: matches the recorded SHA-256")
       - name: Check P-001 evidence (hashes and rules baseline output)
         shell: python
         run: |

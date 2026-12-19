@@ -96,6 +96,11 @@ Status labels: **[done]** carried out and verified as stated; **[planned]** deci
   - Costs: not estimated.
 - **[done]** Draft decision paper (Danish) for politicians and authorities on citizens' crisis communication: [policy/BESLUTNINGSOPLAEG_KRISEKOMMUNIKATION.md](policy/BESLUTNINGSOPLAEG_KRISEKOMMUNIKATION.md). It separates current law, what can be permitted today, and proposed changes (F1–F6). Sources were read on 19 December. A legal review is still needed before the paper is sent anywhere.
 
+- **[done]** Research-readiness quality check of the repository at the project lead's request, by an AI assistant (Claude), recorded in [QA_REPORT_2026-12-19.md](QA_REPORT_2026-12-19.md). Re-ran all tests on Linux, Python 3.13.18: 134/134 on `main` (`a0f48e7`) and 13/13 more on the P-007/P-008 branch (`543fea9`). Re-ran every published run of P-002, P-004, P-005, P-007 and P-008 and all of P-003: every result field matched; only per-run wall-clock time differs. Checked all internal links (0 broken), 105 external links (none dead, three to correct) and all 32 DOIs through OpenAlex (all resolve, none retracted). No secrets or personal data found. CI green on all 12 jobs.
+- **[deviation]** Wording: protocols had been called "pre-registered". They were committed here before their code and runs, but by the same party and sometimes minutes earlier. The README, dashboard and AI-use statement now say this. Protocols already registered are unchanged.
+- **[done]** CI: the demonstrator hash check now fails on a mismatch; a new script, `tools/reproduce_connect.py`, re-runs samples of P-002, P-004 and P-005 and all of P-003 against the published evidence.
+- **[planned]** Open decisions for the project lead, from the quality report: the boundary between the fellowship deliverable and PAI Connect (D1), the internal router material published in CONCEPT §3b (S1), and a browser check of the legal status of BEK 499/2026 (R3). A second check by another AI system (ChatGPT) is planned; it is not independent expert review either.
+
 ## Known limitations of the work recorded above
 - All test sets and the rules baseline were written by the same party (the project lead working with an AI assistant). No set is independent.
 - All tests are internal; no external review has taken place.
