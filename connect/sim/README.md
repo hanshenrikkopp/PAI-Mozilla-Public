@@ -39,3 +39,11 @@ The protocol leaves some choices open. The code makes these:
 - Business nodes are placed after the households, with the same random generator. Household placement and shadowing between households are therefore identical across scenarios for a given seed.
 - In scenario B the households are placed but stay silent.
 - Unreachable households are counted over households only. In D, business nodes may be on the path; in A–C they may not.
+
+## Selective relays and separate layer channels (protocol P-005)
+`selective_sim.py` extends the P-004 model without changing it. Its scenarios are:
+- **E:** a relay waits T_w = 30 s and forwards a status only if it has not overheard a receipt for that household. It forwards a receipt only for a household whose status it forwarded.
+- **F:** as E, but the business layer's own traffic runs on a separate channel.
+- **F90:** as F, with T_w = 90 s.
+
+`test_selective_sim.py` holds the P-005 §5 checks. `run_p005.py` runs the 6,120-run grid. In F, the business traffic is switched off on the citizen channel by setting the P-004 module constant `BIZ_MESSAGES` to 0 for that run. The constant is restored afterwards, and a test checks that it is.
