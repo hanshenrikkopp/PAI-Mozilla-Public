@@ -15,9 +15,9 @@
 
 ## Pre-registered verdicts (P-010 §4)
 
-**Rule 1: collective receipts.** Collective receipts help in 15 of 24 comparisons (12 cells × 2 base strategies).
+**Rule 1: collective receipts.** Collective receipts help in 16 of 24 comparisons (12 cells × 2 base strategies).
 - With fixed SF9, they helped in 10 of 12 cells. The largest gain was +48.2 points in receipts (95 % interval +46.7 to +49.7), in D1, n = 3.5, 300 households.
-- With adaptive SF (ASF3), they helped in 5 of 12 cells. The largest gain was +46.4 points (+44.6 to +48.2), in D1, n = 3.5, 1,000 households.
+- With adaptive SF (ASF3), they helped in 6 of 12 cells. The largest gain was +46.4 points (+44.6 to +48.2), in D1, n = 3.5, 1,000 households.
 - They lowered delivery by more than 2 points in no cell. Delivery rose by up to 5.1 points, because fewer receipts left more airtime.
 - They did not help:
   - where receipts were already near 100 %;
