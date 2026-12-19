@@ -88,7 +88,7 @@ Status labels: **[done]** carried out and verified as stated; **[planned]** deci
   - The Protective Action Decision Model supports showing confirmation from several sources.
   - Meshtastic trusts the first key it sees and accepts unsigned packets by default, so PAI must verify capsules itself.
   - Apple's Multipeer Connectivity stops in the background.
-- **[done]** Research APIs tested: OpenAlex, Crossref, Europe PMC, E-utilities, arXiv and GitHub search work; eleven others are blocked by the environment's network policy, and two need keys. Link status is recorded in [SOURCE_STATUS.md](literature/SOURCE_STATUS.md).
+- **[done]** Research APIs tested: OpenAlex, Crossref, Europe PMC, E-utilities, arXiv and GitHub search work; eleven others were blocked by the environment's network policy until the project lead allowed them the same day (all now answer; Semantic Scholar is rate-limited without a key), and two need keys. Link status is recorded in [SOURCE_STATUS.md](literature/SOURCE_STATUS.md).
 - **[done]** Draft [ENTERPRISE_LAYER.md](connect/ENTERPRISE_LAYER.md) written. It covers what businesses would contribute and what they would get, and how NIS2 Art. 21(2)(c) and (j), the Danish NIS 2-loven and CER-loven, and beredskabsloven § 28 relate to business relay stations. Source status per rule:
   - NIS2 wording: read in a reproduction of the Official Journal.
   - NIS 2-loven: title and number only.

@@ -80,7 +80,8 @@ Tested on 19 December 2026 with one query each from the cloud environment. The p
 | NCBI E-utilities | works | |
 | arXiv | works | |
 | GitHub REST | search works; repository endpoints refused for repositories not attached to this session | |
-| Semantic Scholar, Unpaywall, DataCite, CORE, OpenAIRE, Zenodo, Figshare, ORCID, ROR, Hugging Face, Danmarks Forskningsportal | **blocked by this environment's network policy** | can be allowed in the environment settings |
+| Unpaywall, DataCite, CORE, OpenAIRE, Zenodo, Figshare, ORCID, ROR, Hugging Face, Danmarks Forskningsportal | first blocked by the network policy; work after the project lead allowed them the same day | |
+| Semantic Scholar | allowed, but rate-limited without a key (HTTP 429) | a free key can be requested |
 | Elsevier (Scopus), Clarivate (Web of Science) | blocked here, and **need a key or subscription** | |
 
 ## 5. What PAI should do next

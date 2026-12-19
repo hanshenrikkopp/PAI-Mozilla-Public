@@ -17,7 +17,8 @@ Statuses:
 | NCBI E-utilities | reachable |
 | arXiv API | reachable |
 | GitHub API | reachable (search only) |
-| Semantic Scholar, Unpaywall, DataCite, CORE, OpenAIRE, Zenodo, Figshare, ORCID, ROR, Hugging Face, Danmarks Forskningsportal | blocked |
+| Unpaywall, DataCite, CORE, OpenAIRE, Zenodo, Figshare, ORCID, ROR, Hugging Face, Danmarks Forskningsportal | reachable (allowed by the project lead on 19 Dec 2026; retested the same day) |
+| Semantic Scholar | reachable, but answered HTTP 429 (shared rate limit without a key) |
 | Elsevier, Clarivate | blocked; key or subscription needed |
 | OpenAlex, Crossref and other documentation pages | not checked |
 
