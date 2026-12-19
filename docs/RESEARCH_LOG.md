@@ -27,6 +27,8 @@ Status labels: **[done]** carried out and verified as stated; **[planned]** deci
 - **[done]** Rules results cross-checked independently on Linux (Python 3.13.18, fresh clone at e61acf5): the JSON is identical to the files from the Windows run. Summaries recounted from the per-notice rows. Nvidia-smi process table removed before publication (unrelated desktop applications); no other evidence file edited.
 - **[deviation]** None from P-001. The run used commit e61acf5 instead of 1f3d42c, but the evaluated code is byte-identical. The hardware differs from an earlier internal plan (GTX 1070), but P-001 only required the hardware to be recorded.
 
+- **[done]** Draft decision paper (Danish) for politicians and authorities on citizens' crisis communication: [policy/BESLUTNINGSOPLAEG_KRISEKOMMUNIKATION.md](policy/BESLUTNINGSOPLAEG_KRISEKOMMUNIKATION.md). It separates current law, what can be permitted today, and proposed changes (F1–F6). Sources were read on 19 December. A legal review is still needed before the paper is sent anywhere.
+
 ## Known limitations of the work recorded above
 - All test sets and the rules baseline were written by the same party (the project lead working with an AI assistant). No set is independent.
 - All tests are internal; no external review has taken place.
