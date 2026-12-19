@@ -102,6 +102,12 @@ Status labels: **[done]** carried out and verified as stated; **[planned]** deci
   - **0 false verifications.** Damaged symbols were read exactly or not at all.
   - The damage levels were not calibrated. The bench test with phones is needed.
 - **[registered]** Protocol [P-008](protocols/P-008_capsule_over_sound.md): the signed capsule as data over sound (ggwave) through broadcast audio coding (MP2 as in DAB, AAC-LC as a stand-in for DAB+, Opus) with added noise; 4,320 decode attempts. Registered before any code was written. During setup, ggwave was seen to cut input longer than 140 bytes without an error; the protocol adds a guard and splits M3 in two.
+- **[done]** P-008 amendment 1, made before the grid was run: ggwave's Normal protocol does not decode the first half of M3, even on clean audio. A 0.5 s sender pre-roll was added, and check 1 now records the failure.
+- **[done]** P-008 run 1 ([evidence](../evidence/sim/P-008/2026-12-19_run1/README.md)), with code frozen in `8f3bbbf` and 4,320 decode attempts.
+  - Single-frame messages (status capsules and revocation) took 3–5 s with Fastest and came through MP2 and AAC at broadcast bit rates.
+  - The two-frame authority bundle failed at MP2-96, MP2-64 and AAC-32.
+  - **0 false verifications.** One decode returned a spurious payload, and the signature check caught it.
+  - HE-AAC (DAB+), a real radio and a microphone path are not yet tested.
 
 ## Known limitations of the work recorded above
 - All test sets and the rules baseline were written by the same party (the project lead working with an AI assistant). No set is independent.

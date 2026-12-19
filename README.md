@@ -62,6 +62,7 @@ We report negative and blocked results alongside passing ones. Passing tests sho
 - [evidence/sim/P-004](evidence/sim/P-004/2026-12-19_run1/README.md): local businesses as relay stations (hypothesis R4, protocol P-004); a negative result for naive forwarding on one shared channel
 - [evidence/sim/P-005](evidence/sim/P-005/2026-12-19_run1/README.md): selective relays and a separate business channel (protocol P-005); they meet the design goal at SF7 only
 - [evidence/sim/P-007](evidence/sim/P-007/2026-12-19_run1/README.md): the signed capsule as a QR code (protocol P-007); all messages fit in a small QR code, no damaged image gave a false message, and robustness still needs a test with real phones
+- [evidence/sim/P-008](evidence/sim/P-008/2026-12-19_run1/README.md): the signed capsule as data over sound through broadcast audio coding (protocol P-008); one-frame messages survive MP2 and AAC, and the signature check caught a spurious decode
 - [docs/connect/ENTERPRISE_LAYER.md](docs/connect/ENTERPRISE_LAYER.md): businesses as a second layer, covering their own preparedness, what they would contribute and gain, and the related NIS2, CER and Danish rules (draft)
 - [docs/RESEARCH_LOG.md](docs/RESEARCH_LOG.md): dated record of what was done and where the evidence is
 - [docs/protocols/](docs/protocols/): pre-registered evaluation protocols
