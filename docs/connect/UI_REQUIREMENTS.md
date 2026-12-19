@@ -18,7 +18,7 @@ The images show the same direction throughout:
 - Ordinary emergency equipment on the table: a battery or crank radio, a lantern, a power bank, a landline phone.
 - Meetings with older people, wheelchair users, people with hearing aids and people with intellectual disabilities. In the images, these people take part in shaping the material.
 
-One mismatch must be fixed before the images are used. The images expand PAI as "Personal AI", but the repository and the Mozilla application use "Personal Accessibility Initiative". Their screen texts are also in English, whereas the Danish version must be in Danish (U13).
+One mismatch must be fixed before the images are used. The images expand PAI as "Personal AI". On 19 December 2026 the project lead decided that the name is **Personal Accessibility Initiative**, as in the repository and the Mozilla application. Images and older internal documents that say "Personal AI" (including the source register and the Masterplan files) must be corrected before they are shown to others. The images' screen texts are also in English, whereas the Danish version must be in Danish (U13).
 
 ## 2. Requirements
 

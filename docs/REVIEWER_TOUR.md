@@ -1,6 +1,6 @@
 # Five-minute reviewer tour
 
-For anyone assessing PAI, for example as part of a fellowship review. Everything below runs on Python 3.10+ with no installation and no internet connection.
+For anyone assessing PAI (Personal Accessibility Initiative), for example as part of a fellowship review. Everything below runs on Python 3.10+ with no installation and no internet connection.
 
 ## 1. What PAI is (1 minute)
 Read the top of the [README](../README.md): the research question and the table of what exists and what does not.
