@@ -53,6 +53,14 @@ Status labels: **[done]** carried out and verified as stated; **[planned]** deci
   - This is a consistency check of the logic against its own specification. The same party wrote attacks and verifier, so it is not evidence of security beyond the listed attacks.
   - Sizes: certificate 120 bytes, revocation 81 bytes. Both fit one LoRa packet.
 - **[deviation]** After run 1, CI failed one of the section 5 checks on several jobs, Linux and Windows among them (seen on Python 3.10 and 3.11). The test harness ran `unittest` discovery on the capsule folder from inside another discovery, and those versions refused the folder as not importable. The check now imports the capsule tests directly. The verifier, the corpus and the results are unchanged. On the local Linux machine (Python 3.13.18) the check had passed before the run.
+- **[done]** The project lead proposed two parallel layers, a citizen network and a business network. In that proposal, local businesses act as voluntary relay stations, which is also in the businesses' own preparedness interest. This is hypothesis R4 and layer 7, which were already in the research plan.
+- **[done]** Protocol [P-004](protocols/P-004_enterprise_relays.md) registered at 14:42 UTC (commit 6dffd78), before any code for it existed. The code was frozen at commit b858a6c at 14:43 UTC. The section 5 checks pass, including an exact reproduction of P-002.
+- **[done]** P-004 run 1 at 14:43 UTC: 4,680 runs on Linux, Python 3.13.18. Record: [evidence/sim/P-004/2026-12-19_run1](../evidence/sim/P-004/2026-12-19_run1/README.md).
+  - Pre-registered verdict: no combination met the bar of improvement in every cell. Every combination cost the businesses' own traffic.
+  - Relays raised delivery by up to 70 points where households lacked direct links.
+  - Forwarding everything cut receipts by at least 5 points in 100 of 144 cells, by up to 72 points.
+  - Sharing one channel cut the businesses' own delivery by up to 76 points, even without forwarding.
+- **[planned]** P-005: selective relaying, and separate channels for the two layers with a controlled bridge.
 
 ## Known limitations of the work recorded above
 - All test sets and the rules baseline were written by the same party (the project lead working with an AI assistant). No set is independent.
