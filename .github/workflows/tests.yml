@@ -25,6 +25,10 @@ jobs:
         run: python -m unittest discover -s demo -v
       - name: Run demonstrator
         run: python demo/model.py
+      - name: Offline notice assistant tests and evaluation
+        run: |
+          python -m unittest discover -s assistant -v
+          python assistant/evaluate.py
       - name: Reproduce simulator results (55 tests)
         run: python tools/reproduce_simulator.py
       - name: Check published hashes

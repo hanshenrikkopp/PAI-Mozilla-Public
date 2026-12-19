@@ -1,0 +1,138 @@
+{
+  "description": "Fictional Danish notices written for testing. All senders, amounts, phone numbers and links are invented; links use the reserved .invalid domain.",
+  "notices": [
+    {
+      "id": "N01",
+      "title": "Betaling af ejendomsskat",
+      "text": "Fra: Eksempel Kommune, Borgerservice\nKære borger\nDin ejendomsskat for 1. halvår 2027 udgør 6.240 kr. Beløbet skal betales senest den 1. marts 2027. Du kan betale via din bank med betalingsoplysningerne nederst i brevet. Betaler du for sent, opkræves et rykkergebyr på 100 kr.\nMed venlig hilsen\nEksempel Kommune",
+      "gold": {
+        "action": "betal",
+        "deadline": "2027-03-01",
+        "scam": false
+      },
+      "synthetic": true
+    },
+    {
+      "id": "N02",
+      "title": "Indkaldelse til møde om hjemmehjælp",
+      "text": "Fra: Eksempel Kommune, Visitation\nVi har modtaget din ansøgning om hjemmehjælp. Du er indkaldt til et møde i dit hjem tirsdag den 12. januar 2027 kl. 10.00. Hvis tidspunktet ikke passer, bedes du kontakte os senest 8. januar 2027 på telefon 00 00 00 00.",
+      "gold": {
+        "action": "mød op",
+        "deadline": "2027-01-12",
+        "scam": false
+      },
+      "synthetic": true
+    },
+    {
+      "id": "N03",
+      "title": "Partshøring",
+      "text": "Fra: Fiktiv Styrelse\nVi overvejer at ændre din ydelse. Før vi træffer afgørelse, har du mulighed for at komme med bemærkninger. Send dit svar senest 20.02.2027. Hører vi ikke fra dig, træffer vi afgørelse på det foreliggende grundlag.",
+      "gold": {
+        "action": "svar",
+        "deadline": "2027-02-20",
+        "scam": false
+      },
+      "synthetic": true
+    },
+    {
+      "id": "N04",
+      "title": "Dokumentation til boligstøtte",
+      "text": "Fra: Eksempel Kommune, Ydelsesservice\nFor at vi kan behandle din ansøgning om boligstøtte, skal du indsende en kopi af din lejekontrakt. Dokumenterne skal være modtaget senest 5. februar 2027.",
+      "gold": {
+        "action": "indsend",
+        "deadline": "2027-02-05",
+        "scam": false
+      },
+      "synthetic": true
+    },
+    {
+      "id": "N05",
+      "title": "Orientering om vandafbrydelse",
+      "text": "Fra: Fiktiv Forsyning A/S\nTil orientering: Vandet bliver afbrudt på din vej den 14. januar 2027 mellem kl. 8 og 12 på grund af ledningsarbejde. Du skal ikke foretage dig noget.",
+      "gold": {
+        "action": "ingen",
+        "deadline": null,
+        "scam": false
+      },
+      "synthetic": true
+    },
+    {
+      "id": "N06",
+      "title": "Falsk besked om pakke",
+      "text": "Din pakke kunne ikke leveres. Betal et gebyr på 19 kr. inden 24 timer for at undgå returnering: http://pakke-levering.example.invalid/betal",
+      "gold": {
+        "action": "advarsel",
+        "deadline": null,
+        "scam": true
+      },
+      "synthetic": true
+    },
+    {
+      "id": "N07",
+      "title": "Falsk besked fra 'banken'",
+      "text": "Fra: Kundeservice\nVi har spærret din konto af sikkerhedsgrunde. Bekræft straks din identitet ved at oplyse din MitID-kode og dit kortnummer via linket: http://bank-sikkerhed.example.invalid/login",
+      "gold": {
+        "action": "advarsel",
+        "deadline": null,
+        "scam": true
+      },
+      "synthetic": true
+    },
+    {
+      "id": "N08",
+      "title": "Påmindelse om tandlæge",
+      "text": "Fra: Fiktiv Tandklinik\nPåmindelse: Du har en tid hos tandlægen den 3. februar 2027 kl. 14.30. Husk at melde afbud senest dagen før, hvis du ikke kan komme.",
+      "gold": {
+        "action": "mød op",
+        "deadline": "2027-02-03",
+        "scam": false
+      },
+      "synthetic": true
+    },
+    {
+      "id": "N09",
+      "title": "Ændret afhentning af affald",
+      "text": "Fra: Eksempel Kommune, Affald\nFra 1. februar 2027 bliver dit restaffald hentet hver anden onsdag. Du skal ikke gøre noget.",
+      "gold": {
+        "action": "ingen",
+        "deadline": null,
+        "scam": false
+      },
+      "synthetic": true
+    },
+    {
+      "id": "N10",
+      "title": "Falsk skattebesked",
+      "text": "SKAT-REFUSION: Du har 3.412 kr. til gode. Udfyld dine kortoplysninger i dag for at modtage beløbet: http://skat-refusion.example.invalid",
+      "gold": {
+        "action": "advarsel",
+        "deadline": null,
+        "scam": true
+      },
+      "synthetic": true
+    },
+    {
+      "id": "N11",
+      "title": "Varsel om lejeforhøjelse",
+      "text": "Fra: Fiktiv Boligselskab\nHuslejen for din bolig stiger med 250 kr. om måneden fra 1. april 2027. Hvis du vil gøre indsigelse, skal den være modtaget senest 6 uger efter, at du har modtaget dette varsel.",
+      "gold": {
+        "action": "ingen",
+        "deadline": null,
+        "scam": false,
+        "note": "Indsigelse er valgfri; fristen er relativ og kan ikke omsættes til en dato uden modtagelsesdato."
+      },
+      "synthetic": true
+    },
+    {
+      "id": "N12",
+      "title": "Uklart brev",
+      "text": "Vedrørende din sag. Vi henviser til tidligere korrespondance og beder dig foretage det fornødne.",
+      "gold": {
+        "action": "uklar",
+        "deadline": null,
+        "scam": false
+      },
+      "synthetic": true
+    }
+  ]
+}

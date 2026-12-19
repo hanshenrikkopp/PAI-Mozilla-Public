@@ -16,7 +16,7 @@ PAI is an independent research initiative from Denmark. It asks one question: ca
 | Research design | Research questions R1–R6, evaluation criteria and a 12-month plan ([docs/RESEARCH_PLAN.md](docs/RESEARCH_PLAN.md)); a seven-layer research model ([docs/LAYER_MODEL.md](docs/LAYER_MODEL.md)) | Pre-registered metrics, ethics approval, participant protocol |
 | Demonstrator | A small, deterministic Python model of message acceptance, relay authorisation and delivery states, with 15 tests ([demo/](demo/)) | Real cryptography, real networking, radio, physical devices |
 | Communication simulator | A deterministic model of delayed, relayed delivery with separate delivery and receipt states; three versions with 55 tests ([simulator/](simulator/)) | Physical range, transmission time, energy, real devices |
-| Offline AI | Nothing yet. The demo uses fixed text, not an AI model | The offline AI prototype is the main proposed fellowship deliverable |
+| Offline assistant | An offline rules baseline that explains 12 synthetic Danish notices in plain language and flags scams, an optional local-AI backend that only talks to the local machine, and an evaluation script ([assistant/](assistant/)) | No real language model evaluated yet; no held-out test set; no user testing. The offline AI prototype is the main proposed fellowship deliverable |
 | Users | Nothing yet | Participatory design and accessibility testing with real users |
 | Independent review | Nothing yet. All tests are internal | Independent reproduction and review |
 
@@ -30,6 +30,7 @@ Requires Python 3.10 or newer and nothing else. From the repository root:
 python -m unittest discover -s demo -v
 python demo/model.py
 python tools/reproduce_simulator.py
+python assistant/explain.py --example N06
 ```
 
 The tests run automatically on Linux, macOS and Windows on every change (see the badge above). The demo prints a synthetic practice notice and two route states. "Route available" and "delivered" are deliberately kept as different states.
@@ -52,6 +53,7 @@ We report negative and blocked results alongside passing ones. Passing tests sho
 - [ROADMAP.md](ROADMAP.md): planned work by quarter
 - [demo/](demo/): synthetic demonstrator and tests
 - [simulator/](simulator/): communication simulator, versions 0.1–0.3
+- [assistant/](assistant/): offline notice assistant (rules baseline, optional local model, evaluation)
 - [evidence/](evidence/): test run records
 
 ## Working in the open

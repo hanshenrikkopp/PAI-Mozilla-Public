@@ -14,9 +14,11 @@ Især ældre, personer med handicap og personer, der ikke er så vante med tekni
 **Hvad findes i dag?**
 - En plan for forskningen.
 - En lille testmodel med 15 automatiske tests. Den bruger kun opdigtede eksempler.
+- En simulator for beskeder, når nettet er nede, med 55 automatiske tests.
+- Et lille program, der uden internet forklarer 12 opdigtede breve på letlæst dansk og advarer mod svindel. Det bruger enkle regler, ikke AI endnu.
 
 **Hvad findes ikke endnu?**
-- Den lokale AI er ikke bygget endnu.
+- Den lokale AI er ikke afprøvet endnu.
 - Der er ikke testet med rigtige brugere eller rigtige enheder.
 - Ingen uafhængig ekspert har gennemgået arbejdet endnu.
 
