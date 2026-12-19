@@ -52,7 +52,7 @@ Status labels: **[done]** carried out and verified as stated; **[planned]** deci
   - 600 of 600 results were as specified.
   - This is a consistency check of the logic against its own specification. The same party wrote attacks and verifier, so it is not evidence of security beyond the listed attacks.
   - Sizes: certificate 120 bytes, revocation 81 bytes. Both fit one LoRa packet.
-- **[deviation]** After run 1, CI on Windows failed one of the section 5 checks. The test harness used `unittest` discovery for the capsule folder, and on Windows discovery refused that folder as not importable. The check now imports the capsule tests directly. The verifier, the corpus and the results are unchanged. On Linux the check had passed before the run.
+- **[deviation]** After run 1, CI failed one of the section 5 checks on several jobs, Linux and Windows among them (seen on Python 3.10 and 3.11). The test harness ran `unittest` discovery on the capsule folder from inside another discovery, and those versions refused the folder as not importable. The check now imports the capsule tests directly. The verifier, the corpus and the results are unchanged. On the local Linux machine (Python 3.13.18) the check had passed before the run.
 
 ## Known limitations of the work recorded above
 - All test sets and the rules baseline were written by the same party (the project lead working with an AI assistant). No set is independent.

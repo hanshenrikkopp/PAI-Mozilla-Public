@@ -19,7 +19,7 @@ import trust as T  # noqa: E402
 
 class PreRegisteredChecks(unittest.TestCase):
     def test_1_capsule_tests_pass_unchanged(self):
-        import test_capsule  # imported directly; discover() rejects this folder on Windows
+        import test_capsule  # imported directly; nested discover() fails on some Python versions
         suite = unittest.defaultTestLoader.loadTestsFromModule(test_capsule)
         result = unittest.TextTestRunner(stream=open(os.devnull, "w"),
                                          verbosity=0).run(suite)
