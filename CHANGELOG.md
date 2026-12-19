@@ -11,6 +11,7 @@
 - Draft user-interface requirements U1–U16 for PAI Connect, tied to goals C1–C5 and accessibility standards.
 - Review LR-003 of existing technologies and solutions from neighbouring fields, with a source verification status file.
 - Protocol P-009 (adaptive spreading factor per household), run 1 with 600 runs: matches the best fixed SF in 11 of 12 cells but moves the bottleneck to the help point's receipts.
+- Protocol P-010 (collective signed receipts and 100–1,000 households, 30 seeds with confidence intervals), run 1 with 1,440 runs: collective receipts raise receipts by up to 48 points; no strategy holds at 1,000 households with one help point.
 
 ## 0.3 (19 December 2026)
 - Open licences: Apache-2.0 for code, CC BY 4.0 for documentation.
