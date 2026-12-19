@@ -6,7 +6,8 @@ Usage, from the repository root:
 
 Each field (action, deadline, scam flag) is scored as correct, abstained
 (the backend said it was not confident) or wrong. "Confidently wrong" answers
-are reported separately because they are the most harmful for users.
+are reported separately because they are the most harmful for users, as are
+missed scams where the assistant still told the reader to act (e.g. pay).
 """
 
 from __future__ import annotations
@@ -22,6 +23,8 @@ sys.path.insert(0, str(HERE))
 import rules  # noqa: E402
 
 NOTICES = HERE / "notices" / "notices_da.json"
+SETS = {"development": NOTICES, "challenge": HERE / "notices" / "challenge_da.json"}
+ACTING = {"betal", "indsend", "svar", "mød op"}
 
 
 def evaluate(explain, notices=None) -> dict:
@@ -42,6 +45,8 @@ def evaluate(explain, notices=None) -> dict:
                     for f in ("action", "deadline", "scam")})
     scams = [r for r, n in zip(rows, notices) if n["gold"]["scam"]]
     summary["scams_caught"] = f"{sum(r['answer']['scam'] for r in scams)}/{len(scams)}"
+    summary["missed_scams_told_to_act"] = sum(
+        (not r["answer"]["scam"]) and r["answer"]["action"] in ACTING for r in scams)
     summary["false_scam_alarms"] = sum(r["answer"]["scam"] for r, n in zip(rows, notices) if not n["gold"]["scam"])
     summary["notices"] = total
     return {"summary": summary, "rows": rows}
@@ -51,15 +56,18 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--backend", choices=["rules", "ollama"], default="rules")
     parser.add_argument("--model", help="local model name, for --backend ollama")
+    parser.add_argument("--set", choices=sorted(SETS), default="development",
+                        help="notice set: development (rules written with it in view) or challenge (written afterwards)")
     parser.add_argument("--json", action="store_true", help="print every answer as JSON")
     args = parser.parse_args()
+    notices = json.loads(SETS[args.set].read_text(encoding="utf-8"))["notices"]
     if args.backend == "ollama":
         if not args.model:
             parser.error("--model is required with --backend ollama")
         import local_model
-        result = evaluate(lambda text: local_model.explain(text, model=args.model))
+        result = evaluate(lambda text: local_model.explain(text, model=args.model), notices)
     else:
-        result = evaluate(rules.explain)
+        result = evaluate(rules.explain, notices)
     print(json.dumps(result if args.json else result["summary"], ensure_ascii=False, indent=2))
     return 0
 

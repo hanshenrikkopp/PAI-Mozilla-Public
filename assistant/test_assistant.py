@@ -24,6 +24,12 @@ class RulesBaseline(unittest.TestCase):
         self.assertEqual((s["correct"], s["abstained"], s["confidently wrong"]), (11, 1, 0))
         self.assertEqual((s["scams_caught"], s["false_scam_alarms"]), ("3/3", 0))
 
+    def test_recorded_challenge_scores_without_tuning(self):
+        notices = json.loads((evaluate.HERE / "notices" / "challenge_da.json").read_text(encoding="utf-8"))["notices"]
+        s = evaluate.evaluate(rules.explain, notices)["summary"]
+        self.assertEqual((s["correct"], s["abstained"], s["confidently wrong"]), (4, 6, 0))
+        self.assertEqual((s["scams_caught"], s["missed_scams_told_to_act"]), ("2/5", 1))
+
     def test_numeric_and_word_dates(self):
         self.assertEqual(rules.explain("Send dit svar senest 20.02.2027.").deadline, "2027-02-20")
         self.assertEqual(rules.explain("Beløbet skal betales senest den 1. marts 2027.").deadline, "2027-03-01")

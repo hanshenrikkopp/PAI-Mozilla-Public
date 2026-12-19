@@ -10,7 +10,8 @@ This roadmap follows the milestones proposed in our Mozilla Fellowship letter of
 - [x] Public threat model for the research preview
 - [x] Offline notice assistant: rules baseline, optional local-model backend and evaluation on synthetic notices
 - [ ] Evaluate one or more local language models against the rules baseline
-- [ ] Held-out notice set written by other people, ideally with intended users
+- [x] Challenge set written after the rules, results reported without tuning
+- [ ] Independent notice set written by other people, ideally with intended users
 
 ## Q1: June–August 2027
 Needs assessment and participatory design with citizens, vulnerable groups and enterprises. Research methods, technical requirements, security principles and evaluation criteria.

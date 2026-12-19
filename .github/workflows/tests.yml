@@ -29,6 +29,7 @@ jobs:
         run: |
           python -m unittest discover -s assistant -v
           python assistant/evaluate.py
+          python assistant/evaluate.py --set challenge
       - name: Reproduce simulator results (55 tests)
         run: python tools/reproduce_simulator.py
       - name: Check published hashes
