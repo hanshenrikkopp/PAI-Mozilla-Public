@@ -50,6 +50,7 @@ We report negative and blocked results alongside passing ones. Passing tests sho
 - [docs/RESEARCH_PLAN.md](docs/RESEARCH_PLAN.md): research questions, evaluation criteria and proposed milestones
 - [docs/LAYER_MODEL.md](docs/LAYER_MODEL.md): people-first layered research model
 - [docs/RELATED_WORK.md](docs/RELATED_WORK.md): existing work PAI builds on and compares against
+- [docs/THREAT_MODEL.md](docs/THREAT_MODEL.md): what the preview protects against, and what it does not
 - [ROADMAP.md](ROADMAP.md): planned work by quarter
 - [demo/](demo/): synthetic demonstrator and tests
 - [simulator/](simulator/): communication simulator, versions 0.1–0.3
