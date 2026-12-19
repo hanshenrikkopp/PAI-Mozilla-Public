@@ -5,8 +5,8 @@ type: software
 authors:
   - family-names: "Julius Kopp"
     given-names: "Hans-Henrik"
-version: "0.2"
-date-released: "2026-12-17"
+version: "0.3"
+date-released: "2026-12-19"
 repository-code: "https://github.com/hanshenrikkopp/PAI-Mozilla-Public"
 license: Apache-2.0
 abstract: "Research preview on digital agency, accessible offline AI and communication resilience, with a synthetic demonstrator."

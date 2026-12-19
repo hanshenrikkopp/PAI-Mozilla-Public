@@ -17,6 +17,7 @@ Python 3.10 or newer, standard library only. From the repository root:
 python assistant/explain.py --example N06      # a fake parcel-fee message
 python assistant/explain.py --example N02      # an appointment letter
 python assistant/evaluate.py                   # score the rules baseline
+python assistant/evaluate.py --set challenge   # the harder challenge set
 python -m unittest discover -s assistant -v    # tests
 ```
 
@@ -27,18 +28,23 @@ ollama pull <model>
 python assistant/evaluate.py --backend ollama --model <model>
 ```
 
-## Current result (rules baseline)
+## Current results (rules baseline)
 
-| Measure | Result |
-|---|---|
-| Notices | 12 |
-| Fully correct | 11 |
-| Abstained (said it was unsure) | 1 |
-| Confidently wrong | 0 |
-| Scams caught | 3/3 |
-| False scam alarms | 0 |
+| Measure | Development set | Challenge set |
+|---|---|---|
+| Notices | 12 | 10 |
+| Fully correct | 11 | 4 |
+| Abstained (said it was unsure) | 1 | 6 |
+| Confidently wrong | 0 | 0 |
+| Scams caught | 3/3 | 2/5 |
+| Missed scam, yet told the reader to act | 0 | 1 |
+| False scam alarms | 0 | 0 |
 
-**Read this result with care.** The rules were written by the same author who wrote the notices, with the notices in view. This is a development set, not a fair test. A held-out set of notices written by other people, ideally with the intended users, is needed before any claim about accuracy. The tests also confirm that the baseline runs with all network access blocked.
+The **development set** ([notices_da.json](notices/notices_da.json)) was used while writing the rules. The **challenge set** ([challenge_da.json](notices/challenge_da.json)) was written afterwards to probe weaknesses: scams with no link or with a polite tone, a scam posing as a tax authority, an English scam, a prompt-injection attempt, short date formats, relative deadlines, negations and letters with two deadlines. The rules were **not** changed after seeing the challenge results.
+
+What the challenge set shows: the simple rules rarely give a confident wrong answer, but they miss most scams that avoid their keywords, and in one case (C08, a fake tax demand) they tell the reader to pay. That is exactly the gap a local AI model would have to close, without becoming confidently wrong more often.
+
+**Read these results with care.** Both sets were written by the same author as the rules, so neither is an independent test. A held-out set of notices written by other people, ideally with the intended users, is needed before any claim about accuracy. The tests also confirm that the baseline runs with all network access blocked.
 
 The local AI backend has been tested only against a simulated local server in the test suite. **No real language model has been evaluated yet.** Doing so, and checking whether a model beats these simple rules without becoming confidently wrong more often, is the core of research question R1.
 

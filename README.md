@@ -7,7 +7,7 @@ Code: [Apache-2.0](LICENSE) · Documentation: [CC BY 4.0](LICENSE-docs) · Stage
 
 PAI is an independent research initiative from Denmark. It asks one question: can locally executed, accessible AI and alternative communication paths help people keep control of their digital lives, including when internet or mobile networks fail, without creating new dependencies on central services? The focus is on people who are most easily left behind: older people, people with disabilities, and people with limited money or digital skills.
 
-[Kort resumé på letlæst dansk](docs/RESUME_DA.md)
+**Reviewing this project? Start with the [five-minute reviewer tour](docs/REVIEWER_TOUR.md).** · [Kort resumé på letlæst dansk](docs/RESUME_DA.md)
 
 ## What exists today, and what does not
 
@@ -16,7 +16,7 @@ PAI is an independent research initiative from Denmark. It asks one question: ca
 | Research design | Research questions R1–R6, evaluation criteria and a 12-month plan ([docs/RESEARCH_PLAN.md](docs/RESEARCH_PLAN.md)); a seven-layer research model ([docs/LAYER_MODEL.md](docs/LAYER_MODEL.md)) | Pre-registered metrics, ethics approval, participant protocol |
 | Demonstrator | A small, deterministic Python model of message acceptance, relay authorisation and delivery states, with 15 tests ([demo/](demo/)) | Real cryptography, real networking, radio, physical devices |
 | Communication simulator | A deterministic model of delayed, relayed delivery with separate delivery and receipt states; three versions with 55 tests ([simulator/](simulator/)) | Physical range, transmission time, energy, real devices |
-| Offline assistant | An offline rules baseline that explains 12 synthetic Danish notices in plain language and flags scams, an optional local-AI backend that only talks to the local machine, and an evaluation script ([assistant/](assistant/)) | No real language model evaluated yet; no held-out test set; no user testing. The offline AI prototype is the main proposed fellowship deliverable |
+| Offline assistant | An offline rules baseline that explains 12 synthetic Danish notices in plain language and flags scams, an optional local-AI backend that only talks to the local machine, and an evaluation script ([assistant/](assistant/)) | No real language model evaluated yet; a harder challenge set shows the rules catch only 2 of 5 scams; no independent test set; no user testing. The offline AI prototype is the main proposed fellowship deliverable |
 | Users | Nothing yet | Participatory design and accessibility testing with real users |
 | Independent review | Nothing yet. All tests are internal | Independent reproduction and review |
 
@@ -52,6 +52,7 @@ We report negative and blocked results alongside passing ones. Passing tests sho
 - [docs/RELATED_WORK.md](docs/RELATED_WORK.md): existing work PAI builds on and compares against
 - [docs/THREAT_MODEL.md](docs/THREAT_MODEL.md): what the preview protects against, and what it does not
 - [ROADMAP.md](ROADMAP.md): planned work by quarter
+- [CHANGELOG.md](CHANGELOG.md): what changed, version by version
 - [demo/](demo/): synthetic demonstrator and tests
 - [simulator/](simulator/): communication simulator, versions 0.1–0.3
 - [assistant/](assistant/): offline notice assistant (rules baseline, optional local model, evaluation)
