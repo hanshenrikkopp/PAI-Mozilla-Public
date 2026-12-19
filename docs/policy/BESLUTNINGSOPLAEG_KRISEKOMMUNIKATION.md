@@ -11,7 +11,7 @@ Oplægget skelner hele vejen mellem tre ting:
 
 I en krigssituation, ved sabotage eller ved langvarigt strømsvigt kan internet og mobilnet falde ud i timer eller dage. Myndighederne kan stadig nå befolkningen via radio. Borgerne har til gengæld i dag ingen fælles, enkel og lovlig måde at sige "vi er OK", "vi har brug for hjælp" eller "vi mangler medicin" til deres lokalområde og til myndighederne. Det rammer hårdest ældre, sårbare og ikke-teknisk kyndige.
 
-PAI undersøger en løsning, der virker uden internet. Den bruger udstyr, folk allerede har, og en lille, billig radio. Den skal kunne betjenes uden teknisk viden, sende faste kriseberskeder i sikre kapsler og modtage beskeder fra myndigheder, som kan verificeres som ægte. Den tekniske beskrivelse står i [PAI Connect-konceptet](../connect/CONCEPT.md).
+PAI undersøger en løsning, der virker uden internet. Den bruger udstyr, folk allerede har, og en lille, billig radio. Den skal kunne betjenes uden teknisk viden, sende faste krisebeskeder i sikre kapsler og modtage beskeder fra myndigheder, som kan verificeres som ægte. Den tekniske beskrivelse står i [PAI Connect-konceptet](../connect/CONCEPT.md).
 
 ## 2. Det kan lade sig gøre i dag inden for gældende regler
 
@@ -36,7 +36,7 @@ PAI undersøger en løsning, der virker uden internet. Den bruger udstyr, folk a
 
 ## 4. Det, der kræver tilladelse eller afklaring nu
 
-1. **Forsøgstilladelse efter § 13** til PAI's kontrollerede forsøg, fx med længere sendetid end normalt på en kortrækkende frekvens eller signerede kriseberskeder.
+1. **Forsøgstilladelse efter § 13** til PAI's kontrollerede forsøg, fx med længere sendetid end normalt på en kortrækkende frekvens eller signerede krisebeskeder.
 2. **Skriftlig afklaring fra Digitaliseringsstyrelsen** af tre spørgsmål:
    - a) Må radioamatører i Danmark formidle statusbeskeder for andre borgere i en krise?
    - b) Er en offentligt dokumenteret digital signatur, hvor indholdet kan læses, forenelig med forbuddet mod kryptering?
@@ -46,7 +46,7 @@ PAI undersøger en løsning, der virker uden internet. Den bruger udstyr, folk a
 
 | Nr. | Forslag | Hjemmel | Hvad det muliggør |
 |---|---|---|---|
-| F1 | En bekendtgørelse om **borgernes og frivilliges krisekommunikation**. Når myndighederne har erklæret krise, må typegodkendte borgerenheder skifte til en national kriseprofil: længere tilladt sendetid og en reserveret kanal til korte kriseberskeder | Frekvensloven § 32 | Flere husstande kan nå hinanden og hjælpepunkter, uden at hver enkelt skal gøre noget |
+| F1 | En bekendtgørelse om **borgernes og frivilliges krisekommunikation**. Når myndighederne har erklæret krise, må typegodkendte borgerenheder skifte til en national kriseprofil: længere tilladt sendetid og en reserveret kanal til korte krisebeskeder | Frekvensloven § 32 | Flere husstande kan nå hinanden og hjælpepunkter, uden at hver enkelt skal gøre noget |
 | F2 | Udtrykkelig dansk regel om **nød- og katastrofetrafik for radioamatører**: formidling af borgeres statusbeskeder og myndighedsmeddelelser i erklæret krise | Frekvensloven § 32; ITU nr. 25.3 og 25.9A | Frivillige kan bygge en landsdækkende kortbølgebro mellem hjælpepunkter |
 | F3 | Præcisering af, at **åbne digitale signaturer** ikke er kryptering | Bekendtgørelsens bilag 4 | Borgerne kan se, at en besked er ægte, uden at indholdet skjules |
 | F4 | En frivillig **"nødtilstand" i routere**, hvor ejeren på forhånd har givet samtykke, aftalt med teleudbyderne | Teleberedskab; aftale med udbydere | Eksisterende routere kan danne lokale net i krise. Ideen er undersøgt af TU Darmstadt (CityMesh, 2011–2012) |
