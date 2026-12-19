@@ -95,6 +95,7 @@ Status labels: **[done]** carried out and verified as stated; **[planned]** deci
   - CER-loven § 6, beredskabsloven § 28 and the GDPR assessment: from LexBot, not yet checked on Retsinformation.
   - Costs: not estimated.
 - **[done]** Draft decision paper (Danish) for politicians and authorities on citizens' crisis communication: [policy/BESLUTNINGSOPLAEG_KRISEKOMMUNIKATION.md](policy/BESLUTNINGSOPLAEG_KRISEKOMMUNIKATION.md). It separates current law, what can be permitted today, and proposed changes (F1–F6). Sources were read on 19 December. A legal review is still needed before the paper is sent anywhere.
+- **[registered]** Protocol [P-007](protocols/P-007_capsule_as_qr.md): the signed capsule as a QR code (test T1 from LR-002, software part). It measures QR size for four PAI messages with binary and Base45 encoding, and verified-read rates under blur, noise, occlusion and low resolution at four error-correction levels (15,360 decode attempts with zxing-cpp). Registered before any code was written. The bench part with real phones comes later.
 
 ## Known limitations of the work recorded above
 - All test sets and the rules baseline were written by the same party (the project lead working with an AI assistant). No set is independent.
