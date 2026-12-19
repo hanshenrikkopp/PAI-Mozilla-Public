@@ -18,7 +18,7 @@ Især ældre, personer med handicap og personer, der ikke er så vante med tekni
 - Et lille program, der uden internet forklarer 12 opdigtede breve på letlæst dansk og advarer mod svindel. Det bruger enkle regler, ikke AI endnu.
 
 **Hvad findes ikke endnu?**
-- Den lokale AI er ikke afprøvet endnu.
+- En lokal AI, der er god nok. Vi har prøvet en lille AI på en almindelig computer. Den tog oftere fejl end de enkle regler, og den var sikker i sin sag, når den tog fejl.
 - Der er ikke testet med rigtige brugere eller rigtige enheder.
 - Ingen uafhængig ekspert har gennemgået arbejdet endnu.
 

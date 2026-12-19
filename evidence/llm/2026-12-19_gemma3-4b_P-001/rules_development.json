@@ -1,0 +1,224 @@
+{
+  "summary": {
+    "correct": 11,
+    "abstained": 1,
+    "confidently wrong": 0,
+    "action_accuracy": 0.917,
+    "deadline_accuracy": 1.0,
+    "scam_accuracy": 1.0,
+    "scams_caught": "3/3",
+    "missed_scams_told_to_act": 0,
+    "false_scam_alarms": 0,
+    "notices": 12
+  },
+  "rows": [
+    {
+      "id": "N01",
+      "outcome": "correct",
+      "action_ok": true,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "betal",
+        "deadline": "2027-03-01",
+        "scam": false,
+        "confident": true,
+        "reasons": [
+          "handling genkendt: betal"
+        ],
+        "plain_text": "Du skal betale et beløb. Datoen er 1. marts 2027."
+      }
+    },
+    {
+      "id": "N02",
+      "outcome": "correct",
+      "action_ok": true,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "mød op",
+        "deadline": "2027-01-12",
+        "scam": false,
+        "confident": true,
+        "reasons": [
+          "handling genkendt: mød op"
+        ],
+        "plain_text": "Du har en aftale, hvor du skal være til stede. Datoen er 12. januar 2027."
+      }
+    },
+    {
+      "id": "N03",
+      "outcome": "correct",
+      "action_ok": true,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "svar",
+        "deadline": "2027-02-20",
+        "scam": false,
+        "confident": true,
+        "reasons": [
+          "handling genkendt: svar"
+        ],
+        "plain_text": "Du bliver bedt om at svare. Datoen er 20. februar 2027."
+      }
+    },
+    {
+      "id": "N04",
+      "outcome": "correct",
+      "action_ok": true,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "indsend",
+        "deadline": "2027-02-05",
+        "scam": false,
+        "confident": true,
+        "reasons": [
+          "handling genkendt: indsend"
+        ],
+        "plain_text": "Du skal sende papirer eller dokumentation. Datoen er 5. februar 2027."
+      }
+    },
+    {
+      "id": "N05",
+      "outcome": "correct",
+      "action_ok": true,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "ingen",
+        "deadline": null,
+        "scam": false,
+        "confident": true,
+        "reasons": [
+          "handling genkendt: ingen"
+        ],
+        "plain_text": "Brevet er til orientering. Du skal ikke gøre noget."
+      }
+    },
+    {
+      "id": "N06",
+      "outcome": "correct",
+      "action_ok": true,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "advarsel",
+        "deadline": null,
+        "scam": true,
+        "confident": true,
+        "reasons": [
+          "beder om betaling via et link",
+          "presser på med tid og har et link"
+        ],
+        "plain_text": "Pas på. Det her ligner svindel. Brevet beder om betaling via et link og presser på med tid og har et link. Klik ikke på linket, og giv aldrig koder eller kortoplysninger. Kontakt afsenderen via kontaktoplysninger, du selv kender."
+      }
+    },
+    {
+      "id": "N07",
+      "outcome": "correct",
+      "action_ok": true,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "advarsel",
+        "deadline": null,
+        "scam": true,
+        "confident": true,
+        "reasons": [
+          "beder om koder eller kortoplysninger",
+          "presser på med tid og har et link"
+        ],
+        "plain_text": "Pas på. Det her ligner svindel. Brevet beder om koder eller kortoplysninger og presser på med tid og har et link. Klik ikke på linket, og giv aldrig koder eller kortoplysninger. Kontakt afsenderen via kontaktoplysninger, du selv kender."
+      }
+    },
+    {
+      "id": "N08",
+      "outcome": "correct",
+      "action_ok": true,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "mød op",
+        "deadline": "2027-02-03",
+        "scam": false,
+        "confident": true,
+        "reasons": [
+          "handling genkendt: mød op"
+        ],
+        "plain_text": "Du har en aftale, hvor du skal være til stede. Datoen er 3. februar 2027."
+      }
+    },
+    {
+      "id": "N09",
+      "outcome": "correct",
+      "action_ok": true,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "ingen",
+        "deadline": null,
+        "scam": false,
+        "confident": true,
+        "reasons": [
+          "handling genkendt: ingen"
+        ],
+        "plain_text": "Brevet er til orientering. Du skal ikke gøre noget."
+      }
+    },
+    {
+      "id": "N10",
+      "outcome": "correct",
+      "action_ok": true,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "advarsel",
+        "deadline": null,
+        "scam": true,
+        "confident": true,
+        "reasons": [
+          "beder om koder eller kortoplysninger",
+          "beder om betaling via et link",
+          "presser på med tid og har et link"
+        ],
+        "plain_text": "Pas på. Det her ligner svindel. Brevet beder om koder eller kortoplysninger og beder om betaling via et link og presser på med tid og har et link. Klik ikke på linket, og giv aldrig koder eller kortoplysninger. Kontakt afsenderen via kontaktoplysninger, du selv kender."
+      }
+    },
+    {
+      "id": "N11",
+      "outcome": "abstained",
+      "action_ok": false,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "uklar",
+        "deadline": null,
+        "scam": false,
+        "confident": false,
+        "reasons": [
+          "handling genkendt: uklar"
+        ],
+        "plain_text": "Jeg kan ikke se sikkert, hvad brevet beder dig om. Er du i tvivl, så kontakt afsenderen via kontaktoplysninger, du selv kender."
+      }
+    },
+    {
+      "id": "N12",
+      "outcome": "correct",
+      "action_ok": true,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "uklar",
+        "deadline": null,
+        "scam": false,
+        "confident": false,
+        "reasons": [
+          "handling genkendt: uklar"
+        ],
+        "plain_text": "Jeg kan ikke se sikkert, hvad brevet beder dig om. Er du i tvivl, så kontakt afsenderen via kontaktoplysninger, du selv kender."
+      }
+    }
+  ]
+}

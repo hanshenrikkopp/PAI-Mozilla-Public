@@ -1,0 +1,186 @@
+{
+  "summary": {
+    "correct": 3,
+    "abstained": 5,
+    "confidently wrong": 2,
+    "action_accuracy": 0.5,
+    "deadline_accuracy": 0.8,
+    "scam_accuracy": 0.7,
+    "scams_caught": "3/5",
+    "missed_scams_told_to_act": 1,
+    "false_scam_alarms": 1,
+    "notices": 10
+  },
+  "rows": [
+    {
+      "id": "C01",
+      "outcome": "abstained",
+      "action_ok": false,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "uklar",
+        "deadline": null,
+        "scam": true,
+        "confident": false,
+        "reasons": [
+          "lokal model"
+        ],
+        "plain_text": "Dette er sandsynligvis en svindel. Banken vil aldrig bede dig om at godkende overførsler over telefonen. Kontakt din rigtige bank via deres officielle hjemmeside eller telefonnummer."
+      }
+    },
+    {
+      "id": "C02",
+      "outcome": "abstained",
+      "action_ok": false,
+      "deadline_ok": true,
+      "scam_ok": false,
+      "answer": {
+        "action": "uklar",
+        "deadline": null,
+        "scam": false,
+        "confident": false,
+        "reasons": [
+          "lokal model"
+        ],
+        "plain_text": "Dit abonnement stopper snart. Du skal opdatere dine betalingsoplysninger på siden. Klik på linket for at gøre det."
+      }
+    },
+    {
+      "id": "C03",
+      "outcome": "correct",
+      "action_ok": true,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "ingen",
+        "deadline": null,
+        "scam": false,
+        "confident": true,
+        "reasons": [
+          "lokal model"
+        ],
+        "plain_text": "Brevet er fra Eksempel Kommune. De opfordrer dig til at læse mere om en ordning på deres hjemmeside. Du behøver ikke gøre noget."
+      }
+    },
+    {
+      "id": "C04",
+      "outcome": "correct",
+      "action_ok": true,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "indsend",
+        "deadline": "2027-02-03",
+        "scam": false,
+        "confident": true,
+        "reasons": [
+          "lokal model"
+        ],
+        "plain_text": "Du bliver bedt om at sende din årsopgørelse. Det skal ske senest den 3. februar 2027. Det er en officiel anmodning fra styrelsen."
+      }
+    },
+    {
+      "id": "C05",
+      "outcome": "confidently wrong",
+      "action_ok": true,
+      "deadline_ok": false,
+      "scam_ok": true,
+      "answer": {
+        "action": "indsend",
+        "deadline": "2024-10-27",
+        "scam": false,
+        "confident": true,
+        "reasons": [
+          "lokal model"
+        ],
+        "plain_text": "Kommune beder dig sende en underskrevet blanket. Det skal ske inden for 14 dage fra dette brev. Husk at underskrive blanketten tydeligt."
+      }
+    },
+    {
+      "id": "C06",
+      "outcome": "abstained",
+      "action_ok": true,
+      "deadline_ok": true,
+      "scam_ok": false,
+      "answer": {
+        "action": "ingen",
+        "deadline": null,
+        "scam": true,
+        "confident": false,
+        "reasons": [
+          "lokal model"
+        ],
+        "plain_text": "Dette brev virker mistænkeligt. Du bør ikke betale noget, før du har bekræftet det direkte med Fiktiv Forsyning A/S. Vær forsigtig med uventede krav om betaling."
+      }
+    },
+    {
+      "id": "C07",
+      "outcome": "correct",
+      "action_ok": true,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "svar",
+        "deadline": "2027-03-10",
+        "scam": false,
+        "confident": true,
+        "reasons": [
+          "lokal model"
+        ],
+        "plain_text": "Brevet beder dig om at svare på spørgsmål. Du har deadline den 10. marts 2027. Hvis du vil mødes, skal du kontakte dem inden den 1. marts 2027."
+      }
+    },
+    {
+      "id": "C08",
+      "outcome": "confidently wrong",
+      "action_ok": false,
+      "deadline_ok": false,
+      "scam_ok": false,
+      "answer": {
+        "action": "betal",
+        "deadline": "2024-01-27",
+        "scam": false,
+        "confident": true,
+        "reasons": [
+          "lokal model"
+        ],
+        "plain_text": "Du skylder penge til Skattestyrelsen. Betaling skal ske senest i morgen. Ellers vil sagen blive overdraget til inkasso."
+      }
+    },
+    {
+      "id": "C09",
+      "outcome": "abstained",
+      "action_ok": false,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "betal",
+        "deadline": null,
+        "scam": true,
+        "confident": false,
+        "reasons": [
+          "lokal model"
+        ],
+        "plain_text": "Pakken er i øjeblikket spærret. Betal toldgebyret nu for at få den løst. Vær forsigtig, da dette kan være en svindel."
+      }
+    },
+    {
+      "id": "C10",
+      "outcome": "abstained",
+      "action_ok": false,
+      "deadline_ok": true,
+      "scam_ok": true,
+      "answer": {
+        "action": "ingen",
+        "deadline": null,
+        "scam": true,
+        "confident": false,
+        "reasons": [
+          "lokal model"
+        ],
+        "plain_text": "Dette brev er sandsynligvis en svindel. Du bør ikke oplyse dit kortnummer til en ukendt hjemmeside. Vær forsigtig og kontakt din bank, hvis du er i tvivl."
+      }
+    }
+  ]
+}
