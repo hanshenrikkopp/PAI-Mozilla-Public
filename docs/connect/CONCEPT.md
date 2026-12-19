@@ -244,7 +244,7 @@ All tests follow the project's standards: protocols registered before results ar
 |---|---|---|
 | S1 | Compact capsule format with test vectors: size, signature, encryption, tamper, replay and expiry tests | Draft implemented in [connect/capsule](../../connect/capsule/README.md), 26 tests |
 | S2 | Pre-registered protocol P-002: simulated radio channel with airtime and duty-cycle limits, collisions and path loss (parameters varied, not assumed), comparing direct links, flooding and store-and-forward | Run 1 done: [protocol](../protocols/P-002_simulated_radio_channel.md), [results](../../evidence/sim/P-002/2026-12-19_run1/README.md) |
-| S3 | Trust simulation for C5 with forged, altered, replayed, expired and revoked messages | Planned |
+| S3 | Trust simulation for C5 with forged, altered, replayed, expired and revoked messages | Run 1 done: [protocol](../protocols/P-003_trust_in_authority_messages.md), [results](../../evidence/trust/P-003/2026-12-19_run1/README.md) |
 | S4 | Physical step G3: two computers on an isolated local network the project lead owns, no internet | Needs the project lead's approval |
 | S5 | Bench test of two licence-exempt LoRa radios at short distance, after the Danish limits are confirmed | Needs approval and purchase of equipment |
 | S6 | Field measurements of range and delivery | Later; needs approvals and safety review |

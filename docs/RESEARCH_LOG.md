@@ -43,6 +43,15 @@ Status labels: **[done]** carried out and verified as stated; **[planned]** deci
   - Receipts and the help point's 1 % duty cycle were the main bottleneck.
   - Pre-registered comparisons as generated: flooding with retries was better at SF7, direct sending was better at SF12, and SF9 was mixed in the spread area.
 - **[planned]** Design proposals that follow from the run, to be tested under a new protocol: batch receipts, more airtime or channels for help points, and flooding used only as a fallback.
+- **[done]** Protocol [P-003](protocols/P-003_trust_in_authority_messages.md) registered at 14:33 UTC (commit d2eabb9), before any code for it existed.
+- **[done]** P-003 amendment 1 at 14:33 UTC (commit 5ab7b9a), also before any code. It sets the expected result "not verified" for random byte changes (M3, M4) and fixes the certificate rules of the corpus.
+- **[done]** Verifier and corpus generator frozen at commit 4ad350c (14:35 UTC). The section 5 checks pass.
+- **[done]** P-003 run 1 at 14:35 UTC, Linux, Python 3.13.18, 600 messages. Record: [evidence/trust/P-003/2026-12-19_run1](../evidence/trust/P-003/2026-12-19_run1/README.md).
+  - 0 of 300 false messages were shown as verified.
+  - 300 of 300 genuine messages were shown as verified.
+  - 600 of 600 results were as specified.
+  - This is a consistency check of the logic against its own specification. The same party wrote attacks and verifier, so it is not evidence of security beyond the listed attacks.
+  - Sizes: certificate 120 bytes, revocation 81 bytes. Both fit one LoRa packet.
 
 ## Known limitations of the work recorded above
 - All test sets and the rules baseline were written by the same party (the project lead working with an AI assistant). No set is independent.
