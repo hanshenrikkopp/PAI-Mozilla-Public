@@ -51,6 +51,7 @@ We report negative and blocked results alongside passing ones. Passing tests sho
 - [docs/LAYER_MODEL.md](docs/LAYER_MODEL.md): people-first layered research model
 - [docs/RELATED_WORK.md](docs/RELATED_WORK.md): existing work PAI builds on and compares against
 - [docs/literature/LR-001_review.md](docs/literature/LR-001_review.md): structured literature review for PAI Connect (protocol LR-001)
+- [docs/literature/LR-002_pathways.md](docs/literature/LR-002_pathways.md): mapping of communication pathways when the internet and mobile networks are down (protocol LR-002)
 - [docs/THREAT_MODEL.md](docs/THREAT_MODEL.md): what the preview protects against, and what it does not
 - [docs/connect/CONCEPT.md](docs/connect/CONCEPT.md): PAI Connect, the long-term communication research direction (concept, limits and test path; not the fellowship deliverable)
 - [connect/capsule](connect/capsule/README.md): PAI Connect step S1, a signed crisis message of 85 bytes (133 encrypted) with reference code, published test vectors and 26 tests

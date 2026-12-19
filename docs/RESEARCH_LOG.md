@@ -70,6 +70,15 @@ Status labels: **[done]** carried out and verified as stated; **[planned]** deci
 - **[planned]** Next protocol candidates: adaptive SF, a separate relay channel, batched receipts and help-point capacity.
 - **[done]** Literature review protocol [LR-001](literature/LR-001_protocol.md) registered (commit b5d4a2d) before the searches, at the project lead's request.
 - **[done]** [LR-001 review](literature/LR-001_review.md): 30 references checked, 22 read in full. Main lessons: P-005's selective relay belongs to the counter-based suppression and Trickle family (Ni et al. 1999; RFC 6206), which is now cited; a post-quantum path for authority messages exists through TESLA-style hash chains with a rarely sent root signature (as in Galileo OSNMA); a valid signature does not by itself create trust; P-002 to P-005 ignore energy and mobility.
+- **[done]** Mapping protocol [LR-002](literature/LR-002_protocol.md) registered (commit d2faf9b) before the mapping, at the project lead's request. Energy, power and mobility are out of scope by his priority.
+- **[done]** [LR-002 mapping](literature/LR-002_pathways.md) of seven pathway groups, with a recommended combination and next tests. Main points:
+  - Danish authorities already have three one-way pathways: sirens, S!RENEN and DR/TV 2 emergency messages (BEK 975/2020 as amended by BEK 1343/2025).
+  - BEK 499/2026 Bilag 5 punkt 15 allows licence-free data at up to 500 mW on three channels near 434 MHz.
+  - The 869.4–869.65 MHz band that Meshtastic uses in Europe is not named in BEK 499/2026 Bilag 5. Its Danish status is still open.
+  - iOS 26 supports Wi-Fi Aware, so phone-to-phone links across platforms are now possible.
+  - Pixel satellite SOS works in Denmark. Apple's does not. Galileo EWSS has no start date.
+  - The Reticulum reference implementation's licence restricts use, so it is not open source in the usual sense.
+- **[lesson]** Retsinformation's PDF addresses (`/eli/lta/<year>/<no>/pdf`) can be read by the fetch tool, although the HTML pages cannot. Earlier notes that legal texts were unreachable should be revisited.
 - **[done]** Draft [ENTERPRISE_LAYER.md](connect/ENTERPRISE_LAYER.md) written. It covers what businesses would contribute and what they would get, and how NIS2 Art. 21(2)(c) and (j), the Danish NIS 2-loven and CER-loven, and beredskabsloven § 28 relate to business relay stations. Source status per rule:
   - NIS2 wording: read in a reproduction of the Official Journal.
   - NIS 2-loven: title and number only.

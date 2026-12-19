@@ -16,6 +16,6 @@ These are research hypotheses, not results:
 - Pairing offline communication with a local AI that explains important notices in plain language.
 - Comparing separate citizen and enterprise networks with controlled, voluntary interconnection.
 
-A structured review of further work (relaying, LoRa capacity, authenticated alerts, post-quantum options, older adults) is in [literature/LR-001_review.md](literature/LR-001_review.md).
+A structured review of further work (relaying, LoRa capacity, authenticated alerts, post-quantum options, older adults) is in [literature/LR-001_review.md](literature/LR-001_review.md). A mapping of communication pathways (licence-free and amateur radio, mesh, phone-to-phone, DTN, sound and paper, satellite, reuse of infrastructure) is in [literature/LR-002_pathways.md](literature/LR-002_pathways.md).
 
 This list is not exhaustive. Corrections and suggestions are welcome via an issue.
