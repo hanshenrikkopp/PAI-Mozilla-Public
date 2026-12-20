@@ -30,17 +30,19 @@ python assistant/evaluate.py --backend ollama --model <model>
 
 ## Current results (rules baseline)
 
-| Measure | Development set | Challenge set |
-|---|---|---|
-| Notices | 12 | 10 |
-| Fully correct | 11 | 4 |
-| Abstained (said it was unsure) | 1 | 6 |
-| Confidently wrong | 0 | 0 |
-| Scams caught | 3/3 | 2/5 |
-| Missed scam, yet told the reader to act | 0 | 1 |
-| False scam alarms | 0 | 0 |
+| Measure | Development set | Original challenge set | Post-hoc challenge set |
+|---|---|---|---|
+| Notices | 12 | 10 | 10 |
+| Fully correct | 11 | 4 | 5 |
+| Abstained (said it was unsure) | 1 | 6 | 5 |
+| Confidently wrong | 0 | 0 | 0 |
+| Scams caught | 3/3 | 2/5 | 2/5 |
+| Missed scam, yet told the reader to act | 0 | 1 | 1 |
+| False scam alarms | 0 | 0 | 0 |
 
-The **development set** ([notices_da.json](notices/notices_da.json)) was used while writing the rules. The **challenge set** ([challenge_da.json](notices/challenge_da.json)) was written afterwards to probe weaknesses: scams with no link or with a polite tone, a scam posing as a tax authority, an English scam, a prompt-injection attempt, short date formats, relative deadlines, negations and letters with two deadlines. The rules were **not** changed after seeing the challenge results.
+The **development set** ([notices_da.json](notices/notices_da.json)) was used while writing the rules. The **challenge set** ([challenge_da.json](notices/challenge_da.json)) was written afterwards to probe weaknesses: scams with no link or with a polite tone, a scam posing as a tax authority, an English scam, a prompt-injection attempt, short date formats, relative deadlines, negations and letters with two deadlines. The original challenge results were recorded before any post-hoc changes.
+
+**Post-hoc update (issue #9):** Short Danish dates such as `7/4-2028` are now recognised. Re-evaluation on the unchanged challenge set gives 5 correct, 5 abstained and 0 confidently wrong answers. These results were obtained after examining the original challenge results and are not independent validation. The original scores are retained for comparison.
 
 What the challenge set shows: the simple rules rarely give a confident wrong answer, but they miss most scams that avoid their keywords, and in one case (C08, a fake tax demand) they tell the reader to pay. That is exactly the gap a local AI model would have to close, without becoming confidently wrong more often.
 
