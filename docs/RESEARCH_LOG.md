@@ -149,3 +149,8 @@ Work done on local branches by an AI assistant (Claude) at the project lead's re
 - All test sets and the rules baseline were written by the same party (the project lead working with an AI assistant). No set is independent.
 - All tests are internal; no external review has taken place.
 - See [AI_USE.md](AI_USE.md) for how AI tools were used.
+
+## 20 December 2026 (evening): PR #36 merged
+
+- **[done]** PR #36 merged into `main` (`902dd82`): former PRs #29–#34, P-016 to P-020, identity proof of concept, compute budget, CI fixes, notice sets v2.1 and v3.1 (fictive numbers, identical scores). All 12 CI jobs green. PRs #29–#34 closed as included.
+- **[open]** PR #35 (P-014) stays a draft: data licence, the "lower bound" wording, the date and the interval method must be settled first.

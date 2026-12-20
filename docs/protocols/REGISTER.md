@@ -51,6 +51,8 @@ Earlier notes used numbers P-009 to P-015 for different proposals. Those numbers
 
 P-016 to P-020 were written on local branches and integrated locally for review on `integration/approval-2026-12-20`; nothing has been pushed. Protocol texts that name those branches describe where the work was done, and are not edited.
 
+*Update 20 December 2026 (evening):* this work was published on `main` through [PR #36](https://github.com/hanshenrikkopp/PAI-Mozilla-Public/pull/36) (`902dd82`). "Nothing has been pushed" above and in the protocol and evidence texts describes the state when they were written.
+
 **Commit times (UTC; Danish time is UTC+1).** Protocol → sets or code → run: P-016 22:49 → 22:50 (sets) → 22:55 (code) → 22:56 on 19 December; P-017 23:04 → 23:05 → 23:11 on 19 December; P-019 08:39 → 08:42 (sets) → 08:45 (code) → 08:46 on 20 December; P-020 08:52 → 08:56 → 09:07 on 20 December. As for P-007 to P-010, the order is shown but this is not independent pre-registration: protocol, code, data and analysis were written by the same AI-assisted party within minutes.
 
 **Dates in names.** P-016's protocol says "19–20 December" and its evidence folders say `2026-12-20`, but every P-016 commit is from 19 December (UTC and Danish time). P-017 and P-018 were committed on 19 December UTC, which is 20 December in Danish time, so their "20 December" is correct in Danish time only. Folder names are not changed.
