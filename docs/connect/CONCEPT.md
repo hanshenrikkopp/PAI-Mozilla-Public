@@ -86,7 +86,7 @@ The Oulu result used 25 mW. The 869.40–869.65 MHz channel allows 500 mW, about
 
 ## 3b. Using the owner's own router as a crisis radio
 
-The project lead's idea: in a crisis, PAI temporarily uses the household's **own** router as a radio relay, without damaging anything. It recognises the router model itself and logs in with the **owner's own** credentials, which the owner gave PAI before the crisis. Earlier internal work (Masterplan V2.1 candidate, 9 December 2026; Research Inventory V0.27) already describes this as a "router ladder". This section checks that work and adds what is missing.
+The project lead's idea: in a crisis, PAI temporarily uses the household's **own** router as a radio relay, without damaging anything. It recognises the router model itself and logs in with the **owner's own** credentials, which the owner gave PAI before the crisis. Earlier internal project notes (December 2026) already describe this as a "router ladder". This section checks that work and adds what is missing.
 
 **What a router's own radio can and cannot do.** A router's Wi-Fi radio is type-approved for its bands and power. Software can choose *which* approved functions it uses, but it cannot create new radio bands or lawfully raise radiated power above the limit (section 3). Within those limits, range can still be improved:
 
@@ -97,7 +97,7 @@ The project lead's idea: in a crisis, PAI temporarily uses the household's **own
 
 Wi-Fi hops typically span tens of metres between houses, more with line of sight. Gaps such as wide roads, fields and parks break the chain. The router does **not** become a kilometre-range transmitter. For that, a small LoRa radio hosted on the router is the lawful route (section 3a, lever 7).
 
-**The router ladder (from the internal masterplan, checked).**
+**The router ladder (from internal project notes, checked).**
 
 | Step | Method | Changes on the router | Assessment |
 |---|---|---|---|
@@ -136,7 +136,7 @@ The vendor prefix gives the manufacturer, not the model. Recognition is then mat
 
 **Prior art.** TU Darmstadt's *CityMesh* project (2011–2012) studied an emergency switch that turns privately owned home routers into a mesh for first responders (Panitzek et al., ISCRAM 2011; International Journal on Mobile Network Design and Innovation, 2012). PAI's router idea must be compared with this work. It is not new in itself. What PAI could add is the citizen-facing, consent-based, plug-and-play version with verified messages. The CityMesh publications have not yet been read in full.
 
-**Other routes in the internal notes that need checking.** Data carried as tones over PMR446 or CB voice radios (from the masterplan) is attractive for accessibility. The rules for data on these voice bands are not yet checked, and must be checked before any test.
+**Other routes in the internal notes that need checking.** Data carried as tones over PMR446 or CB voice radios (from internal project notes) is attractive for accessibility. The rules for data on these voice bands are not yet checked, and must be checked before any test.
 
 ## 3c. Shortwave (HF): reaching far with little power
 
@@ -271,7 +271,7 @@ All tests follow the project's standards: protocols registered before results ar
 - CEPT ECO, EFIS, Annex 1 (sub-band f1, 169.400–169.475 MHz) and Annex 2 (meter reading): https://efis.cept.org/adhoc_grabber.jsp?annex=5
 - Radio horizon and Fresnel-zone figures: standard formulas (4/3 earth radius; first Fresnel zone), calculated by the authors.
 - TU Darmstadt, Telekooperation, CityMesh project page: https://www.informatik.tu-darmstadt.de/telekooperation/research_tk/completed_projects_tk/citymesh/index.en.jsp (publications listed there not yet read).
-- Internal (not public): PAI Ultimate Masterplan V2.1 candidate (9 December 2026), router ladder, model recognition and Danish ISP router list; PAI Research Inventory V0.27 (12 December 2026), component register (OpenWrt, mesh11sd, batman-adv).
+- Internal project notes (not public), December 2026: router ladder, model recognition and router list; component register (OpenWrt, mesh11sd, batman-adv). Listed by name and hash in the project's private register.
 - BEK nr. 499 af 29/05/2026, Bekendtgørelse om anvendelse af radiofrekvenser uden tilladelse samt om amatørradioprøver og kaldesignaler m.v., bilag 4 (amateur radio) and bilag 5 (CB): https://www.retsinformation.dk/api/pdf/256437 (marked historical when read; amended by BEK nr. 1035 af 23/11/2026, not yet read).
 - ECC/DEC/(11)03 on Citizens' Band radio: https://docdb.cept.org/download/2672
 - WSJT-X user guide 2.7.0 (GPL v3; WSPR −31 dB, FT8 about −20 dB in 2,500 Hz): https://wsjt.sourceforge.io/wsjtx-doc/wsjtx-main-2.7.0.pdf
@@ -280,4 +280,4 @@ All tests follow the project's standards: protocols registered before results ar
 - RFC 9964, ML-DSA for JOSE and COSE (key and signature sizes, table 1): https://datatracker.ietf.org/doc/html/rfc9964
 - RFC 8032, Edwards-Curve Digital Signature Algorithm (Ed25519, 64-byte signatures).
 - draft-sharma-oepb-01, Offline Emergency Peer-to-Peer Broadcast Protocol (Internet-Draft, work in progress).
-- Internal PAI research documents (not public): Forskningsstatusrapport v0.9 (13.12.2026), Konsolideret forskningsgrundlag V0.15 (18.12.2026), MRCN teknisk overdragelse v0.1 (13.12.2026). These set the router-reuse staircase, the three router roles and gates G3–G4 that this document follows.
+- Internal PAI research documents (not public), 13–18 December 2026, listed in the project's private register. They set the router-reuse staircase, the three router roles and gates G3–G4 that this document follows.
