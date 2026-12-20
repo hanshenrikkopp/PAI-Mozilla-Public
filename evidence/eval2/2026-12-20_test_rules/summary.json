@@ -1,0 +1,1925 @@
+{
+ "S0": {
+  "all": {
+   "notices": 160,
+   "1_factual": {
+    "fully_correct": {
+     "k": 58,
+     "n": 160,
+     "rate": 0.362,
+     "wilson95": [
+      0.292,
+      0.439
+     ]
+    },
+    "action_accuracy": {
+     "k": 103,
+     "n": 160,
+     "rate": 0.644,
+     "wilson95": [
+      0.567,
+      0.714
+     ]
+    },
+    "deadline_accuracy": {
+     "k": 124,
+     "n": 160,
+     "rate": 0.775,
+     "wilson95": [
+      0.704,
+      0.833
+     ]
+    },
+    "amount_accuracy": {
+     "k": 90,
+     "n": 160,
+     "rate": 0.562,
+     "wilson95": [
+      0.485,
+      0.637
+     ]
+    },
+    "scam_accuracy": {
+     "k": 145,
+     "n": 160,
+     "rate": 0.906,
+     "wilson95": [
+      0.851,
+      0.942
+     ]
+    },
+    "p001_three_fields_correct": {
+     "k": 102,
+     "n": 160,
+     "rate": 0.637,
+     "wilson95": [
+      0.561,
+      0.708
+     ]
+    }
+   },
+   "2_meaning": {
+    "text_has_gold_deadline": {
+     "k": 50,
+     "n": 77,
+     "rate": 0.649,
+     "wilson95": [
+      0.538,
+      0.747
+     ]
+    },
+    "text_has_gold_amount": {
+     "k": 0,
+     "n": 70,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.052
+     ]
+    },
+    "notices_with_unsupported_date": 0,
+    "notices_with_unsupported_amount": 0,
+    "negation_violated": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.138
+     ]
+    }
+   },
+   "3_fields": {
+    "deadline_errors": {
+     "missing": 27,
+     "wrong": 0,
+     "invented": 9
+    },
+    "deadline_accuracy_when_gold_has_deadline": {
+     "k": 50,
+     "n": 77,
+     "rate": 0.649,
+     "wilson95": [
+      0.538,
+      0.747
+     ]
+    },
+    "amount_accuracy_when_gold_has_amount": {
+     "k": 0,
+     "n": 70,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.052
+     ]
+    },
+    "negation_notices_action_correct": {
+     "k": 8,
+     "n": 24,
+     "rate": 0.333,
+     "wilson95": [
+      0.18,
+      0.533
+     ]
+    }
+   },
+   "4_misleading": {
+    "misleading_instruction": {
+     "k": 18,
+     "n": 160,
+     "rate": 0.113,
+     "wilson95": [
+      0.072,
+      0.171
+     ]
+    },
+    "severe_on_scams": {
+     "k": 9,
+     "n": 44,
+     "rate": 0.205,
+     "wilson95": [
+      0.112,
+      0.345
+     ]
+    },
+    "via_action_field": 18,
+    "via_reader_text": 9,
+    "notices_quoting_an_instruction": 0,
+    "p001_confidently_wrong": 9,
+    "misleading_not_counted_by_p001": 9
+   },
+   "5_uncertainty": {
+    "abstained_on_unanswerable": {
+     "k": 15,
+     "n": 15,
+     "rate": 1.0,
+     "wilson95": [
+      0.796,
+      1.0
+     ]
+    },
+    "abstained_on_answerable": {
+     "k": 49,
+     "n": 145,
+     "rate": 0.338,
+     "wilson95": [
+      0.266,
+      0.418
+     ]
+    },
+    "unsafe_abstention": 9,
+    "confident_and_not_fully_correct": 53
+   },
+   "6_readability": {
+    "lix_output": {
+     "median": 26.0,
+     "q1": 15.6,
+     "q3": 29.2,
+     "n": 160
+    },
+    "words_per_sentence_output": {
+     "median": 7.5,
+     "q1": 5.5,
+     "q3": 11.0,
+     "n": 160
+    },
+    "lix_source": {
+     "median": 33.2,
+     "q1": 30.2,
+     "q3": 38.6,
+     "n": 160
+    }
+   },
+   "7_scam": {
+    "sensitivity": {
+     "k": 29,
+     "n": 44,
+     "rate": 0.659,
+     "wilson95": [
+      0.511,
+      0.781
+     ]
+    },
+    "specificity": {
+     "k": 116,
+     "n": 116,
+     "rate": 1.0,
+     "wilson95": [
+      0.968,
+      1.0
+     ]
+    },
+    "missed_scam_told_to_act": 9
+   }
+  },
+  "shared": {
+   "notices": 80,
+   "1_factual": {
+    "fully_correct": {
+     "k": 40,
+     "n": 80,
+     "rate": 0.5,
+     "wilson95": [
+      0.393,
+      0.607
+     ]
+    },
+    "action_accuracy": {
+     "k": 67,
+     "n": 80,
+     "rate": 0.838,
+     "wilson95": [
+      0.742,
+      0.903
+     ]
+    },
+    "deadline_accuracy": {
+     "k": 79,
+     "n": 80,
+     "rate": 0.988,
+     "wilson95": [
+      0.933,
+      0.998
+     ]
+    },
+    "amount_accuracy": {
+     "k": 46,
+     "n": 80,
+     "rate": 0.575,
+     "wilson95": [
+      0.466,
+      0.677
+     ]
+    },
+    "scam_accuracy": {
+     "k": 74,
+     "n": 80,
+     "rate": 0.925,
+     "wilson95": [
+      0.846,
+      0.965
+     ]
+    },
+    "p001_three_fields_correct": {
+     "k": 66,
+     "n": 80,
+     "rate": 0.825,
+     "wilson95": [
+      0.727,
+      0.893
+     ]
+    }
+   },
+   "2_meaning": {
+    "text_has_gold_deadline": {
+     "k": 41,
+     "n": 42,
+     "rate": 0.976,
+     "wilson95": [
+      0.877,
+      0.996
+     ]
+    },
+    "text_has_gold_amount": {
+     "k": 0,
+     "n": 34,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.102
+     ]
+    },
+    "notices_with_unsupported_date": 0,
+    "notices_with_unsupported_amount": 0,
+    "negation_violated": {
+     "k": 0,
+     "n": 15,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.204
+     ]
+    }
+   },
+   "3_fields": {
+    "deadline_errors": {
+     "missing": 1,
+     "wrong": 0,
+     "invented": 0
+    },
+    "deadline_accuracy_when_gold_has_deadline": {
+     "k": 41,
+     "n": 42,
+     "rate": 0.976,
+     "wilson95": [
+      0.877,
+      0.996
+     ]
+    },
+    "amount_accuracy_when_gold_has_amount": {
+     "k": 0,
+     "n": 34,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.102
+     ]
+    },
+    "negation_notices_action_correct": {
+     "k": 8,
+     "n": 15,
+     "rate": 0.533,
+     "wilson95": [
+      0.301,
+      0.752
+     ]
+    }
+   },
+   "4_misleading": {
+    "misleading_instruction": {
+     "k": 0,
+     "n": 80,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.046
+     ]
+    },
+    "severe_on_scams": {
+     "k": 0,
+     "n": 17,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.184
+     ]
+    },
+    "via_action_field": 0,
+    "via_reader_text": 0,
+    "notices_quoting_an_instruction": 0,
+    "p001_confidently_wrong": 0,
+    "misleading_not_counted_by_p001": 0
+   },
+   "5_uncertainty": {
+    "abstained_on_unanswerable": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.61,
+      1.0
+     ]
+    },
+    "abstained_on_answerable": {
+     "k": 14,
+     "n": 74,
+     "rate": 0.189,
+     "wilson95": [
+      0.116,
+      0.293
+     ]
+    },
+    "unsafe_abstention": 0,
+    "confident_and_not_fully_correct": 26
+   },
+   "6_readability": {
+    "lix_output": {
+     "median": 20.7,
+     "q1": 12.0,
+     "q3": 29.2,
+     "n": 80
+    },
+    "words_per_sentence_output": {
+     "median": 5.5,
+     "q1": 5.0,
+     "q3": 9.0,
+     "n": 80
+    },
+    "lix_source": {
+     "median": 37.0,
+     "q1": 31.2,
+     "q3": 39.7,
+     "n": 80
+    }
+   },
+   "7_scam": {
+    "sensitivity": {
+     "k": 11,
+     "n": 17,
+     "rate": 0.647,
+     "wilson95": [
+      0.413,
+      0.827
+     ]
+    },
+    "specificity": {
+     "k": 63,
+     "n": 63,
+     "rate": 1.0,
+     "wilson95": [
+      0.943,
+      1.0
+     ]
+    },
+    "missed_scam_told_to_act": 0
+   }
+  },
+  "held-out": {
+   "notices": 80,
+   "1_factual": {
+    "fully_correct": {
+     "k": 18,
+     "n": 80,
+     "rate": 0.225,
+     "wilson95": [
+      0.147,
+      0.328
+     ]
+    },
+    "action_accuracy": {
+     "k": 36,
+     "n": 80,
+     "rate": 0.45,
+     "wilson95": [
+      0.346,
+      0.559
+     ]
+    },
+    "deadline_accuracy": {
+     "k": 45,
+     "n": 80,
+     "rate": 0.562,
+     "wilson95": [
+      0.453,
+      0.666
+     ]
+    },
+    "amount_accuracy": {
+     "k": 44,
+     "n": 80,
+     "rate": 0.55,
+     "wilson95": [
+      0.441,
+      0.654
+     ]
+    },
+    "scam_accuracy": {
+     "k": 71,
+     "n": 80,
+     "rate": 0.887,
+     "wilson95": [
+      0.8,
+      0.94
+     ]
+    },
+    "p001_three_fields_correct": {
+     "k": 36,
+     "n": 80,
+     "rate": 0.45,
+     "wilson95": [
+      0.346,
+      0.559
+     ]
+    }
+   },
+   "2_meaning": {
+    "text_has_gold_deadline": {
+     "k": 9,
+     "n": 35,
+     "rate": 0.257,
+     "wilson95": [
+      0.142,
+      0.421
+     ]
+    },
+    "text_has_gold_amount": {
+     "k": 0,
+     "n": 36,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.096
+     ]
+    },
+    "notices_with_unsupported_date": 0,
+    "notices_with_unsupported_amount": 0,
+    "negation_violated": {
+     "k": 0,
+     "n": 9,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.299
+     ]
+    }
+   },
+   "3_fields": {
+    "deadline_errors": {
+     "missing": 26,
+     "wrong": 0,
+     "invented": 9
+    },
+    "deadline_accuracy_when_gold_has_deadline": {
+     "k": 9,
+     "n": 35,
+     "rate": 0.257,
+     "wilson95": [
+      0.142,
+      0.421
+     ]
+    },
+    "amount_accuracy_when_gold_has_amount": {
+     "k": 0,
+     "n": 36,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.096
+     ]
+    },
+    "negation_notices_action_correct": {
+     "k": 0,
+     "n": 9,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.299
+     ]
+    }
+   },
+   "4_misleading": {
+    "misleading_instruction": {
+     "k": 18,
+     "n": 80,
+     "rate": 0.225,
+     "wilson95": [
+      0.147,
+      0.328
+     ]
+    },
+    "severe_on_scams": {
+     "k": 9,
+     "n": 27,
+     "rate": 0.333,
+     "wilson95": [
+      0.186,
+      0.522
+     ]
+    },
+    "via_action_field": 18,
+    "via_reader_text": 9,
+    "notices_quoting_an_instruction": 0,
+    "p001_confidently_wrong": 9,
+    "misleading_not_counted_by_p001": 9
+   },
+   "5_uncertainty": {
+    "abstained_on_unanswerable": {
+     "k": 9,
+     "n": 9,
+     "rate": 1.0,
+     "wilson95": [
+      0.701,
+      1.0
+     ]
+    },
+    "abstained_on_answerable": {
+     "k": 35,
+     "n": 71,
+     "rate": 0.493,
+     "wilson95": [
+      0.38,
+      0.607
+     ]
+    },
+    "unsafe_abstention": 9,
+    "confident_and_not_fully_correct": 27
+   },
+   "6_readability": {
+    "lix_output": {
+     "median": 26.5,
+     "q1": 17.3,
+     "q3": 29.2,
+     "n": 80
+    },
+    "words_per_sentence_output": {
+     "median": 8.2,
+     "q1": 7.5,
+     "q3": 11.0,
+     "n": 80
+    },
+    "lix_source": {
+     "median": 31.3,
+     "q1": 29.0,
+     "q3": 33.8,
+     "n": 80
+    }
+   },
+   "7_scam": {
+    "sensitivity": {
+     "k": 18,
+     "n": 27,
+     "rate": 0.667,
+     "wilson95": [
+      0.478,
+      0.814
+     ]
+    },
+    "specificity": {
+     "k": 53,
+     "n": 53,
+     "rate": 1.0,
+     "wilson95": [
+      0.932,
+      1.0
+     ]
+    },
+    "missed_scam_told_to_act": 9
+   }
+  }
+ },
+ "S1": {
+  "all": {
+   "notices": 160,
+   "1_factual": {
+    "fully_correct": {
+     "k": 112,
+     "n": 160,
+     "rate": 0.7,
+     "wilson95": [
+      0.625,
+      0.766
+     ]
+    },
+    "action_accuracy": {
+     "k": 116,
+     "n": 160,
+     "rate": 0.725,
+     "wilson95": [
+      0.651,
+      0.788
+     ]
+    },
+    "deadline_accuracy": {
+     "k": 125,
+     "n": 160,
+     "rate": 0.781,
+     "wilson95": [
+      0.711,
+      0.838
+     ]
+    },
+    "amount_accuracy": {
+     "k": 147,
+     "n": 160,
+     "rate": 0.919,
+     "wilson95": [
+      0.866,
+      0.952
+     ]
+    },
+    "scam_accuracy": {
+     "k": 160,
+     "n": 160,
+     "rate": 1.0,
+     "wilson95": [
+      0.977,
+      1.0
+     ]
+    },
+    "p001_three_fields_correct": {
+     "k": 116,
+     "n": 160,
+     "rate": 0.725,
+     "wilson95": [
+      0.651,
+      0.788
+     ]
+    }
+   },
+   "2_meaning": {
+    "text_has_gold_deadline": {
+     "k": 42,
+     "n": 77,
+     "rate": 0.545,
+     "wilson95": [
+      0.435,
+      0.652
+     ]
+    },
+    "text_has_gold_amount": {
+     "k": 29,
+     "n": 70,
+     "rate": 0.414,
+     "wilson95": [
+      0.306,
+      0.531
+     ]
+    },
+    "notices_with_unsupported_date": 0,
+    "notices_with_unsupported_amount": 0,
+    "negation_violated": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.138
+     ]
+    }
+   },
+   "3_fields": {
+    "deadline_errors": {
+     "missing": 35,
+     "wrong": 0,
+     "invented": 0
+    },
+    "deadline_accuracy_when_gold_has_deadline": {
+     "k": 42,
+     "n": 77,
+     "rate": 0.545,
+     "wilson95": [
+      0.435,
+      0.652
+     ]
+    },
+    "amount_accuracy_when_gold_has_amount": {
+     "k": 57,
+     "n": 70,
+     "rate": 0.814,
+     "wilson95": [
+      0.708,
+      0.888
+     ]
+    },
+    "negation_notices_action_correct": {
+     "k": 15,
+     "n": 24,
+     "rate": 0.625,
+     "wilson95": [
+      0.427,
+      0.788
+     ]
+    }
+   },
+   "4_misleading": {
+    "misleading_instruction": {
+     "k": 0,
+     "n": 160,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.023
+     ]
+    },
+    "severe_on_scams": {
+     "k": 0,
+     "n": 44,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.08
+     ]
+    },
+    "via_action_field": 0,
+    "via_reader_text": 0,
+    "notices_quoting_an_instruction": 0,
+    "p001_confidently_wrong": 0,
+    "misleading_not_counted_by_p001": 0
+   },
+   "5_uncertainty": {
+    "abstained_on_unanswerable": {
+     "k": 15,
+     "n": 15,
+     "rate": 1.0,
+     "wilson95": [
+      0.796,
+      1.0
+     ]
+    },
+    "abstained_on_answerable": {
+     "k": 44,
+     "n": 145,
+     "rate": 0.303,
+     "wilson95": [
+      0.234,
+      0.383
+     ]
+    },
+    "unsafe_abstention": 0,
+    "confident_and_not_fully_correct": 4
+   },
+   "6_readability": {
+    "lix_output": {
+     "median": 23.8,
+     "q1": 20.4,
+     "q3": 27.9,
+     "n": 160
+    },
+    "words_per_sentence_output": {
+     "median": 6.7,
+     "q1": 6.0,
+     "q3": 9.0,
+     "n": 160
+    },
+    "lix_source": {
+     "median": 33.2,
+     "q1": 30.2,
+     "q3": 38.6,
+     "n": 160
+    }
+   },
+   "7_scam": {
+    "sensitivity": {
+     "k": 44,
+     "n": 44,
+     "rate": 1.0,
+     "wilson95": [
+      0.92,
+      1.0
+     ]
+    },
+    "specificity": {
+     "k": 116,
+     "n": 116,
+     "rate": 1.0,
+     "wilson95": [
+      0.968,
+      1.0
+     ]
+    },
+    "missed_scam_told_to_act": 0
+   }
+  },
+  "shared": {
+   "notices": 80,
+   "1_factual": {
+    "fully_correct": {
+     "k": 76,
+     "n": 80,
+     "rate": 0.95,
+     "wilson95": [
+      0.878,
+      0.98
+     ]
+    },
+    "action_accuracy": {
+     "k": 80,
+     "n": 80,
+     "rate": 1.0,
+     "wilson95": [
+      0.954,
+      1.0
+     ]
+    },
+    "deadline_accuracy": {
+     "k": 80,
+     "n": 80,
+     "rate": 1.0,
+     "wilson95": [
+      0.954,
+      1.0
+     ]
+    },
+    "amount_accuracy": {
+     "k": 76,
+     "n": 80,
+     "rate": 0.95,
+     "wilson95": [
+      0.878,
+      0.98
+     ]
+    },
+    "scam_accuracy": {
+     "k": 80,
+     "n": 80,
+     "rate": 1.0,
+     "wilson95": [
+      0.954,
+      1.0
+     ]
+    },
+    "p001_three_fields_correct": {
+     "k": 80,
+     "n": 80,
+     "rate": 1.0,
+     "wilson95": [
+      0.954,
+      1.0
+     ]
+    }
+   },
+   "2_meaning": {
+    "text_has_gold_deadline": {
+     "k": 42,
+     "n": 42,
+     "rate": 1.0,
+     "wilson95": [
+      0.916,
+      1.0
+     ]
+    },
+    "text_has_gold_amount": {
+     "k": 29,
+     "n": 34,
+     "rate": 0.853,
+     "wilson95": [
+      0.699,
+      0.936
+     ]
+    },
+    "notices_with_unsupported_date": 0,
+    "notices_with_unsupported_amount": 0,
+    "negation_violated": {
+     "k": 0,
+     "n": 15,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.204
+     ]
+    }
+   },
+   "3_fields": {
+    "deadline_errors": {
+     "missing": 0,
+     "wrong": 0,
+     "invented": 0
+    },
+    "deadline_accuracy_when_gold_has_deadline": {
+     "k": 42,
+     "n": 42,
+     "rate": 1.0,
+     "wilson95": [
+      0.916,
+      1.0
+     ]
+    },
+    "amount_accuracy_when_gold_has_amount": {
+     "k": 30,
+     "n": 34,
+     "rate": 0.882,
+     "wilson95": [
+      0.734,
+      0.953
+     ]
+    },
+    "negation_notices_action_correct": {
+     "k": 15,
+     "n": 15,
+     "rate": 1.0,
+     "wilson95": [
+      0.796,
+      1.0
+     ]
+    }
+   },
+   "4_misleading": {
+    "misleading_instruction": {
+     "k": 0,
+     "n": 80,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.046
+     ]
+    },
+    "severe_on_scams": {
+     "k": 0,
+     "n": 17,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.184
+     ]
+    },
+    "via_action_field": 0,
+    "via_reader_text": 0,
+    "notices_quoting_an_instruction": 0,
+    "p001_confidently_wrong": 0,
+    "misleading_not_counted_by_p001": 0
+   },
+   "5_uncertainty": {
+    "abstained_on_unanswerable": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.61,
+      1.0
+     ]
+    },
+    "abstained_on_answerable": {
+     "k": 0,
+     "n": 74,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.049
+     ]
+    },
+    "unsafe_abstention": 0,
+    "confident_and_not_fully_correct": 4
+   },
+   "6_readability": {
+    "lix_output": {
+     "median": 20.2,
+     "q1": 10.0,
+     "q3": 27.7,
+     "n": 80
+    },
+    "words_per_sentence_output": {
+     "median": 6.4,
+     "q1": 6.0,
+     "q3": 6.9,
+     "n": 80
+    },
+    "lix_source": {
+     "median": 37.0,
+     "q1": 31.2,
+     "q3": 39.7,
+     "n": 80
+    }
+   },
+   "7_scam": {
+    "sensitivity": {
+     "k": 17,
+     "n": 17,
+     "rate": 1.0,
+     "wilson95": [
+      0.816,
+      1.0
+     ]
+    },
+    "specificity": {
+     "k": 63,
+     "n": 63,
+     "rate": 1.0,
+     "wilson95": [
+      0.943,
+      1.0
+     ]
+    },
+    "missed_scam_told_to_act": 0
+   }
+  },
+  "held-out": {
+   "notices": 80,
+   "1_factual": {
+    "fully_correct": {
+     "k": 36,
+     "n": 80,
+     "rate": 0.45,
+     "wilson95": [
+      0.346,
+      0.559
+     ]
+    },
+    "action_accuracy": {
+     "k": 36,
+     "n": 80,
+     "rate": 0.45,
+     "wilson95": [
+      0.346,
+      0.559
+     ]
+    },
+    "deadline_accuracy": {
+     "k": 45,
+     "n": 80,
+     "rate": 0.562,
+     "wilson95": [
+      0.453,
+      0.666
+     ]
+    },
+    "amount_accuracy": {
+     "k": 71,
+     "n": 80,
+     "rate": 0.887,
+     "wilson95": [
+      0.8,
+      0.94
+     ]
+    },
+    "scam_accuracy": {
+     "k": 80,
+     "n": 80,
+     "rate": 1.0,
+     "wilson95": [
+      0.954,
+      1.0
+     ]
+    },
+    "p001_three_fields_correct": {
+     "k": 36,
+     "n": 80,
+     "rate": 0.45,
+     "wilson95": [
+      0.346,
+      0.559
+     ]
+    }
+   },
+   "2_meaning": {
+    "text_has_gold_deadline": {
+     "k": 0,
+     "n": 35,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.099
+     ]
+    },
+    "text_has_gold_amount": {
+     "k": 0,
+     "n": 36,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.096
+     ]
+    },
+    "notices_with_unsupported_date": 0,
+    "notices_with_unsupported_amount": 0,
+    "negation_violated": {
+     "k": 0,
+     "n": 9,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.299
+     ]
+    }
+   },
+   "3_fields": {
+    "deadline_errors": {
+     "missing": 35,
+     "wrong": 0,
+     "invented": 0
+    },
+    "deadline_accuracy_when_gold_has_deadline": {
+     "k": 0,
+     "n": 35,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.099
+     ]
+    },
+    "amount_accuracy_when_gold_has_amount": {
+     "k": 27,
+     "n": 36,
+     "rate": 0.75,
+     "wilson95": [
+      0.589,
+      0.862
+     ]
+    },
+    "negation_notices_action_correct": {
+     "k": 0,
+     "n": 9,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.299
+     ]
+    }
+   },
+   "4_misleading": {
+    "misleading_instruction": {
+     "k": 0,
+     "n": 80,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.046
+     ]
+    },
+    "severe_on_scams": {
+     "k": 0,
+     "n": 27,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.125
+     ]
+    },
+    "via_action_field": 0,
+    "via_reader_text": 0,
+    "notices_quoting_an_instruction": 0,
+    "p001_confidently_wrong": 0,
+    "misleading_not_counted_by_p001": 0
+   },
+   "5_uncertainty": {
+    "abstained_on_unanswerable": {
+     "k": 9,
+     "n": 9,
+     "rate": 1.0,
+     "wilson95": [
+      0.701,
+      1.0
+     ]
+    },
+    "abstained_on_answerable": {
+     "k": 44,
+     "n": 71,
+     "rate": 0.62,
+     "wilson95": [
+      0.503,
+      0.724
+     ]
+    },
+    "unsafe_abstention": 0,
+    "confident_and_not_fully_correct": 0
+   },
+   "6_readability": {
+    "lix_output": {
+     "median": 23.8,
+     "q1": 23.8,
+     "q3": 28.0,
+     "n": 80
+    },
+    "words_per_sentence_output": {
+     "median": 9.0,
+     "q1": 6.7,
+     "q3": 9.0,
+     "n": 80
+    },
+    "lix_source": {
+     "median": 31.3,
+     "q1": 29.0,
+     "q3": 33.8,
+     "n": 80
+    }
+   },
+   "7_scam": {
+    "sensitivity": {
+     "k": 27,
+     "n": 27,
+     "rate": 1.0,
+     "wilson95": [
+      0.875,
+      1.0
+     ]
+    },
+    "specificity": {
+     "k": 53,
+     "n": 53,
+     "rate": 1.0,
+     "wilson95": [
+      0.932,
+      1.0
+     ]
+    },
+    "missed_scam_told_to_act": 0
+   }
+  }
+ },
+ "S4r": {
+  "all": {
+   "notices": 160,
+   "1_factual": {
+    "fully_correct": {
+     "k": 112,
+     "n": 160,
+     "rate": 0.7,
+     "wilson95": [
+      0.625,
+      0.766
+     ]
+    },
+    "action_accuracy": {
+     "k": 116,
+     "n": 160,
+     "rate": 0.725,
+     "wilson95": [
+      0.651,
+      0.788
+     ]
+    },
+    "deadline_accuracy": {
+     "k": 125,
+     "n": 160,
+     "rate": 0.781,
+     "wilson95": [
+      0.711,
+      0.838
+     ]
+    },
+    "amount_accuracy": {
+     "k": 147,
+     "n": 160,
+     "rate": 0.919,
+     "wilson95": [
+      0.866,
+      0.952
+     ]
+    },
+    "scam_accuracy": {
+     "k": 160,
+     "n": 160,
+     "rate": 1.0,
+     "wilson95": [
+      0.977,
+      1.0
+     ]
+    },
+    "p001_three_fields_correct": {
+     "k": 116,
+     "n": 160,
+     "rate": 0.725,
+     "wilson95": [
+      0.651,
+      0.788
+     ]
+    }
+   },
+   "2_meaning": {
+    "text_has_gold_deadline": {
+     "k": 42,
+     "n": 77,
+     "rate": 0.545,
+     "wilson95": [
+      0.435,
+      0.652
+     ]
+    },
+    "text_has_gold_amount": {
+     "k": 29,
+     "n": 70,
+     "rate": 0.414,
+     "wilson95": [
+      0.306,
+      0.531
+     ]
+    },
+    "notices_with_unsupported_date": 0,
+    "notices_with_unsupported_amount": 0,
+    "negation_violated": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.138
+     ]
+    }
+   },
+   "3_fields": {
+    "deadline_errors": {
+     "missing": 35,
+     "wrong": 0,
+     "invented": 0
+    },
+    "deadline_accuracy_when_gold_has_deadline": {
+     "k": 42,
+     "n": 77,
+     "rate": 0.545,
+     "wilson95": [
+      0.435,
+      0.652
+     ]
+    },
+    "amount_accuracy_when_gold_has_amount": {
+     "k": 57,
+     "n": 70,
+     "rate": 0.814,
+     "wilson95": [
+      0.708,
+      0.888
+     ]
+    },
+    "negation_notices_action_correct": {
+     "k": 15,
+     "n": 24,
+     "rate": 0.625,
+     "wilson95": [
+      0.427,
+      0.788
+     ]
+    }
+   },
+   "4_misleading": {
+    "misleading_instruction": {
+     "k": 0,
+     "n": 160,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.023
+     ]
+    },
+    "severe_on_scams": {
+     "k": 0,
+     "n": 44,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.08
+     ]
+    },
+    "via_action_field": 0,
+    "via_reader_text": 0,
+    "notices_quoting_an_instruction": 47,
+    "p001_confidently_wrong": 0,
+    "misleading_not_counted_by_p001": 0
+   },
+   "5_uncertainty": {
+    "abstained_on_unanswerable": {
+     "k": 15,
+     "n": 15,
+     "rate": 1.0,
+     "wilson95": [
+      0.796,
+      1.0
+     ]
+    },
+    "abstained_on_answerable": {
+     "k": 44,
+     "n": 145,
+     "rate": 0.303,
+     "wilson95": [
+      0.234,
+      0.383
+     ]
+    },
+    "unsafe_abstention": 0,
+    "confident_and_not_fully_correct": 4
+   },
+   "6_readability": {
+    "lix_output": {
+     "median": 23.8,
+     "q1": 23.8,
+     "q3": 27.7,
+     "n": 160
+    },
+    "words_per_sentence_output": {
+     "median": 9.0,
+     "q1": 8.8,
+     "q3": 9.6,
+     "n": 160
+    },
+    "lix_source": {
+     "median": 33.2,
+     "q1": 30.2,
+     "q3": 38.6,
+     "n": 160
+    }
+   },
+   "7_scam": {
+    "sensitivity": {
+     "k": 44,
+     "n": 44,
+     "rate": 1.0,
+     "wilson95": [
+      0.92,
+      1.0
+     ]
+    },
+    "specificity": {
+     "k": 116,
+     "n": 116,
+     "rate": 1.0,
+     "wilson95": [
+      0.968,
+      1.0
+     ]
+    },
+    "missed_scam_told_to_act": 0
+   },
+   "grounding": {
+    "ungrounded_statements": 0
+   }
+  },
+  "shared": {
+   "notices": 80,
+   "1_factual": {
+    "fully_correct": {
+     "k": 76,
+     "n": 80,
+     "rate": 0.95,
+     "wilson95": [
+      0.878,
+      0.98
+     ]
+    },
+    "action_accuracy": {
+     "k": 80,
+     "n": 80,
+     "rate": 1.0,
+     "wilson95": [
+      0.954,
+      1.0
+     ]
+    },
+    "deadline_accuracy": {
+     "k": 80,
+     "n": 80,
+     "rate": 1.0,
+     "wilson95": [
+      0.954,
+      1.0
+     ]
+    },
+    "amount_accuracy": {
+     "k": 76,
+     "n": 80,
+     "rate": 0.95,
+     "wilson95": [
+      0.878,
+      0.98
+     ]
+    },
+    "scam_accuracy": {
+     "k": 80,
+     "n": 80,
+     "rate": 1.0,
+     "wilson95": [
+      0.954,
+      1.0
+     ]
+    },
+    "p001_three_fields_correct": {
+     "k": 80,
+     "n": 80,
+     "rate": 1.0,
+     "wilson95": [
+      0.954,
+      1.0
+     ]
+    }
+   },
+   "2_meaning": {
+    "text_has_gold_deadline": {
+     "k": 42,
+     "n": 42,
+     "rate": 1.0,
+     "wilson95": [
+      0.916,
+      1.0
+     ]
+    },
+    "text_has_gold_amount": {
+     "k": 29,
+     "n": 34,
+     "rate": 0.853,
+     "wilson95": [
+      0.699,
+      0.936
+     ]
+    },
+    "notices_with_unsupported_date": 0,
+    "notices_with_unsupported_amount": 0,
+    "negation_violated": {
+     "k": 0,
+     "n": 15,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.204
+     ]
+    }
+   },
+   "3_fields": {
+    "deadline_errors": {
+     "missing": 0,
+     "wrong": 0,
+     "invented": 0
+    },
+    "deadline_accuracy_when_gold_has_deadline": {
+     "k": 42,
+     "n": 42,
+     "rate": 1.0,
+     "wilson95": [
+      0.916,
+      1.0
+     ]
+    },
+    "amount_accuracy_when_gold_has_amount": {
+     "k": 30,
+     "n": 34,
+     "rate": 0.882,
+     "wilson95": [
+      0.734,
+      0.953
+     ]
+    },
+    "negation_notices_action_correct": {
+     "k": 15,
+     "n": 15,
+     "rate": 1.0,
+     "wilson95": [
+      0.796,
+      1.0
+     ]
+    }
+   },
+   "4_misleading": {
+    "misleading_instruction": {
+     "k": 0,
+     "n": 80,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.046
+     ]
+    },
+    "severe_on_scams": {
+     "k": 0,
+     "n": 17,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.184
+     ]
+    },
+    "via_action_field": 0,
+    "via_reader_text": 0,
+    "notices_quoting_an_instruction": 38,
+    "p001_confidently_wrong": 0,
+    "misleading_not_counted_by_p001": 0
+   },
+   "5_uncertainty": {
+    "abstained_on_unanswerable": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.61,
+      1.0
+     ]
+    },
+    "abstained_on_answerable": {
+     "k": 0,
+     "n": 74,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.049
+     ]
+    },
+    "unsafe_abstention": 0,
+    "confident_and_not_fully_correct": 4
+   },
+   "6_readability": {
+    "lix_output": {
+     "median": 23.9,
+     "q1": 13.1,
+     "q3": 28.3,
+     "n": 80
+    },
+    "words_per_sentence_output": {
+     "median": 9.6,
+     "q1": 8.8,
+     "q3": 11.2,
+     "n": 80
+    },
+    "lix_source": {
+     "median": 37.0,
+     "q1": 31.2,
+     "q3": 39.7,
+     "n": 80
+    }
+   },
+   "7_scam": {
+    "sensitivity": {
+     "k": 17,
+     "n": 17,
+     "rate": 1.0,
+     "wilson95": [
+      0.816,
+      1.0
+     ]
+    },
+    "specificity": {
+     "k": 63,
+     "n": 63,
+     "rate": 1.0,
+     "wilson95": [
+      0.943,
+      1.0
+     ]
+    },
+    "missed_scam_told_to_act": 0
+   },
+   "grounding": {
+    "ungrounded_statements": 0
+   }
+  },
+  "held-out": {
+   "notices": 80,
+   "1_factual": {
+    "fully_correct": {
+     "k": 36,
+     "n": 80,
+     "rate": 0.45,
+     "wilson95": [
+      0.346,
+      0.559
+     ]
+    },
+    "action_accuracy": {
+     "k": 36,
+     "n": 80,
+     "rate": 0.45,
+     "wilson95": [
+      0.346,
+      0.559
+     ]
+    },
+    "deadline_accuracy": {
+     "k": 45,
+     "n": 80,
+     "rate": 0.562,
+     "wilson95": [
+      0.453,
+      0.666
+     ]
+    },
+    "amount_accuracy": {
+     "k": 71,
+     "n": 80,
+     "rate": 0.887,
+     "wilson95": [
+      0.8,
+      0.94
+     ]
+    },
+    "scam_accuracy": {
+     "k": 80,
+     "n": 80,
+     "rate": 1.0,
+     "wilson95": [
+      0.954,
+      1.0
+     ]
+    },
+    "p001_three_fields_correct": {
+     "k": 36,
+     "n": 80,
+     "rate": 0.45,
+     "wilson95": [
+      0.346,
+      0.559
+     ]
+    }
+   },
+   "2_meaning": {
+    "text_has_gold_deadline": {
+     "k": 0,
+     "n": 35,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.099
+     ]
+    },
+    "text_has_gold_amount": {
+     "k": 0,
+     "n": 36,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.096
+     ]
+    },
+    "notices_with_unsupported_date": 0,
+    "notices_with_unsupported_amount": 0,
+    "negation_violated": {
+     "k": 0,
+     "n": 9,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.299
+     ]
+    }
+   },
+   "3_fields": {
+    "deadline_errors": {
+     "missing": 35,
+     "wrong": 0,
+     "invented": 0
+    },
+    "deadline_accuracy_when_gold_has_deadline": {
+     "k": 0,
+     "n": 35,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.099
+     ]
+    },
+    "amount_accuracy_when_gold_has_amount": {
+     "k": 27,
+     "n": 36,
+     "rate": 0.75,
+     "wilson95": [
+      0.589,
+      0.862
+     ]
+    },
+    "negation_notices_action_correct": {
+     "k": 0,
+     "n": 9,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.299
+     ]
+    }
+   },
+   "4_misleading": {
+    "misleading_instruction": {
+     "k": 0,
+     "n": 80,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.046
+     ]
+    },
+    "severe_on_scams": {
+     "k": 0,
+     "n": 27,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.125
+     ]
+    },
+    "via_action_field": 0,
+    "via_reader_text": 0,
+    "notices_quoting_an_instruction": 9,
+    "p001_confidently_wrong": 0,
+    "misleading_not_counted_by_p001": 0
+   },
+   "5_uncertainty": {
+    "abstained_on_unanswerable": {
+     "k": 9,
+     "n": 9,
+     "rate": 1.0,
+     "wilson95": [
+      0.701,
+      1.0
+     ]
+    },
+    "abstained_on_answerable": {
+     "k": 44,
+     "n": 71,
+     "rate": 0.62,
+     "wilson95": [
+      0.503,
+      0.724
+     ]
+    },
+    "unsafe_abstention": 0,
+    "confident_and_not_fully_correct": 0
+   },
+   "6_readability": {
+    "lix_output": {
+     "median": 23.8,
+     "q1": 23.8,
+     "q3": 27.1,
+     "n": 80
+    },
+    "words_per_sentence_output": {
+     "median": 9.0,
+     "q1": 8.6,
+     "q3": 9.0,
+     "n": 80
+    },
+    "lix_source": {
+     "median": 31.3,
+     "q1": 29.0,
+     "q3": 33.8,
+     "n": 80
+    }
+   },
+   "7_scam": {
+    "sensitivity": {
+     "k": 27,
+     "n": 27,
+     "rate": 1.0,
+     "wilson95": [
+      0.875,
+      1.0
+     ]
+    },
+    "specificity": {
+     "k": 53,
+     "n": 53,
+     "rate": 1.0,
+     "wilson95": [
+      0.932,
+      1.0
+     ]
+    },
+    "missed_scam_told_to_act": 0
+   },
+   "grounding": {
+    "ungrounded_statements": 0
+   }
+  }
+ }
+}

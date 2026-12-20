@@ -1,0 +1,1176 @@
+{
+ "calibration": {
+  "measured_s_per_notice": [
+   2.68,
+   2.62,
+   2.82
+  ],
+  "measured_mean": 2.71,
+  "predicted_s_per_call": {
+   "fast": 1.64,
+   "central": 3.71,
+   "slow": 9.32
+  },
+  "model_load_s_measured": 72.6,
+  "model_file_bytes": 3350272403
+ },
+ "programmes": [
+  {
+   "programme": "minimal",
+   "device": "GTX980Ti_6GB_local",
+   "case": "fast",
+   "inference_hours": 1.5,
+   "jobs": [
+    {
+     "model": "gemma3:4b (P-001)",
+     "quant": "Q4_K_M",
+     "notices": 1328,
+     "s_per_notice": 3.96,
+     "hours": 1.52
+    }
+   ],
+   "skipped_memory": [
+    "EuroLLM-9B-Instruct-2512 Q4_K_M (7.33 GB)"
+   ],
+   "finetune_hours": 0.0,
+   "gpu_hours_with_overhead": 2.3
+  },
+  {
+   "programme": "minimal",
+   "device": "GTX980Ti_6GB_local",
+   "case": "central",
+   "inference_hours": 3.3,
+   "jobs": [
+    {
+     "model": "gemma3:4b (P-001)",
+     "quant": "Q4_K_M",
+     "notices": 1328,
+     "s_per_notice": 8.65,
+     "hours": 3.25
+    }
+   ],
+   "skipped_memory": [
+    "EuroLLM-9B-Instruct-2512 Q4_K_M (7.33 GB)"
+   ],
+   "finetune_hours": 0.0,
+   "gpu_hours_with_overhead": 4.9
+  },
+  {
+   "programme": "minimal",
+   "device": "GTX980Ti_6GB_local",
+   "case": "slow",
+   "inference_hours": 7.9,
+   "jobs": [
+    {
+     "model": "gemma3:4b (P-001)",
+     "quant": "Q4_K_M",
+     "notices": 1328,
+     "s_per_notice": 21.28,
+     "hours": 7.91
+    }
+   ],
+   "skipped_memory": [
+    "EuroLLM-9B-Instruct-2512 Q4_K_M (7.33 GB)"
+   ],
+   "finetune_hours": 0.0,
+   "gpu_hours_with_overhead": 11.9
+  },
+  {
+   "programme": "minimal",
+   "device": "L4_24GB_external",
+   "case": "fast",
+   "inference_hours": 3.5,
+   "jobs": [
+    {
+     "model": "gemma3:4b (P-001)",
+     "quant": "Q4_K_M",
+     "notices": 1328,
+     "s_per_notice": 2.73,
+     "hours": 1.07
+    },
+    {
+     "model": "EuroLLM-9B-Instruct-2512",
+     "quant": "Q4_K_M",
+     "notices": 1328,
+     "s_per_notice": 6.3,
+     "hours": 2.45
+    }
+   ],
+   "skipped_memory": [],
+   "finetune_hours": 0.0,
+   "gpu_hours_with_overhead": 5.3
+  },
+  {
+   "programme": "minimal",
+   "device": "L4_24GB_external",
+   "case": "central",
+   "inference_hours": 6.9,
+   "jobs": [
+    {
+     "model": "gemma3:4b (P-001)",
+     "quant": "Q4_K_M",
+     "notices": 1328,
+     "s_per_notice": 5.49,
+     "hours": 2.08
+    },
+    {
+     "model": "EuroLLM-9B-Instruct-2512",
+     "quant": "Q4_K_M",
+     "notices": 1328,
+     "s_per_notice": 12.8,
+     "hours": 4.85
+    }
+   ],
+   "skipped_memory": [],
+   "finetune_hours": 0.0,
+   "gpu_hours_with_overhead": 10.4
+  },
+  {
+   "programme": "minimal",
+   "device": "L4_24GB_external",
+   "case": "slow",
+   "inference_hours": 14.7,
+   "jobs": [
+    {
+     "model": "gemma3:4b (P-001)",
+     "quant": "Q4_K_M",
+     "notices": 1328,
+     "s_per_notice": 11.78,
+     "hours": 4.41
+    },
+    {
+     "model": "EuroLLM-9B-Instruct-2512",
+     "quant": "Q4_K_M",
+     "notices": 1328,
+     "s_per_notice": 27.66,
+     "hours": 10.33
+    }
+   ],
+   "skipped_memory": [],
+   "finetune_hours": 0.0,
+   "gpu_hours_with_overhead": 22.1
+  },
+  {
+   "programme": "realistic",
+   "device": "GTX980Ti_6GB_local",
+   "case": "fast",
+   "inference_hours": 12.5,
+   "jobs": [
+    {
+     "model": "gemma3:4b (P-001)",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 3.96,
+     "hours": 5.07
+    },
+    {
+     "model": "EuroLLM-1.7B-Instruct-2512",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 1.75,
+     "hours": 2.24
+    },
+    {
+     "model": "Qwen3-4B",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 4.1,
+     "hours": 5.24
+    }
+   ],
+   "skipped_memory": [
+    "Gemma-4-E4B-it Q4_K_M (5.95 GB)",
+    "EuroLLM-9B-Instruct-2512 Q4_K_M (7.33 GB)",
+    "Gemma-4-12B-it Q4_K_M (8.88 GB)",
+    "Qwen3-14B Q4_K_M (10.99 GB)",
+    "EuroLLM-9B-Instruct-2512 Q8_0 (11.51 GB)",
+    "Gemma-4-12B-it Q8_0 (14.35 GB)",
+    "Qwen3-14B Q8_0 (17.75 GB)"
+   ],
+   "finetune_hours": 0.0,
+   "gpu_hours_with_overhead": 18.8
+  },
+  {
+   "programme": "realistic",
+   "device": "GTX980Ti_6GB_local",
+   "case": "central",
+   "inference_hours": 27.2,
+   "jobs": [
+    {
+     "model": "gemma3:4b (P-001)",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 8.65,
+     "hours": 11.0
+    },
+    {
+     "model": "EuroLLM-1.7B-Instruct-2512",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 3.76,
+     "hours": 4.78
+    },
+    {
+     "model": "Qwen3-4B",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 8.96,
+     "hours": 11.39
+    }
+   ],
+   "skipped_memory": [
+    "Gemma-4-E4B-it Q4_K_M (5.95 GB)",
+    "EuroLLM-9B-Instruct-2512 Q4_K_M (7.33 GB)",
+    "Gemma-4-12B-it Q4_K_M (8.88 GB)",
+    "Qwen3-14B Q4_K_M (10.99 GB)",
+    "EuroLLM-9B-Instruct-2512 Q8_0 (11.51 GB)",
+    "Gemma-4-12B-it Q8_0 (14.35 GB)",
+    "Qwen3-14B Q8_0 (17.75 GB)"
+   ],
+   "finetune_hours": 0.0,
+   "gpu_hours_with_overhead": 40.7
+  },
+  {
+   "programme": "realistic",
+   "device": "GTX980Ti_6GB_local",
+   "case": "slow",
+   "inference_hours": 66.5,
+   "jobs": [
+    {
+     "model": "gemma3:4b (P-001)",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 21.28,
+     "hours": 26.97
+    },
+    {
+     "model": "EuroLLM-1.7B-Instruct-2512",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 9.16,
+     "hours": 11.61
+    },
+    {
+     "model": "Qwen3-4B",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 22.04,
+     "hours": 27.93
+    }
+   ],
+   "skipped_memory": [
+    "Gemma-4-E4B-it Q4_K_M (5.95 GB)",
+    "EuroLLM-9B-Instruct-2512 Q4_K_M (7.33 GB)",
+    "Gemma-4-12B-it Q4_K_M (8.88 GB)",
+    "Qwen3-14B Q4_K_M (10.99 GB)",
+    "EuroLLM-9B-Instruct-2512 Q8_0 (11.51 GB)",
+    "Gemma-4-12B-it Q8_0 (14.35 GB)",
+    "Qwen3-14B Q8_0 (17.75 GB)"
+   ],
+   "finetune_hours": 0.0,
+   "gpu_hours_with_overhead": 99.8
+  },
+  {
+   "programme": "realistic",
+   "device": "L4_24GB_external",
+   "case": "fast",
+   "inference_hours": 59.7,
+   "jobs": [
+    {
+     "model": "gemma3:4b (P-001)",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 2.73,
+     "hours": 3.51
+    },
+    {
+     "model": "EuroLLM-1.7B-Instruct-2512",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 1.22,
+     "hours": 1.57
+    },
+    {
+     "model": "Qwen3-4B",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 2.82,
+     "hours": 3.63
+    },
+    {
+     "model": "Gemma-4-E4B-it",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 3.15,
+     "hours": 4.09
+    },
+    {
+     "model": "EuroLLM-9B-Instruct-2512",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 6.3,
+     "hours": 8.09
+    },
+    {
+     "model": "Gemma-4-12B-it",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 7.82,
+     "hours": 10.06
+    },
+    {
+     "model": "Qwen3-14B",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 10.1,
+     "hours": 12.98
+    },
+    {
+     "model": "EuroLLM-9B-Instruct-2512",
+     "quant": "Q8_0",
+     "notices": 1328,
+     "s_per_notice": 10.47,
+     "hours": 4.08
+    },
+    {
+     "model": "Gemma-4-12B-it",
+     "quant": "Q8_0",
+     "notices": 1328,
+     "s_per_notice": 13.02,
+     "hours": 5.09
+    },
+    {
+     "model": "Qwen3-14B",
+     "quant": "Q8_0",
+     "notices": 1328,
+     "s_per_notice": 16.84,
+     "hours": 6.56
+    }
+   ],
+   "skipped_memory": [],
+   "finetune_hours": 0.0,
+   "gpu_hours_with_overhead": 89.5
+  },
+  {
+   "programme": "realistic",
+   "device": "L4_24GB_external",
+   "case": "central",
+   "inference_hours": 119.5,
+   "jobs": [
+    {
+     "model": "gemma3:4b (P-001)",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 5.49,
+     "hours": 7.0
+    },
+    {
+     "model": "EuroLLM-1.7B-Instruct-2512",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 2.4,
+     "hours": 3.06
+    },
+    {
+     "model": "Qwen3-4B",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 5.68,
+     "hours": 7.24
+    },
+    {
+     "model": "Gemma-4-E4B-it",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 6.35,
+     "hours": 8.14
+    },
+    {
+     "model": "EuroLLM-9B-Instruct-2512",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 12.8,
+     "hours": 16.31
+    },
+    {
+     "model": "Gemma-4-12B-it",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 15.93,
+     "hours": 20.3
+    },
+    {
+     "model": "Qwen3-14B",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 20.6,
+     "hours": 26.26
+    },
+    {
+     "model": "EuroLLM-9B-Instruct-2512",
+     "quant": "Q8_0",
+     "notices": 1328,
+     "s_per_notice": 21.3,
+     "hours": 8.07
+    },
+    {
+     "model": "Gemma-4-12B-it",
+     "quant": "Q8_0",
+     "notices": 1328,
+     "s_per_notice": 26.52,
+     "hours": 10.06
+    },
+    {
+     "model": "Qwen3-14B",
+     "quant": "Q8_0",
+     "notices": 1328,
+     "s_per_notice": 34.33,
+     "hours": 13.01
+    }
+   ],
+   "skipped_memory": [],
+   "finetune_hours": 0.0,
+   "gpu_hours_with_overhead": 179.2
+  },
+  {
+   "programme": "realistic",
+   "device": "L4_24GB_external",
+   "case": "slow",
+   "inference_hours": 255.8,
+   "jobs": [
+    {
+     "model": "gemma3:4b (P-001)",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 11.78,
+     "hours": 14.96
+    },
+    {
+     "model": "EuroLLM-1.7B-Instruct-2512",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 5.1,
+     "hours": 6.47
+    },
+    {
+     "model": "Qwen3-4B",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 12.21,
+     "hours": 15.49
+    },
+    {
+     "model": "Gemma-4-E4B-it",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 13.65,
+     "hours": 17.37
+    },
+    {
+     "model": "EuroLLM-9B-Instruct-2512",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 27.66,
+     "hours": 35.1
+    },
+    {
+     "model": "Gemma-4-12B-it",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 34.43,
+     "hours": 43.7
+    },
+    {
+     "model": "Qwen3-14B",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 44.58,
+     "hours": 56.58
+    },
+    {
+     "model": "EuroLLM-9B-Instruct-2512",
+     "quant": "Q8_0",
+     "notices": 1328,
+     "s_per_notice": 45.87,
+     "hours": 17.14
+    },
+    {
+     "model": "Gemma-4-12B-it",
+     "quant": "Q8_0",
+     "notices": 1328,
+     "s_per_notice": 57.13,
+     "hours": 21.36
+    },
+    {
+     "model": "Qwen3-14B",
+     "quant": "Q8_0",
+     "notices": 1328,
+     "s_per_notice": 73.99,
+     "hours": 27.64
+    }
+   ],
+   "skipped_memory": [],
+   "finetune_hours": 0.0,
+   "gpu_hours_with_overhead": 383.7
+  },
+  {
+   "programme": "extended",
+   "device": "GTX980Ti_6GB_local",
+   "case": "fast",
+   "inference_hours": 14.0,
+   "jobs": [
+    {
+     "model": "gemma3:4b (P-001)",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 3.96,
+     "hours": 5.07
+    },
+    {
+     "model": "EuroLLM-1.7B-Instruct-2512",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 1.75,
+     "hours": 2.24
+    },
+    {
+     "model": "Qwen3-4B",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 4.1,
+     "hours": 5.24
+    },
+    {
+     "model": "EuroLLM-1.7B-Instruct-2512",
+     "quant": "BF16",
+     "notices": 1328,
+     "s_per_notice": 3.88,
+     "hours": 1.5
+    }
+   ],
+   "skipped_memory": [
+    "Gemma-4-E4B-it Q4_K_M (5.95 GB)",
+    "EuroLLM-9B-Instruct-2512 Q4_K_M (7.33 GB)",
+    "Gemma-4-12B-it Q4_K_M (8.88 GB)",
+    "Qwen3-14B Q4_K_M (10.99 GB)",
+    "EuroLLM-22B-Instruct-2512 Q4_K_M (16.44 GB)",
+    "Gemma-4-31B-it Q4_K_M (22.36 GB)",
+    "EuroLLM-9B-Instruct-2512 Q8_0 (11.51 GB)",
+    "Gemma-4-12B-it Q8_0 (14.35 GB)",
+    "Qwen3-14B Q8_0 (17.75 GB)",
+    "gemma3:4b (P-001) BF16 (9.84 GB)",
+    "Qwen3-4B BF16 (9.65 GB)",
+    "Gemma-4-E4B-it BF16 (17.49 GB)"
+   ],
+   "finetune_hours": 382.8,
+   "gpu_hours_with_overhead": 403.8
+  },
+  {
+   "programme": "extended",
+   "device": "GTX980Ti_6GB_local",
+   "case": "central",
+   "inference_hours": 30.2,
+   "jobs": [
+    {
+     "model": "gemma3:4b (P-001)",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 8.65,
+     "hours": 11.0
+    },
+    {
+     "model": "EuroLLM-1.7B-Instruct-2512",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 3.76,
+     "hours": 4.78
+    },
+    {
+     "model": "Qwen3-4B",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 8.96,
+     "hours": 11.39
+    },
+    {
+     "model": "EuroLLM-1.7B-Instruct-2512",
+     "quant": "BF16",
+     "notices": 1328,
+     "s_per_notice": 8.09,
+     "hours": 3.06
+    }
+   ],
+   "skipped_memory": [
+    "Gemma-4-E4B-it Q4_K_M (5.95 GB)",
+    "EuroLLM-9B-Instruct-2512 Q4_K_M (7.33 GB)",
+    "Gemma-4-12B-it Q4_K_M (8.88 GB)",
+    "Qwen3-14B Q4_K_M (10.99 GB)",
+    "EuroLLM-22B-Instruct-2512 Q4_K_M (16.44 GB)",
+    "Gemma-4-31B-it Q4_K_M (22.36 GB)",
+    "EuroLLM-9B-Instruct-2512 Q8_0 (11.51 GB)",
+    "Gemma-4-12B-it Q8_0 (14.35 GB)",
+    "Qwen3-14B Q8_0 (17.75 GB)",
+    "gemma3:4b (P-001) BF16 (9.84 GB)",
+    "Qwen3-4B BF16 (9.65 GB)",
+    "Gemma-4-E4B-it BF16 (17.49 GB)"
+   ],
+   "finetune_hours": 382.8,
+   "gpu_hours_with_overhead": 428.1
+  },
+  {
+   "programme": "extended",
+   "device": "GTX980Ti_6GB_local",
+   "case": "slow",
+   "inference_hours": 73.4,
+   "jobs": [
+    {
+     "model": "gemma3:4b (P-001)",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 21.28,
+     "hours": 26.97
+    },
+    {
+     "model": "EuroLLM-1.7B-Instruct-2512",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 9.16,
+     "hours": 11.61
+    },
+    {
+     "model": "Qwen3-4B",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 22.04,
+     "hours": 27.93
+    },
+    {
+     "model": "EuroLLM-1.7B-Instruct-2512",
+     "quant": "BF16",
+     "notices": 1328,
+     "s_per_notice": 18.45,
+     "hours": 6.88
+    }
+   ],
+   "skipped_memory": [
+    "Gemma-4-E4B-it Q4_K_M (5.95 GB)",
+    "EuroLLM-9B-Instruct-2512 Q4_K_M (7.33 GB)",
+    "Gemma-4-12B-it Q4_K_M (8.88 GB)",
+    "Qwen3-14B Q4_K_M (10.99 GB)",
+    "EuroLLM-22B-Instruct-2512 Q4_K_M (16.44 GB)",
+    "Gemma-4-31B-it Q4_K_M (22.36 GB)",
+    "EuroLLM-9B-Instruct-2512 Q8_0 (11.51 GB)",
+    "Gemma-4-12B-it Q8_0 (14.35 GB)",
+    "Qwen3-14B Q8_0 (17.75 GB)",
+    "gemma3:4b (P-001) BF16 (9.84 GB)",
+    "Qwen3-4B BF16 (9.65 GB)",
+    "Gemma-4-E4B-it BF16 (17.49 GB)"
+   ],
+   "finetune_hours": 382.8,
+   "gpu_hours_with_overhead": 492.8
+  },
+  {
+   "programme": "extended",
+   "device": "L4_24GB_external",
+   "case": "fast",
+   "inference_hours": 118.3,
+   "jobs": [
+    {
+     "model": "gemma3:4b (P-001)",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 2.73,
+     "hours": 3.51
+    },
+    {
+     "model": "EuroLLM-1.7B-Instruct-2512",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 1.22,
+     "hours": 1.57
+    },
+    {
+     "model": "Qwen3-4B",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 2.82,
+     "hours": 3.63
+    },
+    {
+     "model": "Gemma-4-E4B-it",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 3.15,
+     "hours": 4.09
+    },
+    {
+     "model": "EuroLLM-9B-Instruct-2512",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 6.3,
+     "hours": 8.09
+    },
+    {
+     "model": "Gemma-4-12B-it",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 7.82,
+     "hours": 10.06
+    },
+    {
+     "model": "Qwen3-14B",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 10.1,
+     "hours": 12.98
+    },
+    {
+     "model": "EuroLLM-22B-Instruct-2512",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 15.43,
+     "hours": 19.83
+    },
+    {
+     "model": "Gemma-4-31B-it",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 20.89,
+     "hours": 26.85
+    },
+    {
+     "model": "EuroLLM-9B-Instruct-2512",
+     "quant": "Q8_0",
+     "notices": 1328,
+     "s_per_notice": 10.47,
+     "hours": 4.08
+    },
+    {
+     "model": "Gemma-4-12B-it",
+     "quant": "Q8_0",
+     "notices": 1328,
+     "s_per_notice": 13.02,
+     "hours": 5.09
+    },
+    {
+     "model": "Qwen3-14B",
+     "quant": "Q8_0",
+     "notices": 1328,
+     "s_per_notice": 16.84,
+     "hours": 6.56
+    },
+    {
+     "model": "gemma3:4b (P-001)",
+     "quant": "BF16",
+     "notices": 1328,
+     "s_per_notice": 8.31,
+     "hours": 3.26
+    },
+    {
+     "model": "EuroLLM-1.7B-Instruct-2512",
+     "quant": "BF16",
+     "notices": 1328,
+     "s_per_notice": 3.61,
+     "hours": 1.41
+    },
+    {
+     "model": "Qwen3-4B",
+     "quant": "BF16",
+     "notices": 1328,
+     "s_per_notice": 8.61,
+     "hours": 3.35
+    },
+    {
+     "model": "Gemma-4-E4B-it",
+     "quant": "BF16",
+     "notices": 1328,
+     "s_per_notice": 9.62,
+     "hours": 3.9
+    }
+   ],
+   "skipped_memory": [],
+   "finetune_hours": 19.2,
+   "gpu_hours_with_overhead": 196.6
+  },
+  {
+   "programme": "extended",
+   "device": "L4_24GB_external",
+   "case": "central",
+   "inference_hours": 237.4,
+   "jobs": [
+    {
+     "model": "gemma3:4b (P-001)",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 5.49,
+     "hours": 7.0
+    },
+    {
+     "model": "EuroLLM-1.7B-Instruct-2512",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 2.4,
+     "hours": 3.06
+    },
+    {
+     "model": "Qwen3-4B",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 5.68,
+     "hours": 7.24
+    },
+    {
+     "model": "Gemma-4-E4B-it",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 6.35,
+     "hours": 8.14
+    },
+    {
+     "model": "EuroLLM-9B-Instruct-2512",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 12.8,
+     "hours": 16.31
+    },
+    {
+     "model": "Gemma-4-12B-it",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 15.93,
+     "hours": 20.3
+    },
+    {
+     "model": "Qwen3-14B",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 20.6,
+     "hours": 26.26
+    },
+    {
+     "model": "EuroLLM-22B-Instruct-2512",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 31.53,
+     "hours": 40.18
+    },
+    {
+     "model": "Gemma-4-31B-it",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 42.72,
+     "hours": 54.45
+    },
+    {
+     "model": "EuroLLM-9B-Instruct-2512",
+     "quant": "Q8_0",
+     "notices": 1328,
+     "s_per_notice": 21.3,
+     "hours": 8.07
+    },
+    {
+     "model": "Gemma-4-12B-it",
+     "quant": "Q8_0",
+     "notices": 1328,
+     "s_per_notice": 26.52,
+     "hours": 10.06
+    },
+    {
+     "model": "Qwen3-14B",
+     "quant": "Q8_0",
+     "notices": 1328,
+     "s_per_notice": 34.33,
+     "hours": 13.01
+    },
+    {
+     "model": "gemma3:4b (P-001)",
+     "quant": "BF16",
+     "notices": 1328,
+     "s_per_notice": 16.85,
+     "hours": 6.41
+    },
+    {
+     "model": "EuroLLM-1.7B-Instruct-2512",
+     "quant": "BF16",
+     "notices": 1328,
+     "s_per_notice": 7.27,
+     "hours": 2.75
+    },
+    {
+     "model": "Qwen3-4B",
+     "quant": "BF16",
+     "notices": 1328,
+     "s_per_notice": 17.46,
+     "hours": 6.62
+    },
+    {
+     "model": "Gemma-4-E4B-it",
+     "quant": "BF16",
+     "notices": 1328,
+     "s_per_notice": 19.53,
+     "hours": 7.56
+    }
+   ],
+   "skipped_memory": [],
+   "finetune_hours": 19.2,
+   "gpu_hours_with_overhead": 375.3
+  },
+  {
+   "programme": "extended",
+   "device": "L4_24GB_external",
+   "case": "slow",
+   "inference_hours": 509.0,
+   "jobs": [
+    {
+     "model": "gemma3:4b (P-001)",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 11.78,
+     "hours": 14.96
+    },
+    {
+     "model": "EuroLLM-1.7B-Instruct-2512",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 5.1,
+     "hours": 6.47
+    },
+    {
+     "model": "Qwen3-4B",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 12.21,
+     "hours": 15.49
+    },
+    {
+     "model": "Gemma-4-E4B-it",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 13.65,
+     "hours": 17.37
+    },
+    {
+     "model": "EuroLLM-9B-Instruct-2512",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 27.66,
+     "hours": 35.1
+    },
+    {
+     "model": "Gemma-4-12B-it",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 34.43,
+     "hours": 43.7
+    },
+    {
+     "model": "Qwen3-14B",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 44.58,
+     "hours": 56.58
+    },
+    {
+     "model": "EuroLLM-22B-Instruct-2512",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 68.28,
+     "hours": 86.65
+    },
+    {
+     "model": "Gemma-4-31B-it",
+     "quant": "Q4_K_M",
+     "notices": 4552,
+     "s_per_notice": 92.55,
+     "hours": 117.46
+    },
+    {
+     "model": "EuroLLM-9B-Instruct-2512",
+     "quant": "Q8_0",
+     "notices": 1328,
+     "s_per_notice": 45.87,
+     "hours": 17.14
+    },
+    {
+     "model": "Gemma-4-12B-it",
+     "quant": "Q8_0",
+     "notices": 1328,
+     "s_per_notice": 57.13,
+     "hours": 21.36
+    },
+    {
+     "model": "Qwen3-14B",
+     "quant": "Q8_0",
+     "notices": 1328,
+     "s_per_notice": 73.99,
+     "hours": 27.64
+    },
+    {
+     "model": "gemma3:4b (P-001)",
+     "quant": "BF16",
+     "notices": 1328,
+     "s_per_notice": 36.14,
+     "hours": 13.52
+    },
+    {
+     "model": "EuroLLM-1.7B-Instruct-2512",
+     "quant": "BF16",
+     "notices": 1328,
+     "s_per_notice": 15.52,
+     "hours": 5.8
+    },
+    {
+     "model": "Qwen3-4B",
+     "quant": "BF16",
+     "notices": 1328,
+     "s_per_notice": 37.44,
+     "hours": 13.99
+    },
+    {
+     "model": "Gemma-4-E4B-it",
+     "quant": "BF16",
+     "notices": 1328,
+     "s_per_notice": 41.9,
+     "hours": 15.81
+    }
+   ],
+   "skipped_memory": [],
+   "finetune_hours": 19.2,
+   "gpu_hours_with_overhead": 782.7
+  }
+ ],
+ "split_local_external": [
+  {
+   "programme": "minimal",
+   "case": "fast",
+   "local_GTX980Ti_hours_with_overhead": 2.2,
+   "external_L4_hours_with_overhead": 3.7,
+   "external_jobs": [
+    "EuroLLM-9B-Instruct-2512 Q4_K_M"
+   ]
+  },
+  {
+   "programme": "minimal",
+   "case": "central",
+   "local_GTX980Ti_hours_with_overhead": 4.9,
+   "external_L4_hours_with_overhead": 7.3,
+   "external_jobs": [
+    "EuroLLM-9B-Instruct-2512 Q4_K_M"
+   ]
+  },
+  {
+   "programme": "minimal",
+   "case": "slow",
+   "local_GTX980Ti_hours_with_overhead": 11.9,
+   "external_L4_hours_with_overhead": 15.5,
+   "external_jobs": [
+    "EuroLLM-9B-Instruct-2512 Q4_K_M"
+   ]
+  },
+  {
+   "programme": "realistic",
+   "case": "fast",
+   "local_GTX980Ti_hours_with_overhead": 18.8,
+   "external_L4_hours_with_overhead": 76.4,
+   "external_jobs": [
+    "Gemma-4-E4B-it Q4_K_M",
+    "EuroLLM-9B-Instruct-2512 Q4_K_M",
+    "Gemma-4-12B-it Q4_K_M",
+    "Qwen3-14B Q4_K_M",
+    "EuroLLM-9B-Instruct-2512 Q8_0",
+    "Gemma-4-12B-it Q8_0",
+    "Qwen3-14B Q8_0"
+   ]
+  },
+  {
+   "programme": "realistic",
+   "case": "central",
+   "local_GTX980Ti_hours_with_overhead": 40.8,
+   "external_L4_hours_with_overhead": 153.2,
+   "external_jobs": [
+    "Gemma-4-E4B-it Q4_K_M",
+    "EuroLLM-9B-Instruct-2512 Q4_K_M",
+    "Gemma-4-12B-it Q4_K_M",
+    "Qwen3-14B Q4_K_M",
+    "EuroLLM-9B-Instruct-2512 Q8_0",
+    "Gemma-4-12B-it Q8_0",
+    "Qwen3-14B Q8_0"
+   ]
+  },
+  {
+   "programme": "realistic",
+   "case": "slow",
+   "local_GTX980Ti_hours_with_overhead": 99.8,
+   "external_L4_hours_with_overhead": 328.3,
+   "external_jobs": [
+    "Gemma-4-E4B-it Q4_K_M",
+    "EuroLLM-9B-Instruct-2512 Q4_K_M",
+    "Gemma-4-12B-it Q4_K_M",
+    "Qwen3-14B Q4_K_M",
+    "EuroLLM-9B-Instruct-2512 Q8_0",
+    "Gemma-4-12B-it Q8_0",
+    "Qwen3-14B Q8_0"
+   ]
+  },
+  {
+   "programme": "extended",
+   "case": "fast",
+   "local_GTX980Ti_hours_with_overhead": 21.0,
+   "external_L4_hours_with_overhead": 181.4,
+   "external_jobs": [
+    "Gemma-4-E4B-it Q4_K_M",
+    "EuroLLM-9B-Instruct-2512 Q4_K_M",
+    "Gemma-4-12B-it Q4_K_M",
+    "Qwen3-14B Q4_K_M",
+    "EuroLLM-22B-Instruct-2512 Q4_K_M",
+    "Gemma-4-31B-it Q4_K_M",
+    "EuroLLM-9B-Instruct-2512 Q8_0",
+    "Gemma-4-12B-it Q8_0",
+    "Qwen3-14B Q8_0",
+    "gemma3:4b (P-001) BF16",
+    "Qwen3-4B BF16",
+    "Gemma-4-E4B-it BF16"
+   ]
+  },
+  {
+   "programme": "extended",
+   "case": "central",
+   "local_GTX980Ti_hours_with_overhead": 45.3,
+   "external_L4_hours_with_overhead": 345.3,
+   "external_jobs": [
+    "Gemma-4-E4B-it Q4_K_M",
+    "EuroLLM-9B-Instruct-2512 Q4_K_M",
+    "Gemma-4-12B-it Q4_K_M",
+    "Qwen3-14B Q4_K_M",
+    "EuroLLM-22B-Instruct-2512 Q4_K_M",
+    "Gemma-4-31B-it Q4_K_M",
+    "EuroLLM-9B-Instruct-2512 Q8_0",
+    "Gemma-4-12B-it Q8_0",
+    "Qwen3-14B Q8_0",
+    "gemma3:4b (P-001) BF16",
+    "Qwen3-4B BF16",
+    "Gemma-4-E4B-it BF16"
+   ]
+  },
+  {
+   "programme": "extended",
+   "case": "slow",
+   "local_GTX980Ti_hours_with_overhead": 110.1,
+   "external_L4_hours_with_overhead": 718.7,
+   "external_jobs": [
+    "Gemma-4-E4B-it Q4_K_M",
+    "EuroLLM-9B-Instruct-2512 Q4_K_M",
+    "Gemma-4-12B-it Q4_K_M",
+    "Qwen3-14B Q4_K_M",
+    "EuroLLM-22B-Instruct-2512 Q4_K_M",
+    "Gemma-4-31B-it Q4_K_M",
+    "EuroLLM-9B-Instruct-2512 Q8_0",
+    "Gemma-4-12B-it Q8_0",
+    "Qwen3-14B Q8_0",
+    "gemma3:4b (P-001) BF16",
+    "Qwen3-4B BF16",
+    "Gemma-4-E4B-it BF16"
+   ]
+  }
+ ]
+}

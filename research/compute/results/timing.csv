@@ -1,0 +1,82 @@
+model,quant,device,case,s_per_notice_S2_plus_S4m
+gemma3:4b (P-001),Q4_K_M,GTX980Ti_6GB_local,fast,3.96
+gemma3:4b (P-001),Q4_K_M,GTX980Ti_6GB_local,central,8.65
+gemma3:4b (P-001),Q4_K_M,GTX980Ti_6GB_local,slow,21.28
+gemma3:4b (P-001),Q4_K_M,L4_24GB_external,fast,2.73
+gemma3:4b (P-001),Q4_K_M,L4_24GB_external,central,5.49
+gemma3:4b (P-001),Q4_K_M,L4_24GB_external,slow,11.78
+gemma3:4b (P-001),Q4_K_M,i5-7500_CPU_local,fast,58.5
+gemma3:4b (P-001),Q4_K_M,i5-7500_CPU_local,central,135.83
+gemma3:4b (P-001),Q4_K_M,i5-7500_CPU_local,slow,360.13
+EuroLLM-1.7B-Instruct-2512,Q4_K_M,GTX980Ti_6GB_local,fast,1.75
+EuroLLM-1.7B-Instruct-2512,Q4_K_M,GTX980Ti_6GB_local,central,3.76
+EuroLLM-1.7B-Instruct-2512,Q4_K_M,GTX980Ti_6GB_local,slow,9.16
+EuroLLM-1.7B-Instruct-2512,Q4_K_M,L4_24GB_external,fast,1.22
+EuroLLM-1.7B-Instruct-2512,Q4_K_M,L4_24GB_external,central,2.4
+EuroLLM-1.7B-Instruct-2512,Q4_K_M,L4_24GB_external,slow,5.1
+EuroLLM-1.7B-Instruct-2512,Q4_K_M,i5-7500_CPU_local,fast,25.09
+EuroLLM-1.7B-Instruct-2512,Q4_K_M,i5-7500_CPU_local,central,58.17
+EuroLLM-1.7B-Instruct-2512,Q4_K_M,i5-7500_CPU_local,slow,154.13
+Qwen3-4B,Q4_K_M,GTX980Ti_6GB_local,fast,4.1
+Qwen3-4B,Q4_K_M,GTX980Ti_6GB_local,central,8.96
+Qwen3-4B,Q4_K_M,GTX980Ti_6GB_local,slow,22.04
+Qwen3-4B,Q4_K_M,L4_24GB_external,fast,2.82
+Qwen3-4B,Q4_K_M,L4_24GB_external,central,5.68
+Qwen3-4B,Q4_K_M,L4_24GB_external,slow,12.21
+Qwen3-4B,Q4_K_M,i5-7500_CPU_local,fast,60.61
+Qwen3-4B,Q4_K_M,i5-7500_CPU_local,central,140.73
+Qwen3-4B,Q4_K_M,i5-7500_CPU_local,slow,373.12
+Gemma-4-E4B-it,Q4_K_M,GTX980Ti_6GB_local,fast,4.58
+Gemma-4-E4B-it,Q4_K_M,GTX980Ti_6GB_local,central,10.02
+Gemma-4-E4B-it,Q4_K_M,GTX980Ti_6GB_local,slow,24.66
+Gemma-4-E4B-it,Q4_K_M,L4_24GB_external,fast,3.15
+Gemma-4-E4B-it,Q4_K_M,L4_24GB_external,central,6.35
+Gemma-4-E4B-it,Q4_K_M,L4_24GB_external,slow,13.65
+Gemma-4-E4B-it,Q4_K_M,i5-7500_CPU_local,fast,67.83
+Gemma-4-E4B-it,Q4_K_M,i5-7500_CPU_local,central,157.52
+Gemma-4-E4B-it,Q4_K_M,i5-7500_CPU_local,slow,417.66
+EuroLLM-9B-Instruct-2512,Q4_K_M,GTX980Ti_6GB_local,fast,9.2
+EuroLLM-9B-Instruct-2512,Q4_K_M,GTX980Ti_6GB_local,central,20.27
+EuroLLM-9B-Instruct-2512,Q4_K_M,GTX980Ti_6GB_local,slow,50.05
+EuroLLM-9B-Instruct-2512,Q4_K_M,L4_24GB_external,fast,6.3
+EuroLLM-9B-Instruct-2512,Q4_K_M,L4_24GB_external,central,12.8
+EuroLLM-9B-Instruct-2512,Q4_K_M,L4_24GB_external,slow,27.66
+EuroLLM-9B-Instruct-2512,Q4_K_M,i5-7500_CPU_local,fast,137.82
+EuroLLM-9B-Instruct-2512,Q4_K_M,i5-7500_CPU_local,central,320.19
+EuroLLM-9B-Instruct-2512,Q4_K_M,i5-7500_CPU_local,slow,849.14
+Gemma-4-12B-it,Q4_K_M,GTX980Ti_6GB_local,fast,11.44
+Gemma-4-12B-it,Q4_K_M,GTX980Ti_6GB_local,central,25.23
+Gemma-4-12B-it,Q4_K_M,GTX980Ti_6GB_local,slow,62.33
+Gemma-4-12B-it,Q4_K_M,L4_24GB_external,fast,7.82
+Gemma-4-12B-it,Q4_K_M,L4_24GB_external,central,15.93
+Gemma-4-12B-it,Q4_K_M,L4_24GB_external,slow,34.43
+Gemma-4-12B-it,Q4_K_M,i5-7500_CPU_local,fast,171.68
+Gemma-4-12B-it,Q4_K_M,i5-7500_CPU_local,central,398.9
+Gemma-4-12B-it,Q4_K_M,i5-7500_CPU_local,slow,1057.92
+Qwen3-14B,Q4_K_M,GTX980Ti_6GB_local,fast,14.79
+Qwen3-14B,Q4_K_M,GTX980Ti_6GB_local,central,32.66
+Qwen3-14B,Q4_K_M,GTX980Ti_6GB_local,slow,80.73
+Qwen3-14B,Q4_K_M,L4_24GB_external,fast,10.1
+Qwen3-14B,Q4_K_M,L4_24GB_external,central,20.6
+Qwen3-14B,Q4_K_M,L4_24GB_external,slow,44.58
+Qwen3-14B,Q4_K_M,i5-7500_CPU_local,fast,222.41
+Qwen3-14B,Q4_K_M,i5-7500_CPU_local,central,516.79
+Qwen3-14B,Q4_K_M,i5-7500_CPU_local,slow,1370.63
+EuroLLM-22B-Instruct-2512,Q4_K_M,GTX980Ti_6GB_local,fast,22.62
+EuroLLM-22B-Instruct-2512,Q4_K_M,GTX980Ti_6GB_local,central,50.0
+EuroLLM-22B-Instruct-2512,Q4_K_M,GTX980Ti_6GB_local,slow,123.69
+EuroLLM-22B-Instruct-2512,Q4_K_M,L4_24GB_external,fast,15.43
+EuroLLM-22B-Instruct-2512,Q4_K_M,L4_24GB_external,central,31.53
+EuroLLM-22B-Instruct-2512,Q4_K_M,L4_24GB_external,slow,68.28
+EuroLLM-22B-Instruct-2512,Q4_K_M,i5-7500_CPU_local,fast,340.86
+EuroLLM-22B-Instruct-2512,Q4_K_M,i5-7500_CPU_local,central,792.1
+EuroLLM-22B-Instruct-2512,Q4_K_M,i5-7500_CPU_local,slow,2100.89
+Gemma-4-31B-it,Q4_K_M,GTX980Ti_6GB_local,fast,30.64
+Gemma-4-31B-it,Q4_K_M,GTX980Ti_6GB_local,central,67.77
+Gemma-4-31B-it,Q4_K_M,GTX980Ti_6GB_local,slow,167.68
+Gemma-4-31B-it,Q4_K_M,L4_24GB_external,fast,20.89
+Gemma-4-31B-it,Q4_K_M,L4_24GB_external,central,42.72
+Gemma-4-31B-it,Q4_K_M,L4_24GB_external,slow,92.55
+Gemma-4-31B-it,Q4_K_M,i5-7500_CPU_local,fast,462.18
+Gemma-4-31B-it,Q4_K_M,i5-7500_CPU_local,central,1074.06
+Gemma-4-31B-it,Q4_K_M,i5-7500_CPU_local,slow,2848.79

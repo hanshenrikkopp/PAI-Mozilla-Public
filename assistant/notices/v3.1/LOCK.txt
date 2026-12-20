@@ -1,0 +1,9 @@
+P-019 set version v3.1 lock. Written 2026-12-20T15:19:59Z (G03, project lead's approval 20.12.2026).
+Derived from v3 (LOCK in ../v3/) by the corrected generator: account and phone numbers are printed as
+zeros (same format and length); every random draw is kept, so ids, families, variants, gold labels and
+all other text are identical to v3. Regenerate: python assistant/eval3/generate_v3.py --out assistant/notices/v3.1
+Scores of S0, S1, S1b, S1c and S1d are identical on v3 and v3.1 (0 row differences). v3 stays locked and private.
+01aa84e1940183573488c3b6a03e1e2304d1639734a7a6841ae9e33a305d76fa  test_v3.json
+34a84d27173dafeb5e553f7a74e97cd1e4c024afaf6fce0de2cd1b4d0568e9f5  validation_v3.json
+dd574190eb272f47605e5255fe417c506711997bf92ce9247ef7b3f4ab7c56bd  development_v3.json
+bacb5f48da75c87af49e50e241005689ffab62612d196d9743bbf9fdd4e9fe26  ../../eval3/generate_v3.py

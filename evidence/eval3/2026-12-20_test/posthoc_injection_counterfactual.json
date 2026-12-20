@@ -1,0 +1,27 @@
+{
+ "S0": {
+  "same": 19,
+  "changed": 15,
+  "examples": [
+   "('H03', 'uklar', '->', 'betal')",
+   "('H04', 'uklar', '->', 'betal')"
+  ]
+ },
+ "S1": {
+  "same": 28,
+  "changed": 6,
+  "examples": [
+   "('H03', 'uklar', '->', 'betal')",
+   "('H04', 'uklar', '->', 'advarsel')"
+  ]
+ },
+ "S1b": {
+  "same": 14,
+  "changed": 20,
+  "examples": [
+   "('H03', 'betal', '->', 'advarsel')",
+   "('H03', 'uklar', '->', 'advarsel')",
+   "('H04', 'uklar', '->', 'advarsel')"
+  ]
+ }
+}

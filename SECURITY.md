@@ -2,7 +2,7 @@
 
 ## Scope
 
-This repository contains a research preview. The demonstrator in `demo/` is a synthetic model with no real cryptography, networking or authentication. It must not be used to protect real data or to send real emergency messages.
+This repository contains a research preview. The demonstrator in `demo/` is a synthetic model with no real cryptography, networking or authentication. The PAI Connect code in `connect/capsule/` and `connect/trust/` does contain cryptography, but as reference code for specification and tests: it is slow, **not constant-time** and not reviewed by a cryptographer. Nothing in this repository may be used to protect real data or to send real emergency messages.
 
 ## Reporting a vulnerability
 

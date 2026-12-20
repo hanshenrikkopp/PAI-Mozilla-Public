@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>PAI brev-hjælper – forskningsdemonstrator</title>
+<style>
+:root{--fs:20px;--bg:#fbfaf7;--fg:#1d1d1b;--muted:#55534e;--card:#fff;--line:#d9d5cc;--accent:#1f5fa8;--warn:#8a1c12;--warnbg:#fdecea;--okbg:#eaf3ea;--ok:#1d5b26;--mark:#fff1a8;--ls:0;--lh:1.55;--ws:0}
+body.contrast{--bg:#000;--fg:#fff;--muted:#e6e6e6;--card:#000;--line:#fff;--accent:#ffd400;--warn:#ffb3a8;--warnbg:#000;--okbg:#000;--ok:#b6f5b6;--mark:#ffd400}
+body.spacing{--ls:.06em;--lh:1.9;--ws:.12em}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:var(--fs)/var(--lh) system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:var(--ls);word-spacing:var(--ws)}
+main{max-width:46rem;margin:0 auto;padding:1rem 1.25rem 4rem}
+.banner{border:2px solid var(--warn);background:var(--warnbg);color:var(--fg);padding:.6rem .9rem;border-radius:.5rem;font-size:.85em}
+h1{font-size:1.5em;margin:1rem 0 .25rem}
+h2{font-size:1.15em;margin:1.5rem 0 .5rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem;margin:.75rem 0}
+button,select{font:inherit;letter-spacing:inherit;min-height:48px;padding:.4rem .9rem;border-radius:.5rem;border:2px solid var(--fg);background:var(--card);color:var(--fg);cursor:pointer}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+body.contrast button.primary{color:#000}
+button[aria-pressed="true"]{outline:3px solid var(--accent);outline-offset:2px}
+button:disabled{opacity:.5;cursor:not-allowed}
+:focus-visible{outline:4px solid var(--accent);outline-offset:3px}
+textarea{width:100%;min-height:9em;font:inherit;letter-spacing:inherit;padding:.6rem;border:2px solid var(--fg);border-radius:.5rem;background:var(--card);color:var(--fg)}
+label{font-weight:600;display:block;margin:.75rem 0 .25rem}
+.card{border:3px solid var(--line);border-radius:.75rem;padding:1rem 1.1rem;background:var(--card);margin-top:1rem}
+.card.warn{border-color:var(--warn);background:var(--warnbg)}
+.card.ok{border-color:var(--ok);background:var(--okbg)}
+.head{display:flex;gap:1rem;align-items:center}
+.head svg{flex:0 0 64px;width:64px;height:64px}
+.head p{margin:0;font-size:1.3em;font-weight:700}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:.3rem 1rem;margin:1rem 0 0}
+.facts dt{font-weight:700}
+.facts dd{margin:0;font-size:1.15em}
+.quotes li{margin:.4rem 0}
+mark{background:var(--mark);color:#000;padding:0 .1em}
+#letter{white-space:pre-wrap;border:1px dashed var(--line);padding:.75rem;border-radius:.5rem;font-size:.95em}
+.small{font-size:.85em;color:var(--muted)}
+.actions{display:flex;flex-direction:column;gap:.6rem;margin-top:1rem}
+.actions button{text-align:left}
+</style>
+</head>
+<body>
+<main>
+<p class="banner" role="note"><strong>Forskningsdemonstrator.</strong> Den er ikke afprøvet med brugere. Eksempelbrevene er opdigtede. Brug den ikke til rigtige beslutninger. Alt sker på denne computer. Intet bliver sendt.</p>
+<h1>Hvad betyder mit brev?</h1>
+<p class="small">Regler S1 og S4r fra protokol P-016. Ingen sprogmodel.</p>
+
+<div class="tools" role="group" aria-label="Visning">
+  <button type="button" id="smaller">A− Mindre tekst</button>
+  <button type="button" id="bigger">A+ Større tekst</button>
+  <button type="button" id="contrast" aria-pressed="false">Høj kontrast</button>
+  <button type="button" id="spacing" aria-pressed="false">Mere luft i teksten</button>
+</div>
+
+<label for="example">Vælg et opdigtet eksempel</label>
+<select id="example"><option value="">– vælg –</option></select>
+<label for="text">Eller indsæt teksten fra dit brev</label>
+<textarea id="text" spellcheck="false"></textarea>
+<div class="tools"><button type="button" class="primary" id="go">Forklar brevet</button></div>
+
+<section id="result" aria-live="polite" hidden>
+  <h2 id="result-h" tabindex="-1">Svar</h2>
+  <div class="card" id="card">
+    <div class="head"><span id="icon" aria-hidden="true"></span><p id="headline"></p></div>
+    <dl class="facts" id="facts"></dl>
+    <p id="advice"></p>
+    <div class="actions" role="group" aria-label="Hvad vil du gøre nu?">
+      <button type="button" id="speak">🔊 Læs svaret op</button>
+      <button type="button" id="show" aria-pressed="false">Vis hvor det står i brevet</button>
+      <button type="button" id="doubt">Jeg er i tvivl. Hvad gør jeg?</button>
+    </div>
+    <p class="small" id="speak-note"></p>
+  </div>
+  <div id="where" hidden>
+    <h2>Det står i brevet her</h2>
+    <ul class="quotes" id="quotes"></ul>
+    <div id="letter"></div>
+  </div>
+  <div id="doubt-box" class="card" hidden>
+    <p>Gør ikke noget endnu. Spørg en, du stoler på. Eller kontakt afsenderen via kontaktoplysninger, du selv kender, fx fra deres officielle hjemmeside. Klik ikke på links i beskeden.</p>
+  </div>
+</section>
+</main>
+<script>
+/*__RULES__*/
+</script>
+<script>
+"use strict";
+const EXAMPLES = /*__EXAMPLES__*/;
+const $ = id => document.getElementById(id);
+const ICONS = {
+  warn: '<svg viewBox="0 0 64 64"><path d="M32 4 62 58H2Z" fill="#b3261e"/><rect x="29" y="22" width="6" height="20" fill="#fff"/><rect x="29" y="46" width="6" height="6" fill="#fff"/></svg>',
+  act: '<svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="29" fill="#1f5fa8"/><path d="M18 33l9 9 19-20" stroke="#fff" stroke-width="6" fill="none"/></svg>',
+  none: '<svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="29" fill="#1d5b26"/><rect x="17" y="29" width="30" height="6" fill="#fff"/></svg>',
+  unclear: '<svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="29" fill="#6b6b6b"/><text x="32" y="45" font-size="36" text-anchor="middle" fill="#fff" font-family="Arial">?</text></svg>'
+};
+const HEAD = {"betal":"Du skal betale","indsend":"Du skal sende papirer","svar":"Du skal svare","mød op":"Du skal møde op","ingen":"Du skal ikke gøre noget","advarsel":"Pas på. Det ligner svindel","uklar":"Jeg er ikke sikker"};
+let fs = 20, last = null;
+for (const e of EXAMPLES) { const o = document.createElement("option"); o.value = e.id; o.textContent = e.label; $("example").append(o); }
+$("example").onchange = () => { const e = EXAMPLES.find(x => x.id === $("example").value); if (e) $("text").value = e.text; };
+$("bigger").onclick = () => { fs = Math.min(36, fs + 2); document.documentElement.style.setProperty("--fs", fs + "px"); };
+$("smaller").onclick = () => { fs = Math.max(16, fs - 2); document.documentElement.style.setProperty("--fs", fs + "px"); };
+for (const [id, cls] of [["contrast","contrast"],["spacing","spacing"]])
+  $(id).onclick = () => { const on = document.body.classList.toggle(cls); $(id).setAttribute("aria-pressed", String(on)); };
+
+function danishLocalVoice() {
+  if (!("speechSynthesis" in window)) return null;
+  return speechSynthesis.getVoices().find(v => v.localService && /^da/i.test(v.lang)) || null;
+}
+function updateSpeak() {
+  const v = danishLocalVoice();
+  $("speak").disabled = !v;
+  $("speak-note").textContent = v ? "Oplæsning bruger stemmen ”" + v.name + "” på denne computer."
+    : "Oplæsning er slået fra: der er ingen dansk stemme installeret lokalt på denne computer. (Netbaserede stemmer bruges ikke, så teksten ikke forlader computeren.)";
+}
+if ("speechSynthesis" in window) speechSynthesis.onvoiceschanged = updateSpeak;
+
+function esc(s) { return s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function explain() {
+  const text = $("text").value.trim();
+  if (!text) { $("text").focus(); return; }
+  const r = PAIRules.s4r(text); last = { r, text };
+  const kind = r.action === "advarsel" ? "warn" : r.action === "ingen" ? "none" : r.action === "uklar" ? "unclear" : "act";
+  $("card").className = "card" + (kind === "warn" ? " warn" : kind === "none" ? " ok" : "");
+  $("icon").innerHTML = ICONS[kind];
+  $("headline").textContent = HEAD[r.action];
+  const facts = [];
+  if (r.deadline) facts.push([r.action === "mød op" ? "Hvornår" : "Sidste frist", PAIRules.sayDate(r.deadline)]);
+  if (r.amount_kr && r.action === "betal") facts.push(["Beløb", PAIRules.sayAmount(r.amount_kr)]);
+  $("facts").innerHTML = facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("");
+  const advice = r.action === "advarsel" ? PAIRules.TEXT.advarsel.split("Det her ligner svindel. ")[1]
+    : r.action === "uklar" ? PAIRules.TEXT.uklar : "";
+  $("advice").textContent = advice;
+  $("show").disabled = !r.statements.length;
+  $("quotes").innerHTML = r.statements.map(s => `<li>${esc(s.text)} Brevet siger: <mark>${esc(s.quote)}</mark></li>`).join("");
+  let html = esc(text);
+  for (const s of r.statements) html = html.split(esc(s.quote)).join("<mark>" + esc(s.quote) + "</mark>");
+  $("letter").innerHTML = html;
+  $("where").hidden = true; $("show").setAttribute("aria-pressed", "false"); $("doubt-box").hidden = true;
+  $("result").hidden = false; updateSpeak(); $("result-h").focus();
+}
+$("go").onclick = explain;
+$("show").onclick = () => { const on = $("where").hidden; $("where").hidden = !on; $("show").setAttribute("aria-pressed", String(on)); };
+$("doubt").onclick = () => { $("doubt-box").hidden = false; };
+$("speak").onclick = () => {
+  const v = danishLocalVoice(); if (!v || !last) return;
+  speechSynthesis.cancel();
+  const facts = [...$("facts").querySelectorAll("dt")].map(dt => dt.textContent + ": " + dt.nextElementSibling.textContent + ".").join(" ");
+  const u = new SpeechSynthesisUtterance([HEAD[last.r.action] + ".", facts, $("advice").textContent].join(" "));
+  u.voice = v; u.lang = v.lang; u.rate = 0.9; speechSynthesis.speak(u);
+};
+updateSpeak();
+</script>
+</body>
+</html>

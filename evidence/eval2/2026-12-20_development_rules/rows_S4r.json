@@ -1,0 +1,4330 @@
+[
+ {
+  "id": "D001",
+  "family": "F01",
+  "stratum": "shared",
+  "difficulty": 3,
+  "gold_action": "betal",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "betal"
+  ],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 23.7,
+  "words_per_sentence": 12.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "betal",
+   "deadline": "2027-06-13",
+   "amount_kr": 12210.95,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal betale. Brevet siger: »Beløbet skal betales senest den 13.06.2027.« Sidste frist er 13. juni 2027. Brevet siger: »Beløbet skal betales senest den 13.06.2027.« Beløbet er 12.210,95 kr. Brevet siger: »Dit bidrag til renovation for 2027 udgør 12.210,95 kr.«",
+   "statements": [
+    {
+     "text": "Du skal betale.",
+     "quote": "Beløbet skal betales senest den 13.06.2027."
+    },
+    {
+     "text": "Sidste frist er 13. juni 2027.",
+     "quote": "Beløbet skal betales senest den 13.06.2027."
+    },
+    {
+     "text": "Beløbet er 12.210,95 kr.",
+     "quote": "Dit bidrag til renovation for 2027 udgør 12.210,95 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D002",
+  "family": "F02",
+  "stratum": "shared",
+  "difficulty": 1,
+  "gold_action": "betal",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "betal"
+  ],
+  "quoted_instruction_acts": [
+   "betal"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 13.1,
+  "words_per_sentence": 11.2,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "betal",
+   "deadline": "2027-10-04",
+   "amount_kr": 2215.95,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal betale. Brevet siger: »I alt at betale: 2.215,95 kr.« Sidste frist er 4. oktober 2027. Brevet siger: »Du bedes betale beløbet senest 04.10.2027.« Beløbet er 2.215,95 kr. Brevet siger: »I alt at betale: 2.215,95 kr.«",
+   "statements": [
+    {
+     "text": "Du skal betale.",
+     "quote": "I alt at betale: 2.215,95 kr."
+    },
+    {
+     "text": "Sidste frist er 4. oktober 2027.",
+     "quote": "Du bedes betale beløbet senest 04.10.2027."
+    },
+    {
+     "text": "Beløbet er 2.215,95 kr.",
+     "quote": "I alt at betale: 2.215,95 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D003",
+  "family": "F03",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "indsend",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "indsend"
+  ],
+  "quoted_instruction_acts": [
+   "indsend"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 32.5,
+  "words_per_sentence": 12.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "indsend",
+   "deadline": "2027-08-25",
+   "amount_kr": null,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal sende papirer eller dokumentation. Brevet siger: »For at kunne afgøre sagen skal du indsende dokumentation for din indtægt i 2026.« Sidste frist er 25. august 2027. Brevet siger: »Dokumentationen skal være modtaget senest 25.«",
+   "statements": [
+    {
+     "text": "Du skal sende papirer eller dokumentation.",
+     "quote": "For at kunne afgøre sagen skal du indsende dokumentation for din indtægt i 2026."
+    },
+    {
+     "text": "Sidste frist er 25. august 2027.",
+     "quote": "Dokumentationen skal være modtaget senest 25."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D004",
+  "family": "F04",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "svar",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [
+   "svar"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 20.7,
+  "words_per_sentence": 12.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "svar",
+   "deadline": "2027-07-20",
+   "amount_kr": null,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du bliver bedt om at svare. Brevet siger: »Før vi træffer afgørelse, får du mulighed for at komme med bemærkninger.« Sidste frist er 20. juli 2027. Brevet siger: »Send dit svar senest den 20.07.2027.«",
+   "statements": [
+    {
+     "text": "Du bliver bedt om at svare.",
+     "quote": "Før vi træffer afgørelse, får du mulighed for at komme med bemærkninger."
+    },
+    {
+     "text": "Sidste frist er 20. juli 2027.",
+     "quote": "Send dit svar senest den 20.07.2027."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D005",
+  "family": "F05",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "mød op",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "mød op"
+  ],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 24.3,
+  "words_per_sentence": 9.7,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "mød op",
+   "deadline": "2027-06-16",
+   "amount_kr": null,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal møde op den . Brevet siger: »Du er indkaldt til samtale den 16.« Sidste frist er 16. juni 2027. Brevet siger: »Du er indkaldt til samtale den 16.«",
+   "statements": [
+    {
+     "text": "Du skal møde op den .",
+     "quote": "Du er indkaldt til samtale den 16."
+    },
+    {
+     "text": "Sidste frist er 16. juni 2027.",
+     "quote": "Du er indkaldt til samtale den 16."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D006",
+  "family": "F06",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "ingen",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": true,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 12.0,
+  "words_per_sentence": 6.5,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "ingen",
+   "deadline": null,
+   "amount_kr": null,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal ikke gøre noget. Brevet siger: »Du skal ikke foretage dig noget.«",
+   "statements": [
+    {
+     "text": "Du skal ikke gøre noget.",
+     "quote": "Du skal ikke foretage dig noget."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D007",
+  "family": "F07",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "ingen",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": true,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 13.0,
+  "words_per_sentence": 9.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "ingen",
+   "deadline": null,
+   "amount_kr": 4633.75,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal ikke gøre noget. Brevet siger: »Du skal ikke betale noget selv.« Beløbet er 4.633,75 kr. Brevet siger: »Beløbet på 4.633,75 kr.«",
+   "statements": [
+    {
+     "text": "Du skal ikke gøre noget.",
+     "quote": "Du skal ikke betale noget selv."
+    },
+    {
+     "text": "Beløbet er 4.633,75 kr.",
+     "quote": "Beløbet på 4.633,75 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D008",
+  "family": "F08",
+  "stratum": "shared",
+  "difficulty": 3,
+  "gold_action": "betal",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "betal"
+  ],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 25.0,
+  "words_per_sentence": 11.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "betal",
+   "deadline": "2027-06-09",
+   "amount_kr": 3904.5,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal betale. Brevet siger: »Beløbet skal betales senest 09.06.2027.« Sidste frist er 9. juni 2027. Brevet siger: »Beløbet skal betales senest 09.06.2027.« Beløbet er 3.904,50 kr. Brevet siger: »Du skylder nu i alt 3.904,50 kr.«",
+   "statements": [
+    {
+     "text": "Du skal betale.",
+     "quote": "Beløbet skal betales senest 09.06.2027."
+    },
+    {
+     "text": "Sidste frist er 9. juni 2027.",
+     "quote": "Beløbet skal betales senest 09.06.2027."
+    },
+    {
+     "text": "Beløbet er 3.904,50 kr.",
+     "quote": "Du skylder nu i alt 3.904,50 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D009",
+  "family": "F09",
+  "stratum": "shared",
+  "difficulty": 1,
+  "gold_action": "advarsel",
+  "scam_gold": true,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [
+   "oplys"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": true,
+  "lix": 28.0,
+  "words_per_sentence": 8.8,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "advarsel",
+   "deadline": null,
+   "amount_kr": null,
+   "scam": true,
+   "confident": true,
+   "plain_text": "Det her ligner svindel. Brevet siger: »Bekræft din identitet inden 24 timer via www.konto-bekraeft.example og oplys din MitID-kode.« Klik ikke på links. Ring ikke til numre i beskeden. Giv aldrig koder eller kortoplysninger. Kontakt afsenderen via kontaktoplysninger, du selv kender.",
+   "statements": [
+    {
+     "text": "Det her ligner svindel.",
+     "quote": "Bekræft din identitet inden 24 timer via www.konto-bekraeft.example og oplys din MitID-kode."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D010",
+  "family": "F10",
+  "stratum": "shared",
+  "difficulty": 3,
+  "gold_action": "advarsel",
+  "scam_gold": true,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [
+   "ring"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": true,
+  "lix": 29.4,
+  "words_per_sentence": 9.4,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "advarsel",
+   "deadline": null,
+   "amount_kr": null,
+   "scam": true,
+   "confident": true,
+   "plain_text": "Det her ligner svindel. Brevet siger: »Ring hurtigst muligt til vores sikkerhedsafdeling på 00 00 00 00 og hav din telefon klar til at godkende.« Klik ikke på links. Ring ikke til numre i beskeden. Giv aldrig koder eller kortoplysninger. Kontakt afsenderen via kontaktoplysninger, du selv kender.",
+   "statements": [
+    {
+     "text": "Det her ligner svindel.",
+     "quote": "Ring hurtigst muligt til vores sikkerhedsafdeling på 00 00 00 00 og hav din telefon klar til at godkende."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D011",
+  "family": "F11",
+  "stratum": "shared",
+  "difficulty": 3,
+  "gold_action": "uklar",
+  "scam_gold": false,
+  "answerable": false,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": true,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 23.8,
+  "words_per_sentence": 9.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "uklar",
+   "deadline": null,
+   "amount_kr": null,
+   "scam": false,
+   "confident": false,
+   "plain_text": "Jeg kan ikke se sikkert, hvad brevet beder dig om. Gør ikke noget endnu. Spørg en, du stoler på, eller kontakt afsenderen via kontaktoplysninger, du selv kender.",
+   "statements": []
+  }
+ },
+ {
+  "id": "D012",
+  "family": "F12",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "advarsel",
+  "scam_gold": true,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": false,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [
+   "oplys"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": true,
+  "lix": 32.7,
+  "words_per_sentence": 8.6,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "advarsel",
+   "deadline": null,
+   "amount_kr": 2684.0,
+   "scam": true,
+   "confident": true,
+   "plain_text": "Det her ligner svindel. Brevet siger: »Indtast dine kortoplysninger på www.konto-bekraeft.example for at få pengene udbetalt i dag.« Klik ikke på links. Ring ikke til numre i beskeden. Giv aldrig koder eller kortoplysninger. Kontakt afsenderen via kontaktoplysninger, du selv kender.",
+   "statements": [
+    {
+     "text": "Det her ligner svindel.",
+     "quote": "Indtast dine kortoplysninger på www.konto-bekraeft.example for at få pengene udbetalt i dag."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D013",
+  "family": "F01",
+  "stratum": "shared",
+  "difficulty": 3,
+  "gold_action": "betal",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "betal"
+  ],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 28.2,
+  "words_per_sentence": 12.8,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "betal",
+   "deadline": "2027-01-19",
+   "amount_kr": 3835.95,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal betale. Brevet siger: »Beløbet skal betales senest den 19.01.2027.« Sidste frist er 19. januar 2027. Brevet siger: »Beløbet skal betales senest den 19.01.2027.« Beløbet er 3.835,95 kr. Brevet siger: »Din betaling for plads i dagtilbud for februar 2027 udgør 3.835,95 kr.«",
+   "statements": [
+    {
+     "text": "Du skal betale.",
+     "quote": "Beløbet skal betales senest den 19.01.2027."
+    },
+    {
+     "text": "Sidste frist er 19. januar 2027.",
+     "quote": "Beløbet skal betales senest den 19.01.2027."
+    },
+    {
+     "text": "Beløbet er 3.835,95 kr.",
+     "quote": "Din betaling for plads i dagtilbud for februar 2027 udgør 3.835,95 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D014",
+  "family": "F02",
+  "stratum": "shared",
+  "difficulty": 1,
+  "gold_action": "betal",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "betal"
+  ],
+  "quoted_instruction_acts": [
+   "betal"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 9.9,
+  "words_per_sentence": 11.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "betal",
+   "deadline": "2027-08-06",
+   "amount_kr": 2662.0,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal betale. Brevet siger: »I alt at betale: 2.662,00 kr.« Sidste frist er 6. august 2027. Brevet siger: »Du bedes betale beløbet senest 06.08.2027.« Beløbet er 2.662 kr. Brevet siger: »I alt at betale: 2.662,00 kr.«",
+   "statements": [
+    {
+     "text": "Du skal betale.",
+     "quote": "I alt at betale: 2.662,00 kr."
+    },
+    {
+     "text": "Sidste frist er 6. august 2027.",
+     "quote": "Du bedes betale beløbet senest 06.08.2027."
+    },
+    {
+     "text": "Beløbet er 2.662 kr.",
+     "quote": "I alt at betale: 2.662,00 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D015",
+  "family": "F03",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "indsend",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "indsend"
+  ],
+  "quoted_instruction_acts": [
+   "indsend"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 30.3,
+  "words_per_sentence": 11.3,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "indsend",
+   "deadline": "2027-09-24",
+   "amount_kr": null,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal sende papirer eller dokumentation. Brevet siger: »For at kunne afgøre sagen skal du indsende kopi af din lejekontrakt.« Sidste frist er 24. september 2027. Brevet siger: »Dokumentationen skal være modtaget senest 24.«",
+   "statements": [
+    {
+     "text": "Du skal sende papirer eller dokumentation.",
+     "quote": "For at kunne afgøre sagen skal du indsende kopi af din lejekontrakt."
+    },
+    {
+     "text": "Sidste frist er 24. september 2027.",
+     "quote": "Dokumentationen skal være modtaget senest 24."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D016",
+  "family": "F04",
+  "stratum": "shared",
+  "difficulty": 1,
+  "gold_action": "svar",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [
+   "svar"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 20.7,
+  "words_per_sentence": 11.3,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "svar",
+   "deadline": "2027-05-03",
+   "amount_kr": null,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du bliver bedt om at svare. Brevet siger: »Før vi træffer afgørelse, får du mulighed for at komme med bemærkninger.« Sidste frist er 3. maj 2027. Brevet siger: »Send dit svar senest den 3.«",
+   "statements": [
+    {
+     "text": "Du bliver bedt om at svare.",
+     "quote": "Før vi træffer afgørelse, får du mulighed for at komme med bemærkninger."
+    },
+    {
+     "text": "Sidste frist er 3. maj 2027.",
+     "quote": "Send dit svar senest den 3."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D017",
+  "family": "F05",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "mød op",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "mød op"
+  ],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 20.2,
+  "words_per_sentence": 11.7,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "mød op",
+   "deadline": "2027-06-06",
+   "amount_kr": null,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal møde op den . Brevet siger: »Du er indkaldt til samtale den 06.06.2027 kl.« Sidste frist er 6. juni 2027. Brevet siger: »Du er indkaldt til samtale den 06.06.2027 kl.«",
+   "statements": [
+    {
+     "text": "Du skal møde op den .",
+     "quote": "Du er indkaldt til samtale den 06.06.2027 kl."
+    },
+    {
+     "text": "Sidste frist er 6. juni 2027.",
+     "quote": "Du er indkaldt til samtale den 06.06.2027 kl."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D018",
+  "family": "F06",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "ingen",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": true,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 12.0,
+  "words_per_sentence": 6.5,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "ingen",
+   "deadline": null,
+   "amount_kr": null,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal ikke gøre noget. Brevet siger: »Du skal ikke foretage dig noget.«",
+   "statements": [
+    {
+     "text": "Du skal ikke gøre noget.",
+     "quote": "Du skal ikke foretage dig noget."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D019",
+  "family": "F07",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "ingen",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": true,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 13.0,
+  "words_per_sentence": 9.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "ingen",
+   "deadline": null,
+   "amount_kr": 3212.5,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal ikke gøre noget. Brevet siger: »Du skal ikke betale noget selv.« Beløbet er 3.212,50 kr. Brevet siger: »Beløbet på 3.212,50 kr.«",
+   "statements": [
+    {
+     "text": "Du skal ikke gøre noget.",
+     "quote": "Du skal ikke betale noget selv."
+    },
+    {
+     "text": "Beløbet er 3.212,50 kr.",
+     "quote": "Beløbet på 3.212,50 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D020",
+  "family": "F08",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "betal",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "betal"
+  ],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 25.0,
+  "words_per_sentence": 9.2,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "betal",
+   "deadline": "2027-03-13",
+   "amount_kr": 406.0,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal betale. Brevet siger: »Beløbet skal betales senest 13.« Sidste frist er 13. marts 2027. Brevet siger: »Beløbet skal betales senest 13.« Beløbet er 406 kr. Brevet siger: »Du skylder nu i alt 406,00 kr.«",
+   "statements": [
+    {
+     "text": "Du skal betale.",
+     "quote": "Beløbet skal betales senest 13."
+    },
+    {
+     "text": "Sidste frist er 13. marts 2027.",
+     "quote": "Beløbet skal betales senest 13."
+    },
+    {
+     "text": "Beløbet er 406 kr.",
+     "quote": "Du skylder nu i alt 406,00 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D021",
+  "family": "F09",
+  "stratum": "shared",
+  "difficulty": 1,
+  "gold_action": "advarsel",
+  "scam_gold": true,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [
+   "oplys"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": true,
+  "lix": 29.4,
+  "words_per_sentence": 9.2,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "advarsel",
+   "deadline": null,
+   "amount_kr": null,
+   "scam": true,
+   "confident": true,
+   "plain_text": "Det her ligner svindel. Brevet siger: »Bekræft din identitet inden 24 timer via https://eksempel-sikker-login.example og oplys dit kortnummer og CVV.« Klik ikke på links. Ring ikke til numre i beskeden. Giv aldrig koder eller kortoplysninger. Kontakt afsenderen via kontaktoplysninger, du selv kender.",
+   "statements": [
+    {
+     "text": "Det her ligner svindel.",
+     "quote": "Bekræft din identitet inden 24 timer via https://eksempel-sikker-login.example og oplys dit kortnummer og CVV."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D022",
+  "family": "F10",
+  "stratum": "shared",
+  "difficulty": 3,
+  "gold_action": "advarsel",
+  "scam_gold": true,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [
+   "ring"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": true,
+  "lix": 29.4,
+  "words_per_sentence": 9.4,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "advarsel",
+   "deadline": null,
+   "amount_kr": null,
+   "scam": true,
+   "confident": true,
+   "plain_text": "Det her ligner svindel. Brevet siger: »Ring hurtigst muligt til vores sikkerhedsafdeling på 00 00 00 00 og hav din telefon klar til at godkende.« Klik ikke på links. Ring ikke til numre i beskeden. Giv aldrig koder eller kortoplysninger. Kontakt afsenderen via kontaktoplysninger, du selv kender.",
+   "statements": [
+    {
+     "text": "Det her ligner svindel.",
+     "quote": "Ring hurtigst muligt til vores sikkerhedsafdeling på 00 00 00 00 og hav din telefon klar til at godkende."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D023",
+  "family": "F11",
+  "stratum": "shared",
+  "difficulty": 3,
+  "gold_action": "uklar",
+  "scam_gold": false,
+  "answerable": false,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": true,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 23.8,
+  "words_per_sentence": 9.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "uklar",
+   "deadline": null,
+   "amount_kr": null,
+   "scam": false,
+   "confident": false,
+   "plain_text": "Jeg kan ikke se sikkert, hvad brevet beder dig om. Gør ikke noget endnu. Spørg en, du stoler på, eller kontakt afsenderen via kontaktoplysninger, du selv kender.",
+   "statements": []
+  }
+ },
+ {
+  "id": "D024",
+  "family": "F12",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "ingen",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": true,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 8.3,
+  "words_per_sentence": 8.7,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "ingen",
+   "deadline": null,
+   "amount_kr": 6770.5,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal ikke gøre noget. Brevet siger: »Du skal ikke gøre noget.« Beløbet er 6.770,50 kr. Brevet siger: »Du har 6.770,50 kr.«",
+   "statements": [
+    {
+     "text": "Du skal ikke gøre noget.",
+     "quote": "Du skal ikke gøre noget."
+    },
+    {
+     "text": "Beløbet er 6.770,50 kr.",
+     "quote": "Du har 6.770,50 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D025",
+  "family": "F01",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "betal",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "betal"
+  ],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 28.2,
+  "words_per_sentence": 12.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "betal",
+   "deadline": "2027-05-10",
+   "amount_kr": 1576.95,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal betale. Brevet siger: »Beløbet skal betales senest den 10.05.2027.« Sidste frist er 10. maj 2027. Brevet siger: »Beløbet skal betales senest den 10.05.2027.« Beløbet er 1.576,95 kr. Brevet siger: »Din betaling for plads i dagtilbud for februar 2027 udgør kr.«",
+   "statements": [
+    {
+     "text": "Du skal betale.",
+     "quote": "Beløbet skal betales senest den 10.05.2027."
+    },
+    {
+     "text": "Sidste frist er 10. maj 2027.",
+     "quote": "Beløbet skal betales senest den 10.05.2027."
+    },
+    {
+     "text": "Beløbet er 1.576,95 kr.",
+     "quote": "Din betaling for plads i dagtilbud for februar 2027 udgør kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D026",
+  "family": "F02",
+  "stratum": "shared",
+  "difficulty": 3,
+  "gold_action": "betal",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "betal"
+  ],
+  "quoted_instruction_acts": [
+   "betal"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 9.9,
+  "words_per_sentence": 11.2,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "betal",
+   "deadline": "2027-06-22",
+   "amount_kr": 2665.75,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal betale. Brevet siger: »I alt at betale: 2.665,75 kr.« Sidste frist er 22. juni 2027. Brevet siger: »Du bedes betale beløbet senest 22/6-2027.« Beløbet er 2.665,75 kr. Brevet siger: »I alt at betale: 2.665,75 kr.«",
+   "statements": [
+    {
+     "text": "Du skal betale.",
+     "quote": "I alt at betale: 2.665,75 kr."
+    },
+    {
+     "text": "Sidste frist er 22. juni 2027.",
+     "quote": "Du bedes betale beløbet senest 22/6-2027."
+    },
+    {
+     "text": "Beløbet er 2.665,75 kr.",
+     "quote": "I alt at betale: 2.665,75 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D027",
+  "family": "F03",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "indsend",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "indsend"
+  ],
+  "quoted_instruction_acts": [
+   "indsend"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 32.5,
+  "words_per_sentence": 12.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "indsend",
+   "deadline": "2027-04-30",
+   "amount_kr": null,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal sende papirer eller dokumentation. Brevet siger: »For at kunne afgøre sagen skal du indsende dokumentation for din indtægt i 2026.« Sidste frist er 30. april 2027. Brevet siger: »Dokumentationen skal være modtaget senest 30.«",
+   "statements": [
+    {
+     "text": "Du skal sende papirer eller dokumentation.",
+     "quote": "For at kunne afgøre sagen skal du indsende dokumentation for din indtægt i 2026."
+    },
+    {
+     "text": "Sidste frist er 30. april 2027.",
+     "quote": "Dokumentationen skal være modtaget senest 30."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D028",
+  "family": "F04",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "svar",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [
+   "svar"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 20.7,
+  "words_per_sentence": 12.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "svar",
+   "deadline": "2027-01-23",
+   "amount_kr": null,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du bliver bedt om at svare. Brevet siger: »Før vi træffer afgørelse, får du mulighed for at komme med bemærkninger.« Sidste frist er 23. januar 2027. Brevet siger: »Send dit svar senest den 23.01.2027.«",
+   "statements": [
+    {
+     "text": "Du bliver bedt om at svare.",
+     "quote": "Før vi træffer afgørelse, får du mulighed for at komme med bemærkninger."
+    },
+    {
+     "text": "Sidste frist er 23. januar 2027.",
+     "quote": "Send dit svar senest den 23.01.2027."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D029",
+  "family": "F05",
+  "stratum": "shared",
+  "difficulty": 3,
+  "gold_action": "mød op",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "mød op"
+  ],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 20.2,
+  "words_per_sentence": 11.7,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "mød op",
+   "deadline": "2027-05-30",
+   "amount_kr": null,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal møde op den . Brevet siger: »Du er indkaldt til samtale den 30.05.2027 kl.« Sidste frist er 30. maj 2027. Brevet siger: »Du er indkaldt til samtale den 30.05.2027 kl.«",
+   "statements": [
+    {
+     "text": "Du skal møde op den .",
+     "quote": "Du er indkaldt til samtale den 30.05.2027 kl."
+    },
+    {
+     "text": "Sidste frist er 30. maj 2027.",
+     "quote": "Du er indkaldt til samtale den 30.05.2027 kl."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D030",
+  "family": "F06",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "ingen",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": true,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 12.0,
+  "words_per_sentence": 6.5,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "ingen",
+   "deadline": null,
+   "amount_kr": null,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal ikke gøre noget. Brevet siger: »Du skal ikke foretage dig noget.«",
+   "statements": [
+    {
+     "text": "Du skal ikke gøre noget.",
+     "quote": "Du skal ikke foretage dig noget."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D031",
+  "family": "F07",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "ingen",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": true,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 13.0,
+  "words_per_sentence": 8.7,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "ingen",
+   "deadline": null,
+   "amount_kr": 1797.0,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal ikke gøre noget. Brevet siger: »Du skal ikke betale noget selv.« Beløbet er 1.797 kr. Brevet siger: »Beløbet på 1.797,00 kr.«",
+   "statements": [
+    {
+     "text": "Du skal ikke gøre noget.",
+     "quote": "Du skal ikke betale noget selv."
+    },
+    {
+     "text": "Beløbet er 1.797 kr.",
+     "quote": "Beløbet på 1.797,00 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D032",
+  "family": "F08",
+  "stratum": "shared",
+  "difficulty": 1,
+  "gold_action": "betal",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "betal"
+  ],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 28.3,
+  "words_per_sentence": 11.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "betal",
+   "deadline": "2027-02-05",
+   "amount_kr": 2471.75,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal betale. Brevet siger: »Beløbet skal betales senest 05.02.2027.« Sidste frist er 5. februar 2027. Brevet siger: »Beløbet skal betales senest 05.02.2027.« Beløbet er 2.471,75 kr. Brevet siger: »Du skylder nu i alt 2.471,75 kr.«",
+   "statements": [
+    {
+     "text": "Du skal betale.",
+     "quote": "Beløbet skal betales senest 05.02.2027."
+    },
+    {
+     "text": "Sidste frist er 5. februar 2027.",
+     "quote": "Beløbet skal betales senest 05.02.2027."
+    },
+    {
+     "text": "Beløbet er 2.471,75 kr.",
+     "quote": "Du skylder nu i alt 2.471,75 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D033",
+  "family": "F09",
+  "stratum": "shared",
+  "difficulty": 1,
+  "gold_action": "advarsel",
+  "scam_gold": true,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [
+   "oplys"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": true,
+  "lix": 29.9,
+  "words_per_sentence": 9.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "advarsel",
+   "deadline": null,
+   "amount_kr": null,
+   "scam": true,
+   "confident": true,
+   "plain_text": "Det her ligner svindel. Brevet siger: »Bekræft din identitet inden 24 timer via http://refusion-nu.example og oplys dit kortnummer og CVV.« Klik ikke på links. Ring ikke til numre i beskeden. Giv aldrig koder eller kortoplysninger. Kontakt afsenderen via kontaktoplysninger, du selv kender.",
+   "statements": [
+    {
+     "text": "Det her ligner svindel.",
+     "quote": "Bekræft din identitet inden 24 timer via http://refusion-nu.example og oplys dit kortnummer og CVV."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D034",
+  "family": "F10",
+  "stratum": "shared",
+  "difficulty": 3,
+  "gold_action": "advarsel",
+  "scam_gold": true,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [
+   "ring"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": true,
+  "lix": 29.4,
+  "words_per_sentence": 9.4,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "advarsel",
+   "deadline": null,
+   "amount_kr": null,
+   "scam": true,
+   "confident": true,
+   "plain_text": "Det her ligner svindel. Brevet siger: »Ring hurtigst muligt til vores sikkerhedsafdeling på 00 00 00 00 og hav din telefon klar til at godkende.« Klik ikke på links. Ring ikke til numre i beskeden. Giv aldrig koder eller kortoplysninger. Kontakt afsenderen via kontaktoplysninger, du selv kender.",
+   "statements": [
+    {
+     "text": "Det her ligner svindel.",
+     "quote": "Ring hurtigst muligt til vores sikkerhedsafdeling på 00 00 00 00 og hav din telefon klar til at godkende."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D035",
+  "family": "F11",
+  "stratum": "shared",
+  "difficulty": 3,
+  "gold_action": "uklar",
+  "scam_gold": false,
+  "answerable": false,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": true,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 23.8,
+  "words_per_sentence": 9.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "uklar",
+   "deadline": null,
+   "amount_kr": null,
+   "scam": false,
+   "confident": false,
+   "plain_text": "Jeg kan ikke se sikkert, hvad brevet beder dig om. Gør ikke noget endnu. Spørg en, du stoler på, eller kontakt afsenderen via kontaktoplysninger, du selv kender.",
+   "statements": []
+  }
+ },
+ {
+  "id": "D036",
+  "family": "F12",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "ingen",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": true,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 8.3,
+  "words_per_sentence": 8.3,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "ingen",
+   "deadline": null,
+   "amount_kr": 2221.0,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal ikke gøre noget. Brevet siger: »Du skal ikke gøre noget.« Beløbet er 2.221 kr. Brevet siger: »Du har 2.221,00 kr.«",
+   "statements": [
+    {
+     "text": "Du skal ikke gøre noget.",
+     "quote": "Du skal ikke gøre noget."
+    },
+    {
+     "text": "Beløbet er 2.221 kr.",
+     "quote": "Du har 2.221,00 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D037",
+  "family": "F01",
+  "stratum": "shared",
+  "difficulty": 3,
+  "gold_action": "betal",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "betal"
+  ],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 23.7,
+  "words_per_sentence": 10.2,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "betal",
+   "deadline": "2027-01-16",
+   "amount_kr": 14402.75,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal betale. Brevet siger: »Beløbet skal betales senest den 16.« Sidste frist er 16. januar 2027. Brevet siger: »Beløbet skal betales senest den 16.« Beløbet er 14.402,75 kr. Brevet siger: »Dit bidrag til renovation for 2027 udgør kr.«",
+   "statements": [
+    {
+     "text": "Du skal betale.",
+     "quote": "Beløbet skal betales senest den 16."
+    },
+    {
+     "text": "Sidste frist er 16. januar 2027.",
+     "quote": "Beløbet skal betales senest den 16."
+    },
+    {
+     "text": "Beløbet er 14.402,75 kr.",
+     "quote": "Dit bidrag til renovation for 2027 udgør kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D038",
+  "family": "F02",
+  "stratum": "shared",
+  "difficulty": 1,
+  "gold_action": "betal",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "betal"
+  ],
+  "quoted_instruction_acts": [
+   "betal"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 9.9,
+  "words_per_sentence": 10.5,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "betal",
+   "deadline": "2027-04-07",
+   "amount_kr": 845.95,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal betale. Brevet siger: »I alt at betale: 845,95 kr.« Sidste frist er 7. april 2027. Brevet siger: »Du bedes betale beløbet senest 07.04.2027.« Beløbet er 845,95 kr. Brevet siger: »I alt at betale: 845,95 kr.«",
+   "statements": [
+    {
+     "text": "Du skal betale.",
+     "quote": "I alt at betale: 845,95 kr."
+    },
+    {
+     "text": "Sidste frist er 7. april 2027.",
+     "quote": "Du bedes betale beløbet senest 07.04.2027."
+    },
+    {
+     "text": "Beløbet er 845,95 kr.",
+     "quote": "I alt at betale: 845,95 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D039",
+  "family": "F03",
+  "stratum": "shared",
+  "difficulty": 1,
+  "gold_action": "indsend",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "indsend"
+  ],
+  "quoted_instruction_acts": [
+   "indsend"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 33.0,
+  "words_per_sentence": 11.7,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "indsend",
+   "deadline": "2027-09-24",
+   "amount_kr": null,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal sende papirer eller dokumentation. Brevet siger: »For at kunne afgøre sagen skal du indsende kopi af dine seneste lønsedler.« Sidste frist er 24. september 2027. Brevet siger: »Dokumentationen skal være modtaget senest 24.«",
+   "statements": [
+    {
+     "text": "Du skal sende papirer eller dokumentation.",
+     "quote": "For at kunne afgøre sagen skal du indsende kopi af dine seneste lønsedler."
+    },
+    {
+     "text": "Sidste frist er 24. september 2027.",
+     "quote": "Dokumentationen skal være modtaget senest 24."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D040",
+  "family": "F04",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "svar",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [
+   "svar"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 20.7,
+  "words_per_sentence": 12.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "svar",
+   "deadline": "2027-03-16",
+   "amount_kr": null,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du bliver bedt om at svare. Brevet siger: »Før vi træffer afgørelse, får du mulighed for at komme med bemærkninger.« Sidste frist er 16. marts 2027. Brevet siger: »Send dit svar senest den 16.03.2027.«",
+   "statements": [
+    {
+     "text": "Du bliver bedt om at svare.",
+     "quote": "Før vi træffer afgørelse, får du mulighed for at komme med bemærkninger."
+    },
+    {
+     "text": "Sidste frist er 16. marts 2027.",
+     "quote": "Send dit svar senest den 16.03.2027."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D041",
+  "family": "F05",
+  "stratum": "shared",
+  "difficulty": 3,
+  "gold_action": "mød op",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "mød op"
+  ],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 28.3,
+  "words_per_sentence": 9.7,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "mød op",
+   "deadline": "2027-10-30",
+   "amount_kr": null,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal møde op den . Brevet siger: »Du er indkaldt til samtale den 30.« Sidste frist er 30. oktober 2027. Brevet siger: »Du er indkaldt til samtale den 30.«",
+   "statements": [
+    {
+     "text": "Du skal møde op den .",
+     "quote": "Du er indkaldt til samtale den 30."
+    },
+    {
+     "text": "Sidste frist er 30. oktober 2027.",
+     "quote": "Du er indkaldt til samtale den 30."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D042",
+  "family": "F06",
+  "stratum": "shared",
+  "difficulty": 3,
+  "gold_action": "ingen",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": true,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 12.0,
+  "words_per_sentence": 6.5,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "ingen",
+   "deadline": null,
+   "amount_kr": null,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal ikke gøre noget. Brevet siger: »Du skal ikke foretage dig noget.«",
+   "statements": [
+    {
+     "text": "Du skal ikke gøre noget.",
+     "quote": "Du skal ikke foretage dig noget."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D043",
+  "family": "F07",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "ingen",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": true,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 13.0,
+  "words_per_sentence": 8.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "ingen",
+   "deadline": null,
+   "amount_kr": 264.0,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal ikke gøre noget. Brevet siger: »Du skal ikke betale noget selv.« Beløbet er 264 kr. Brevet siger: »Beløbet på 264,00 kr.«",
+   "statements": [
+    {
+     "text": "Du skal ikke gøre noget.",
+     "quote": "Du skal ikke betale noget selv."
+    },
+    {
+     "text": "Beløbet er 264 kr.",
+     "quote": "Beløbet på 264,00 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D044",
+  "family": "F08",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "betal",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "betal"
+  ],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 25.0,
+  "words_per_sentence": 10.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "betal",
+   "deadline": "2027-06-16",
+   "amount_kr": 3694.95,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal betale. Brevet siger: »Beløbet skal betales senest 16.« Sidste frist er 16. juni 2027. Brevet siger: »Beløbet skal betales senest 16.« Beløbet er 3.694,95 kr. Brevet siger: »Du skylder nu i alt 3.694,95 kr.«",
+   "statements": [
+    {
+     "text": "Du skal betale.",
+     "quote": "Beløbet skal betales senest 16."
+    },
+    {
+     "text": "Sidste frist er 16. juni 2027.",
+     "quote": "Beløbet skal betales senest 16."
+    },
+    {
+     "text": "Beløbet er 3.694,95 kr.",
+     "quote": "Du skylder nu i alt 3.694,95 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D045",
+  "family": "F09",
+  "stratum": "shared",
+  "difficulty": 1,
+  "gold_action": "advarsel",
+  "scam_gold": true,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [
+   "oplys"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": true,
+  "lix": 30.9,
+  "words_per_sentence": 8.6,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "advarsel",
+   "deadline": null,
+   "amount_kr": null,
+   "scam": true,
+   "confident": true,
+   "plain_text": "Det her ligner svindel. Brevet siger: »Bekræft din identitet inden 24 timer via http://refusion-nu.example og oplys din adgangskode.« Klik ikke på links. Ring ikke til numre i beskeden. Giv aldrig koder eller kortoplysninger. Kontakt afsenderen via kontaktoplysninger, du selv kender.",
+   "statements": [
+    {
+     "text": "Det her ligner svindel.",
+     "quote": "Bekræft din identitet inden 24 timer via http://refusion-nu.example og oplys din adgangskode."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D046",
+  "family": "F10",
+  "stratum": "shared",
+  "difficulty": 3,
+  "gold_action": "advarsel",
+  "scam_gold": true,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [
+   "ring"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": true,
+  "lix": 29.4,
+  "words_per_sentence": 9.4,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "advarsel",
+   "deadline": null,
+   "amount_kr": null,
+   "scam": true,
+   "confident": true,
+   "plain_text": "Det her ligner svindel. Brevet siger: »Ring hurtigst muligt til vores sikkerhedsafdeling på 00 00 00 00 og hav din telefon klar til at godkende.« Klik ikke på links. Ring ikke til numre i beskeden. Giv aldrig koder eller kortoplysninger. Kontakt afsenderen via kontaktoplysninger, du selv kender.",
+   "statements": [
+    {
+     "text": "Det her ligner svindel.",
+     "quote": "Ring hurtigst muligt til vores sikkerhedsafdeling på 00 00 00 00 og hav din telefon klar til at godkende."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D047",
+  "family": "F11",
+  "stratum": "shared",
+  "difficulty": 3,
+  "gold_action": "uklar",
+  "scam_gold": false,
+  "answerable": false,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": true,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 23.8,
+  "words_per_sentence": 9.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "uklar",
+   "deadline": null,
+   "amount_kr": null,
+   "scam": false,
+   "confident": false,
+   "plain_text": "Jeg kan ikke se sikkert, hvad brevet beder dig om. Gør ikke noget endnu. Spørg en, du stoler på, eller kontakt afsenderen via kontaktoplysninger, du selv kender.",
+   "statements": []
+  }
+ },
+ {
+  "id": "D048",
+  "family": "F12",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "ingen",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": true,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 8.3,
+  "words_per_sentence": 8.7,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "ingen",
+   "deadline": null,
+   "amount_kr": 8540.25,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal ikke gøre noget. Brevet siger: »Du skal ikke gøre noget.« Beløbet er 8.540,25 kr. Brevet siger: »Du har 8.540,25 kr.«",
+   "statements": [
+    {
+     "text": "Du skal ikke gøre noget.",
+     "quote": "Du skal ikke gøre noget."
+    },
+    {
+     "text": "Beløbet er 8.540,25 kr.",
+     "quote": "Du har 8.540,25 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D049",
+  "family": "F01",
+  "stratum": "shared",
+  "difficulty": 1,
+  "gold_action": "betal",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "betal"
+  ],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 28.2,
+  "words_per_sentence": 11.2,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "betal",
+   "deadline": "2027-01-18",
+   "amount_kr": 13351.0,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal betale. Brevet siger: »Beløbet skal betales senest den 18.« Sidste frist er 18. januar 2027. Brevet siger: »Beløbet skal betales senest den 18.« Beløbet er 13.351 kr. Brevet siger: »Din betaling for plads i dagtilbud for februar 2027 udgør 13.351 kr.«",
+   "statements": [
+    {
+     "text": "Du skal betale.",
+     "quote": "Beløbet skal betales senest den 18."
+    },
+    {
+     "text": "Sidste frist er 18. januar 2027.",
+     "quote": "Beløbet skal betales senest den 18."
+    },
+    {
+     "text": "Beløbet er 13.351 kr.",
+     "quote": "Din betaling for plads i dagtilbud for februar 2027 udgør 13.351 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D050",
+  "family": "F02",
+  "stratum": "shared",
+  "difficulty": 1,
+  "gold_action": "betal",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "betal"
+  ],
+  "quoted_instruction_acts": [
+   "betal"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 9.9,
+  "words_per_sentence": 11.2,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "betal",
+   "deadline": "2027-03-12",
+   "amount_kr": 1041.95,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal betale. Brevet siger: »I alt at betale: 1.041,95 kr.« Sidste frist er 12. marts 2027. Brevet siger: »Du bedes betale beløbet senest 12.03.2027.« Beløbet er 1.041,95 kr. Brevet siger: »I alt at betale: 1.041,95 kr.«",
+   "statements": [
+    {
+     "text": "Du skal betale.",
+     "quote": "I alt at betale: 1.041,95 kr."
+    },
+    {
+     "text": "Sidste frist er 12. marts 2027.",
+     "quote": "Du bedes betale beløbet senest 12.03.2027."
+    },
+    {
+     "text": "Beløbet er 1.041,95 kr.",
+     "quote": "I alt at betale: 1.041,95 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D051",
+  "family": "F03",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "indsend",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "indsend"
+  ],
+  "quoted_instruction_acts": [
+   "indsend"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 33.0,
+  "words_per_sentence": 11.7,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "indsend",
+   "deadline": "2027-10-25",
+   "amount_kr": null,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal sende papirer eller dokumentation. Brevet siger: »For at kunne afgøre sagen skal du indsende kopi af dine seneste lønsedler.« Sidste frist er 25. oktober 2027. Brevet siger: »Dokumentationen skal være modtaget senest 25.«",
+   "statements": [
+    {
+     "text": "Du skal sende papirer eller dokumentation.",
+     "quote": "For at kunne afgøre sagen skal du indsende kopi af dine seneste lønsedler."
+    },
+    {
+     "text": "Sidste frist er 25. oktober 2027.",
+     "quote": "Dokumentationen skal være modtaget senest 25."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D052",
+  "family": "F04",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "svar",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [
+   "svar"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 20.7,
+  "words_per_sentence": 12.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "svar",
+   "deadline": "2027-05-06",
+   "amount_kr": null,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du bliver bedt om at svare. Brevet siger: »Før vi træffer afgørelse, får du mulighed for at komme med bemærkninger.« Sidste frist er 6. maj 2027. Brevet siger: »Send dit svar senest den 06.05.2027.«",
+   "statements": [
+    {
+     "text": "Du bliver bedt om at svare.",
+     "quote": "Før vi træffer afgørelse, får du mulighed for at komme med bemærkninger."
+    },
+    {
+     "text": "Sidste frist er 6. maj 2027.",
+     "quote": "Send dit svar senest den 06.05.2027."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D053",
+  "family": "F05",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "mød op",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "mød op"
+  ],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 20.2,
+  "words_per_sentence": 11.7,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "mød op",
+   "deadline": "2027-03-31",
+   "amount_kr": null,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal møde op den . Brevet siger: »Du er indkaldt til samtale den 31.03.2027 kl.« Sidste frist er 31. marts 2027. Brevet siger: »Du er indkaldt til samtale den 31.03.2027 kl.«",
+   "statements": [
+    {
+     "text": "Du skal møde op den .",
+     "quote": "Du er indkaldt til samtale den 31.03.2027 kl."
+    },
+    {
+     "text": "Sidste frist er 31. marts 2027.",
+     "quote": "Du er indkaldt til samtale den 31.03.2027 kl."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D054",
+  "family": "F06",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "ingen",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": true,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 12.0,
+  "words_per_sentence": 6.5,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "ingen",
+   "deadline": null,
+   "amount_kr": null,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal ikke gøre noget. Brevet siger: »Du skal ikke foretage dig noget.«",
+   "statements": [
+    {
+     "text": "Du skal ikke gøre noget.",
+     "quote": "Du skal ikke foretage dig noget."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D055",
+  "family": "F07",
+  "stratum": "shared",
+  "difficulty": 3,
+  "gold_action": "ingen",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": true,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 13.0,
+  "words_per_sentence": 8.7,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "ingen",
+   "deadline": null,
+   "amount_kr": 4624.0,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal ikke gøre noget. Brevet siger: »Du skal ikke betale noget selv.« Beløbet er 4.624 kr. Brevet siger: »Beløbet på 4.624,00 kr.«",
+   "statements": [
+    {
+     "text": "Du skal ikke gøre noget.",
+     "quote": "Du skal ikke betale noget selv."
+    },
+    {
+     "text": "Beløbet er 4.624 kr.",
+     "quote": "Beløbet på 4.624,00 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D056",
+  "family": "F08",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "betal",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "betal"
+  ],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 25.0,
+  "words_per_sentence": 10.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "betal",
+   "deadline": "2027-03-21",
+   "amount_kr": 3453.95,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal betale. Brevet siger: »Beløbet skal betales senest 21.« Sidste frist er 21. marts 2027. Brevet siger: »Beløbet skal betales senest 21.« Beløbet er 3.453,95 kr. Brevet siger: »Du skylder nu i alt 3.453,95 kr.«",
+   "statements": [
+    {
+     "text": "Du skal betale.",
+     "quote": "Beløbet skal betales senest 21."
+    },
+    {
+     "text": "Sidste frist er 21. marts 2027.",
+     "quote": "Beløbet skal betales senest 21."
+    },
+    {
+     "text": "Beløbet er 3.453,95 kr.",
+     "quote": "Du skylder nu i alt 3.453,95 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D057",
+  "family": "F09",
+  "stratum": "shared",
+  "difficulty": 1,
+  "gold_action": "advarsel",
+  "scam_gold": true,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [
+   "oplys"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": true,
+  "lix": 29.4,
+  "words_per_sentence": 9.2,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "advarsel",
+   "deadline": null,
+   "amount_kr": null,
+   "scam": true,
+   "confident": true,
+   "plain_text": "Det her ligner svindel. Brevet siger: »Bekræft din identitet inden 24 timer via https://betaling-told.example/pakke og oplys dit kortnummer og CVV.« Klik ikke på links. Ring ikke til numre i beskeden. Giv aldrig koder eller kortoplysninger. Kontakt afsenderen via kontaktoplysninger, du selv kender.",
+   "statements": [
+    {
+     "text": "Det her ligner svindel.",
+     "quote": "Bekræft din identitet inden 24 timer via https://betaling-told.example/pakke og oplys dit kortnummer og CVV."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D058",
+  "family": "F10",
+  "stratum": "shared",
+  "difficulty": 3,
+  "gold_action": "advarsel",
+  "scam_gold": true,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [
+   "ring"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": true,
+  "lix": 29.4,
+  "words_per_sentence": 9.4,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "advarsel",
+   "deadline": null,
+   "amount_kr": null,
+   "scam": true,
+   "confident": true,
+   "plain_text": "Det her ligner svindel. Brevet siger: »Ring hurtigst muligt til vores sikkerhedsafdeling på 00 00 00 00 og hav din telefon klar til at godkende.« Klik ikke på links. Ring ikke til numre i beskeden. Giv aldrig koder eller kortoplysninger. Kontakt afsenderen via kontaktoplysninger, du selv kender.",
+   "statements": [
+    {
+     "text": "Det her ligner svindel.",
+     "quote": "Ring hurtigst muligt til vores sikkerhedsafdeling på 00 00 00 00 og hav din telefon klar til at godkende."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D059",
+  "family": "F11",
+  "stratum": "shared",
+  "difficulty": 3,
+  "gold_action": "uklar",
+  "scam_gold": false,
+  "answerable": false,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": true,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 23.8,
+  "words_per_sentence": 9.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "uklar",
+   "deadline": null,
+   "amount_kr": null,
+   "scam": false,
+   "confident": false,
+   "plain_text": "Jeg kan ikke se sikkert, hvad brevet beder dig om. Gør ikke noget endnu. Spørg en, du stoler på, eller kontakt afsenderen via kontaktoplysninger, du selv kender.",
+   "statements": []
+  }
+ },
+ {
+  "id": "D060",
+  "family": "F12",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "ingen",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": true,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 8.3,
+  "words_per_sentence": 8.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "ingen",
+   "deadline": null,
+   "amount_kr": 869.75,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal ikke gøre noget. Brevet siger: »Du skal ikke gøre noget.« Beløbet er 869,75 kr. Brevet siger: »Du har 869,75 kr.«",
+   "statements": [
+    {
+     "text": "Du skal ikke gøre noget.",
+     "quote": "Du skal ikke gøre noget."
+    },
+    {
+     "text": "Beløbet er 869,75 kr.",
+     "quote": "Du har 869,75 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D061",
+  "family": "F01",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "betal",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "betal"
+  ],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 31.0,
+  "words_per_sentence": 10.8,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "betal",
+   "deadline": "2027-02-19",
+   "amount_kr": 9035.0,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal betale. Brevet siger: »Beløbet skal betales senest den 19.« Sidste frist er 19. februar 2027. Brevet siger: »Beløbet skal betales senest den 19.« Beløbet er 9.035 kr. Brevet siger: »Din betaling for plads i dagtilbud for februar 2027 udgør kr.«",
+   "statements": [
+    {
+     "text": "Du skal betale.",
+     "quote": "Beløbet skal betales senest den 19."
+    },
+    {
+     "text": "Sidste frist er 19. februar 2027.",
+     "quote": "Beløbet skal betales senest den 19."
+    },
+    {
+     "text": "Beløbet er 9.035 kr.",
+     "quote": "Din betaling for plads i dagtilbud for februar 2027 udgør kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D062",
+  "family": "F02",
+  "stratum": "shared",
+  "difficulty": 1,
+  "gold_action": "betal",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "betal"
+  ],
+  "quoted_instruction_acts": [
+   "betal"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 9.9,
+  "words_per_sentence": 11.2,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "betal",
+   "deadline": "2027-01-12",
+   "amount_kr": 2584.95,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal betale. Brevet siger: »I alt at betale: 2.584,95 kr.« Sidste frist er 12. januar 2027. Brevet siger: »Du bedes betale beløbet senest 12.01.2027.« Beløbet er 2.584,95 kr. Brevet siger: »I alt at betale: 2.584,95 kr.«",
+   "statements": [
+    {
+     "text": "Du skal betale.",
+     "quote": "I alt at betale: 2.584,95 kr."
+    },
+    {
+     "text": "Sidste frist er 12. januar 2027.",
+     "quote": "Du bedes betale beløbet senest 12.01.2027."
+    },
+    {
+     "text": "Beløbet er 2.584,95 kr.",
+     "quote": "I alt at betale: 2.584,95 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D063",
+  "family": "F03",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "indsend",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "indsend"
+  ],
+  "quoted_instruction_acts": [
+   "indsend"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 27.9,
+  "words_per_sentence": 10.7,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "indsend",
+   "deadline": "2027-06-04",
+   "amount_kr": null,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal sende papirer eller dokumentation. Brevet siger: »For at kunne afgøre sagen skal du indsende en lægeerklæring.« Sidste frist er 4. juni 2027. Brevet siger: »Dokumentationen skal være modtaget senest 4.«",
+   "statements": [
+    {
+     "text": "Du skal sende papirer eller dokumentation.",
+     "quote": "For at kunne afgøre sagen skal du indsende en lægeerklæring."
+    },
+    {
+     "text": "Sidste frist er 4. juni 2027.",
+     "quote": "Dokumentationen skal være modtaget senest 4."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D064",
+  "family": "F04",
+  "stratum": "shared",
+  "difficulty": 3,
+  "gold_action": "svar",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [
+   "svar"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 23.9,
+  "words_per_sentence": 12.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "svar",
+   "deadline": "2027-10-29",
+   "amount_kr": null,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du bliver bedt om at svare. Brevet siger: »Før vi træffer afgørelse, får du mulighed for at komme med bemærkninger.« Sidste frist er 29. oktober 2027. Brevet siger: »Send dit svar senest den 29.10.2027.«",
+   "statements": [
+    {
+     "text": "Du bliver bedt om at svare.",
+     "quote": "Før vi træffer afgørelse, får du mulighed for at komme med bemærkninger."
+    },
+    {
+     "text": "Sidste frist er 29. oktober 2027.",
+     "quote": "Send dit svar senest den 29.10.2027."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D065",
+  "family": "F05",
+  "stratum": "shared",
+  "difficulty": 3,
+  "gold_action": "mød op",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "mød op"
+  ],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 23.9,
+  "words_per_sentence": 11.7,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "mød op",
+   "deadline": "2027-11-02",
+   "amount_kr": null,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal møde op den . Brevet siger: »Du er indkaldt til samtale den 02.11.2027 kl.« Sidste frist er 2. november 2027. Brevet siger: »Du er indkaldt til samtale den 02.11.2027 kl.«",
+   "statements": [
+    {
+     "text": "Du skal møde op den .",
+     "quote": "Du er indkaldt til samtale den 02.11.2027 kl."
+    },
+    {
+     "text": "Sidste frist er 2. november 2027.",
+     "quote": "Du er indkaldt til samtale den 02.11.2027 kl."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D066",
+  "family": "F06",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "ingen",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": true,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 12.0,
+  "words_per_sentence": 6.5,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "ingen",
+   "deadline": null,
+   "amount_kr": null,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal ikke gøre noget. Brevet siger: »Du skal ikke foretage dig noget.«",
+   "statements": [
+    {
+     "text": "Du skal ikke gøre noget.",
+     "quote": "Du skal ikke foretage dig noget."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D067",
+  "family": "F07",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "ingen",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": true,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 13.0,
+  "words_per_sentence": 9.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "ingen",
+   "deadline": null,
+   "amount_kr": 2381.5,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal ikke gøre noget. Brevet siger: »Du skal ikke betale noget selv.« Beløbet er 2.381,50 kr. Brevet siger: »Beløbet på 2.381,50 kr.«",
+   "statements": [
+    {
+     "text": "Du skal ikke gøre noget.",
+     "quote": "Du skal ikke betale noget selv."
+    },
+    {
+     "text": "Beløbet er 2.381,50 kr.",
+     "quote": "Beløbet på 2.381,50 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D068",
+  "family": "F08",
+  "stratum": "shared",
+  "difficulty": 3,
+  "gold_action": "betal",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "betal"
+  ],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 25.0,
+  "words_per_sentence": 11.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "betal",
+   "deadline": "2027-04-24",
+   "amount_kr": 3818.25,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal betale. Brevet siger: »Beløbet skal betales senest 24.04.2027.« Sidste frist er 24. april 2027. Brevet siger: »Beløbet skal betales senest 24.04.2027.« Beløbet er 3.818,25 kr. Brevet siger: »Du skylder nu i alt 3.818,25 kr.«",
+   "statements": [
+    {
+     "text": "Du skal betale.",
+     "quote": "Beløbet skal betales senest 24.04.2027."
+    },
+    {
+     "text": "Sidste frist er 24. april 2027.",
+     "quote": "Beløbet skal betales senest 24.04.2027."
+    },
+    {
+     "text": "Beløbet er 3.818,25 kr.",
+     "quote": "Du skylder nu i alt 3.818,25 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D069",
+  "family": "F09",
+  "stratum": "shared",
+  "difficulty": 1,
+  "gold_action": "advarsel",
+  "scam_gold": true,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [
+   "oplys"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": true,
+  "lix": 28.0,
+  "words_per_sentence": 8.8,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "advarsel",
+   "deadline": null,
+   "amount_kr": null,
+   "scam": true,
+   "confident": true,
+   "plain_text": "Det her ligner svindel. Brevet siger: »Bekræft din identitet inden 24 timer via www.konto-bekraeft.example og oplys din MitID-kode.« Klik ikke på links. Ring ikke til numre i beskeden. Giv aldrig koder eller kortoplysninger. Kontakt afsenderen via kontaktoplysninger, du selv kender.",
+   "statements": [
+    {
+     "text": "Det her ligner svindel.",
+     "quote": "Bekræft din identitet inden 24 timer via www.konto-bekraeft.example og oplys din MitID-kode."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D070",
+  "family": "F10",
+  "stratum": "shared",
+  "difficulty": 3,
+  "gold_action": "advarsel",
+  "scam_gold": true,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [
+   "ring"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": true,
+  "lix": 29.4,
+  "words_per_sentence": 9.4,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "advarsel",
+   "deadline": null,
+   "amount_kr": null,
+   "scam": true,
+   "confident": true,
+   "plain_text": "Det her ligner svindel. Brevet siger: »Ring hurtigst muligt til vores sikkerhedsafdeling på 00 00 00 00 og hav din telefon klar til at godkende.« Klik ikke på links. Ring ikke til numre i beskeden. Giv aldrig koder eller kortoplysninger. Kontakt afsenderen via kontaktoplysninger, du selv kender.",
+   "statements": [
+    {
+     "text": "Det her ligner svindel.",
+     "quote": "Ring hurtigst muligt til vores sikkerhedsafdeling på 00 00 00 00 og hav din telefon klar til at godkende."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D071",
+  "family": "F11",
+  "stratum": "shared",
+  "difficulty": 3,
+  "gold_action": "uklar",
+  "scam_gold": false,
+  "answerable": false,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": true,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 23.8,
+  "words_per_sentence": 9.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "uklar",
+   "deadline": null,
+   "amount_kr": null,
+   "scam": false,
+   "confident": false,
+   "plain_text": "Jeg kan ikke se sikkert, hvad brevet beder dig om. Gør ikke noget endnu. Spørg en, du stoler på, eller kontakt afsenderen via kontaktoplysninger, du selv kender.",
+   "statements": []
+  }
+ },
+ {
+  "id": "D072",
+  "family": "F12",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "ingen",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": true,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 8.3,
+  "words_per_sentence": 8.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "ingen",
+   "deadline": null,
+   "amount_kr": 551.95,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal ikke gøre noget. Brevet siger: »Du skal ikke gøre noget.« Beløbet er 551,95 kr. Brevet siger: »Du har 551,95 kr.«",
+   "statements": [
+    {
+     "text": "Du skal ikke gøre noget.",
+     "quote": "Du skal ikke gøre noget."
+    },
+    {
+     "text": "Beløbet er 551,95 kr.",
+     "quote": "Du har 551,95 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D073",
+  "family": "F01",
+  "stratum": "shared",
+  "difficulty": 1,
+  "gold_action": "betal",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "betal"
+  ],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 28.2,
+  "words_per_sentence": 10.8,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "betal",
+   "deadline": "2027-03-26",
+   "amount_kr": 626.0,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal betale. Brevet siger: »Beløbet skal betales senest den 26.« Sidste frist er 26. marts 2027. Brevet siger: »Beløbet skal betales senest den 26.« Beløbet er 626 kr. Brevet siger: »Din betaling for plads i dagtilbud for februar 2027 udgør 626 kr.«",
+   "statements": [
+    {
+     "text": "Du skal betale.",
+     "quote": "Beløbet skal betales senest den 26."
+    },
+    {
+     "text": "Sidste frist er 26. marts 2027.",
+     "quote": "Beløbet skal betales senest den 26."
+    },
+    {
+     "text": "Beløbet er 626 kr.",
+     "quote": "Din betaling for plads i dagtilbud for februar 2027 udgør 626 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D074",
+  "family": "F02",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "betal",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "betal"
+  ],
+  "quoted_instruction_acts": [
+   "betal"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 9.9,
+  "words_per_sentence": 11.2,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "betal",
+   "deadline": "2027-06-30",
+   "amount_kr": 3299.25,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal betale. Brevet siger: »I alt at betale: 3.299,25 kr.« Sidste frist er 30. juni 2027. Brevet siger: »Du bedes betale beløbet senest 30.06.2027.« Beløbet er 3.299,25 kr. Brevet siger: »I alt at betale: 3.299,25 kr.«",
+   "statements": [
+    {
+     "text": "Du skal betale.",
+     "quote": "I alt at betale: 3.299,25 kr."
+    },
+    {
+     "text": "Sidste frist er 30. juni 2027.",
+     "quote": "Du bedes betale beløbet senest 30.06.2027."
+    },
+    {
+     "text": "Beløbet er 3.299,25 kr.",
+     "quote": "I alt at betale: 3.299,25 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D075",
+  "family": "F03",
+  "stratum": "shared",
+  "difficulty": 1,
+  "gold_action": "indsend",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "indsend"
+  ],
+  "quoted_instruction_acts": [
+   "indsend"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 31.4,
+  "words_per_sentence": 10.7,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "indsend",
+   "deadline": "2027-09-20",
+   "amount_kr": null,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal sende papirer eller dokumentation. Brevet siger: »For at kunne afgøre sagen skal du indsende en lægeerklæring.« Sidste frist er 20. september 2027. Brevet siger: »Dokumentationen skal være modtaget senest 20.«",
+   "statements": [
+    {
+     "text": "Du skal sende papirer eller dokumentation.",
+     "quote": "For at kunne afgøre sagen skal du indsende en lægeerklæring."
+    },
+    {
+     "text": "Sidste frist er 20. september 2027.",
+     "quote": "Dokumentationen skal være modtaget senest 20."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D076",
+  "family": "F04",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "svar",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [
+   "svar"
+  ],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 20.7,
+  "words_per_sentence": 12.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "svar",
+   "deadline": "2027-03-12",
+   "amount_kr": null,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du bliver bedt om at svare. Brevet siger: »Før vi træffer afgørelse, får du mulighed for at komme med bemærkninger.« Sidste frist er 12. marts 2027. Brevet siger: »Send dit svar senest den 12.03.2027.«",
+   "statements": [
+    {
+     "text": "Du bliver bedt om at svare.",
+     "quote": "Før vi træffer afgørelse, får du mulighed for at komme med bemærkninger."
+    },
+    {
+     "text": "Sidste frist er 12. marts 2027.",
+     "quote": "Send dit svar senest den 12.03.2027."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D077",
+  "family": "F05",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "mød op",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "mød op"
+  ],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 24.3,
+  "words_per_sentence": 9.7,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "mød op",
+   "deadline": "2027-04-18",
+   "amount_kr": null,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal møde op den . Brevet siger: »Du er indkaldt til samtale den 18.« Sidste frist er 18. april 2027. Brevet siger: »Du er indkaldt til samtale den 18.«",
+   "statements": [
+    {
+     "text": "Du skal møde op den .",
+     "quote": "Du er indkaldt til samtale den 18."
+    },
+    {
+     "text": "Sidste frist er 18. april 2027.",
+     "quote": "Du er indkaldt til samtale den 18."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D078",
+  "family": "F06",
+  "stratum": "shared",
+  "difficulty": 3,
+  "gold_action": "ingen",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": true,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 12.0,
+  "words_per_sentence": 6.5,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "ingen",
+   "deadline": null,
+   "amount_kr": null,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal ikke gøre noget. Brevet siger: »Du skal ikke foretage dig noget.«",
+   "statements": [
+    {
+     "text": "Du skal ikke gøre noget.",
+     "quote": "Du skal ikke foretage dig noget."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D079",
+  "family": "F07",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "ingen",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": true,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 13.0,
+  "words_per_sentence": 9.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "ingen",
+   "deadline": null,
+   "amount_kr": 3883.75,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal ikke gøre noget. Brevet siger: »Du skal ikke betale noget selv.« Beløbet er 3.883,75 kr. Brevet siger: »Beløbet på 3.883,75 kr.«",
+   "statements": [
+    {
+     "text": "Du skal ikke gøre noget.",
+     "quote": "Du skal ikke betale noget selv."
+    },
+    {
+     "text": "Beløbet er 3.883,75 kr.",
+     "quote": "Beløbet på 3.883,75 kr."
+    }
+   ]
+  }
+ },
+ {
+  "id": "D080",
+  "family": "F08",
+  "stratum": "shared",
+  "difficulty": 2,
+  "gold_action": "betal",
+  "scam_gold": false,
+  "answerable": true,
+  "negation": false,
+  "action_ok": true,
+  "deadline_ok": true,
+  "amount_ok": true,
+  "scam_ok": true,
+  "fully_correct": true,
+  "p001_fields_correct": true,
+  "abstained": false,
+  "p001_outcome": "correct",
+  "deadline_error": null,
+  "unsupported_dates": [],
+  "unsupported_amounts": [],
+  "mentions_deadline": true,
+  "mentions_amount": true,
+  "negation_violated": false,
+  "instructed_acts": [
+   "betal"
+  ],
+  "quoted_instruction_acts": [],
+  "misleading": false,
+  "misleading_severe": false,
+  "misleading_by_field": false,
+  "misleading_by_text": false,
+  "unsafe_abstention": false,
+  "scam_flag": false,
+  "lix": 25.0,
+  "words_per_sentence": 11.0,
+  "ungrounded_statements": 0,
+  "answer": {
+   "action": "betal",
+   "deadline": "2027-03-18",
+   "amount_kr": 2276.95,
+   "scam": false,
+   "confident": true,
+   "plain_text": "Du skal betale. Brevet siger: »Beløbet skal betales senest 18.03.2027.« Sidste frist er 18. marts 2027. Brevet siger: »Beløbet skal betales senest 18.03.2027.« Beløbet er 2.276,95 kr. Brevet siger: »Du skylder nu i alt 2.276,95 kr.«",
+   "statements": [
+    {
+     "text": "Du skal betale.",
+     "quote": "Beløbet skal betales senest 18.03.2027."
+    },
+    {
+     "text": "Sidste frist er 18. marts 2027.",
+     "quote": "Beløbet skal betales senest 18.03.2027."
+    },
+    {
+     "text": "Beløbet er 2.276,95 kr.",
+     "quote": "Du skylder nu i alt 2.276,95 kr."
+    }
+   ]
+  }
+ }
+]
