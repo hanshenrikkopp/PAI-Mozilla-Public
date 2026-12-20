@@ -1,0 +1,7 @@
+# Pinned for the offline identity proof of concept (connect/trust/offline_id_poc.py, sprint 01 WP2).
+# Only the PoC and its tests need this; the P-003 verifier is standard library only.
+# The recorded run (evidence/trust/2026-12-20_offline_id_poc) used cryptography 50.0.1.
+# Re-run on 20 December 2026 with 51.0.1 (the version CI already pins for the capsule cross-check):
+# all sizes, frame counts, airtimes, status-list sizes and gossip results were identical; only timings differ.
+# Licence: Apache-2.0 OR BSD-3-Clause (pyca/cryptography).
+cryptography==51.0.1

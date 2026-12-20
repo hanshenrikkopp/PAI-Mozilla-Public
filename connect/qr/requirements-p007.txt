@@ -1,0 +1,6 @@
+# Pinned for protocol P-007 (docs/protocols/P-007_capsule_as_qr.md).
+# Licences checked in each project's own repository on 19 December 2026.
+segno==1.6.6        # BSD-3-Clause, QR encoder
+zxing-cpp==3.2.2    # Apache-2.0, QR decoder
+numpy==2.3.5        # BSD-3-Clause
+Pillow==12.0.0      # MIT-CMU

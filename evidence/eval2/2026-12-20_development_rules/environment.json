@@ -1,0 +1,29 @@
+{
+ "python": "3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]",
+ "platform": "Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39",
+ "machine": "x86_64",
+ "set": "development",
+ "set_sha256": "1a6c80f9fba452a50f0d8c571a857070785be80e4446cad74ccc807586f4a5de",
+ "systems": [
+  "S0",
+  "S1",
+  "S4r"
+ ],
+ "model": null,
+ "code_sha256": {
+  "generate_notices.py": "a23697232188b4fe4679a8f71f1799bfab45ddb9157841c392cf9b67e2a6e082",
+  "rescore_p001.py": "953a68e55fca84ae917737637e077da1c2f428cffc80542e700f06804ec59b18",
+  "run_eval.py": "66c6209ea6540d67c926b34efaff407f713173bb5752b7dbb463e07d409f9c0a",
+  "score.py": "6cee53d2c94914057e7bce1036f35f06f505a6a9fb339f72c71ec7499ebfb60c",
+  "systems.py": "536d13cbcf3bf8f54e67026f0e9eee0f5f1c723844d5417407a414e7b844b6d9",
+  "test_eval2.py": "4a8213112f5af517cd012f632eb294495cf73bcc755a66549fba82a5f7aaecc9"
+ },
+ "rules_v1_sha256": "287948d86359bc1ef4bed9473ac59f3cfe4c43fd6595b6d86bf92cb45ce0828a",
+ "started_utc": "2026-12-19T22:55:36Z",
+ "finished_utc": "2026-12-19T22:55:36Z",
+ "seconds_per_system": {
+  "S0": 0.0,
+  "S1": 0.01,
+  "S4r": 0.01
+ }
+}

@@ -2,7 +2,7 @@
 
 Version 0.1, 19 December 2026. Status: **concept for review**. Nothing in this document is implemented or tested unless it says so. It sets out what PAI Connect is meant to do, what physics, law and security allow, and how each claim will be tested, first in simulation and later physically.
 
-This is the long-term research direction of PAI. It is **not** the 12-month fellowship deliverable, which is the offline notice assistant (see [LAYER_MODEL.md](../LAYER_MODEL.md)). PAI Connect is never a replacement for 112 or for official warning channels.
+This is the long-term research direction of PAI. A small part of it, receiving and checking a signed message offline by a path that needs no network, belongs to the proposed fellowship research prototype; the full system is a long-term product and is not promised (see [FELLOWSHIP_SCOPE.md](../FELLOWSHIP_SCOPE.md)). *Correction, 19 December 2026: this sentence earlier said that PAI Connect was not the fellowship deliverable. That was narrower than the letter of intent, whose Q2 milestone names alternative communication pathways.* PAI Connect is never a replacement for 112 or for official warning channels.
 
 ## 1. Goals, as set by the project lead
 

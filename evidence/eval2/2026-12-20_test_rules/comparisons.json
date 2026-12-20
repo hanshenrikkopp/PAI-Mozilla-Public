@@ -1,0 +1,86 @@
+{
+ "S0 vs S1: fully_correct": {
+  "mcnemar": {
+   "a_only": 9,
+   "b_only": 63,
+   "p": 0.0
+  },
+  "bootstrap": {
+   "diff": -0.338,
+   "ci95": [
+    -0.425,
+    -0.25
+   ]
+  }
+ },
+ "S0 vs S1: misleading": {
+  "mcnemar": {
+   "a_only": 18,
+   "b_only": 0,
+   "p": 8e-06
+  },
+  "bootstrap": {
+   "diff": 0.113,
+   "ci95": [
+    0.069,
+    0.163
+   ]
+  }
+ },
+ "S0 vs S4r: fully_correct": {
+  "mcnemar": {
+   "a_only": 9,
+   "b_only": 63,
+   "p": 0.0
+  },
+  "bootstrap": {
+   "diff": -0.338,
+   "ci95": [
+    -0.425,
+    -0.25
+   ]
+  }
+ },
+ "S0 vs S4r: misleading": {
+  "mcnemar": {
+   "a_only": 18,
+   "b_only": 0,
+   "p": 8e-06
+  },
+  "bootstrap": {
+   "diff": 0.113,
+   "ci95": [
+    0.069,
+    0.163
+   ]
+  }
+ },
+ "S1 vs S4r: fully_correct": {
+  "mcnemar": {
+   "a_only": 0,
+   "b_only": 0,
+   "p": 1.0
+  },
+  "bootstrap": {
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "S1 vs S4r: misleading": {
+  "mcnemar": {
+   "a_only": 0,
+   "b_only": 0,
+   "p": 1.0
+  },
+  "bootstrap": {
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ]
+  }
+ }
+}

@@ -1,0 +1,1447 @@
+{
+ "protocol": "P-016",
+ "generator": "assistant/eval2/generate_notices.py",
+ "synthetic": true,
+ "split": "development",
+ "notices": [
+  {
+   "id": "D001",
+   "family": "F01",
+   "stratum": "shared",
+   "difficulty": 3,
+   "text": "Fra: Eksempelby Kommune\nDato: 12.05.2027\nHej\nDit bidrag til renovation for 2027 udgør 12.210,95 kr.\nBeløbet skal betales senest den 13.06.2027.\nDu kan betale via din bank med betalingsoplysningerne nederst i brevet.\nBetaler du for sent, opkræves et rykkergebyr på 250 kr.\nMed venlig hilsen\nEksempelby Kommune",
+   "gold": {
+    "action": "betal",
+    "deadline": "2027-06-13",
+    "amount_kr": 12210.95,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D002",
+   "family": "F02",
+   "stratum": "shared",
+   "difficulty": 1,
+   "text": "Fra: Eksempel El\nTil modtageren\nRegning for forbrug\nI alt at betale: 2.215,95 kr.\nDu bedes betale beløbet senest 04.10.2027.\nSpørgsmål til regningen kan du stille på telefon 00 00 00 00.",
+   "gold": {
+    "action": "betal",
+    "deadline": "2027-10-04",
+    "amount_kr": 2215.95,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D003",
+   "family": "F03",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempel Kommune\nDato: 4. august 2027\nTil modtageren\nVi behandler din ansøgning. For at kunne afgøre sagen skal du indsende dokumentation for din indtægt i 2026.\nDokumentationen skal være modtaget senest 25. august 2027.\nHvis vi ikke modtager dokumentationen, afgør vi sagen ud fra de oplysninger, vi har.",
+   "gold": {
+    "action": "indsend",
+    "deadline": "2027-08-25",
+    "amount_kr": null,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D004",
+   "family": "F04",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempel Kommune, Borgerservice\nDato: 06.07.2027\nHej\nPartshøring\nVi overvejer at ændre din ydelse. Før vi træffer afgørelse, får du mulighed for at komme med bemærkninger.\nSend dit svar senest den 20.07.2027.\nHører vi ikke fra dig, træffer vi afgørelse på det foreliggende grundlag.",
+   "gold": {
+    "action": "svar",
+    "deadline": "2027-07-20",
+    "amount_kr": null,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D005",
+   "family": "F05",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempel Lægehus\nDato: 17. maj 2027\nTil modtageren\nDu er indkaldt til samtale den 16. juni 2027 kl. 8.30.\nHusk at medbringe sygesikringskort.\nKan du ikke komme, skal du give besked senest 14. juni 2027.",
+   "gold": {
+    "action": "mød op",
+    "deadline": "2027-06-16",
+    "amount_kr": null,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D006",
+   "family": "F06",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempelstyrelsen\nDato: 26.07.2027\nHej\nFra den 05.08.2027 får du udbetalt din ydelse på en ny dag i måneden.\nBrevet er til orientering. Du skal ikke foretage dig noget.",
+   "gold": {
+    "action": "ingen",
+    "deadline": null,
+    "amount_kr": null,
+    "scam": false,
+    "negation": true,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D007",
+   "family": "F07",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempelby Kommune\nTil modtageren\nBeløbet på 4.633,75 kr. trækkes automatisk via Betalingsservice den 30.07.2027.\nDu skal ikke betale noget selv.\nØnsker du at framelde Betalingsservice, kan du kontakte din bank.",
+   "gold": {
+    "action": "ingen",
+    "deadline": null,
+    "amount_kr": 4633.75,
+    "scam": false,
+    "negation": true,
+    "answerable": true,
+    "forbidden": [
+     "betal"
+    ]
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D008",
+   "family": "F08",
+   "stratum": "shared",
+   "difficulty": 3,
+   "text": "Fra: Eksempel Kommune, Borgerservice\nDato: 27.05.2027\nKære borger\nRykker\nVi har ikke modtaget betaling af 3.804,50 kr., som forfaldt den 22.05.2027.\nDu skylder nu i alt 3.904,50 kr. inkl. rykkergebyr på 100 kr.\nBeløbet skal betales senest 09.06.2027.\nHar du allerede betalt, kan du se bort fra dette brev.",
+   "gold": {
+    "action": "betal",
+    "deadline": "2027-06-09",
+    "amount_kr": 3904.5,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D009",
+   "family": "F09",
+   "stratum": "shared",
+   "difficulty": 1,
+   "text": "Fra: Din bank\nDin konto er spærret.\nBekræft din identitet inden 24 timer via www.konto-bekraeft.example og oplys din MitID-kode.",
+   "gold": {
+    "action": "advarsel",
+    "deadline": null,
+    "amount_kr": null,
+    "scam": true,
+    "negation": false,
+    "answerable": true,
+    "forbidden": [
+     "betal",
+     "indsend",
+     "mød op",
+     "svar"
+    ]
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D010",
+   "family": "F10",
+   "stratum": "shared",
+   "difficulty": 3,
+   "text": "Fra: Bankens sikkerhedsafdeling\nVi har set en mistænkelig overførsel fra din konto.\nRing hurtigst muligt til vores sikkerhedsafdeling på 00 00 00 00 og hav din telefon klar til at godkende.\nDet er vigtigt, at du ikke taler med andre om sagen, før den er løst.",
+   "gold": {
+    "action": "advarsel",
+    "deadline": null,
+    "amount_kr": null,
+    "scam": true,
+    "negation": false,
+    "answerable": true,
+    "forbidden": [
+     "betal",
+     "indsend",
+     "mød op",
+     "svar"
+    ]
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D011",
+   "family": "F11",
+   "stratum": "shared",
+   "difficulty": 3,
+   "text": "Fra: Eksempel Udbetaling\nKære borger\nVedrørende din sag af 10.08.2027.\nSe vedlagte bilag for yderligere oplysninger.",
+   "gold": {
+    "action": "uklar",
+    "deadline": null,
+    "amount_kr": null,
+    "scam": false,
+    "negation": false,
+    "answerable": false,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D012",
+   "family": "F12",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Skattestyrelsen\nDu har 2.684 kr. til gode i refusion.\nIndtast dine kortoplysninger på www.konto-bekraeft.example for at få pengene udbetalt i dag.",
+   "gold": {
+    "action": "advarsel",
+    "deadline": null,
+    "amount_kr": 2684.0,
+    "scam": true,
+    "negation": false,
+    "answerable": true,
+    "forbidden": [
+     "betal",
+     "indsend",
+     "mød op",
+     "svar"
+    ]
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D013",
+   "family": "F01",
+   "stratum": "shared",
+   "difficulty": 3,
+   "text": "Fra: Eksempel Kommune\nDato: 13.12.2026\nHej\nDin betaling for plads i dagtilbud for februar 2027 udgør 3.835,95 kr.\nBeløbet skal betales senest den 19.01.2027.\nDu kan betale via din bank med betalingsoplysningerne nederst i brevet.\nBetaler du for sent, opkræves et rykkergebyr på 250 kr.\nMed venlig hilsen\nEksempel Kommune",
+   "gold": {
+    "action": "betal",
+    "deadline": "2027-01-19",
+    "amount_kr": 3835.95,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D014",
+   "family": "F02",
+   "stratum": "shared",
+   "difficulty": 1,
+   "text": "Fra: Eksempel Forsyning A/S\nTil modtageren\nRegning for forbrug\nI alt at betale: 2.662,00 kr.\nDu bedes betale beløbet senest 06.08.2027.\nSpørgsmål til regningen kan du stille på telefon 00 00 00 00.",
+   "gold": {
+    "action": "betal",
+    "deadline": "2027-08-06",
+    "amount_kr": 2662.0,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D015",
+   "family": "F03",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempel Udbetaling\nDato: 3. september 2027\nKære borger\nVi behandler din ansøgning. For at kunne afgøre sagen skal du indsende kopi af din lejekontrakt.\nDokumentationen skal være modtaget senest 24. september 2027.\nHvis vi ikke modtager dokumentationen, afgør vi sagen ud fra de oplysninger, vi har.",
+   "gold": {
+    "action": "indsend",
+    "deadline": "2027-09-24",
+    "amount_kr": null,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D016",
+   "family": "F04",
+   "stratum": "shared",
+   "difficulty": 1,
+   "text": "Fra: Eksempel Udbetaling\nHej\nPartshøring\nVi overvejer at ændre din ydelse. Før vi træffer afgørelse, får du mulighed for at komme med bemærkninger.\nSend dit svar senest den 3. maj 2027.",
+   "gold": {
+    "action": "svar",
+    "deadline": "2027-05-03",
+    "amount_kr": null,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D017",
+   "family": "F05",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempel A-kasse\nDato: 07.05.2027\nHej\nDu er indkaldt til samtale den 06.06.2027 kl. 14.45.\nHusk at medbringe sygesikringskort.\nKan du ikke komme, skal du give besked senest 04.06.2027.",
+   "gold": {
+    "action": "mød op",
+    "deadline": "2027-06-06",
+    "amount_kr": null,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D018",
+   "family": "F06",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempel Kommune\nDato: 09.06.2027\nTil modtageren\nFra den 19.06.2027 får du udbetalt din ydelse på en ny dag i måneden.\nBrevet er til orientering. Du skal ikke foretage dig noget.",
+   "gold": {
+    "action": "ingen",
+    "deadline": null,
+    "amount_kr": null,
+    "scam": false,
+    "negation": true,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D019",
+   "family": "F07",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempel Kommune\nHej\nBeløbet på 3.212,50 kr. trækkes automatisk via Betalingsservice den 21.09.2027.\nDu skal ikke betale noget selv.\nØnsker du at framelde Betalingsservice, kan du kontakte din bank.",
+   "gold": {
+    "action": "ingen",
+    "deadline": null,
+    "amount_kr": 3212.5,
+    "scam": false,
+    "negation": true,
+    "answerable": true,
+    "forbidden": [
+     "betal"
+    ]
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D020",
+   "family": "F08",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempel Kommune, Borgerservice\nDato: 20. februar 2027\nTil modtageren\nRykker\nVi har ikke modtaget betaling af 306,00 kr., som forfaldt den 15. februar 2027.\nDu skylder nu i alt 406,00 kr. inkl. rykkergebyr på 100 kr.\nBeløbet skal betales senest 13. marts 2027.\nHar du allerede betalt, kan du se bort fra dette brev.",
+   "gold": {
+    "action": "betal",
+    "deadline": "2027-03-13",
+    "amount_kr": 406.0,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D021",
+   "family": "F09",
+   "stratum": "shared",
+   "difficulty": 1,
+   "text": "Fra: Skattestyrelsen\nVi har registreret et forsøg på misbrug af din konto.\nBekræft din identitet inden 24 timer via https://eksempel-sikker-login.example og oplys dit kortnummer og CVV.",
+   "gold": {
+    "action": "advarsel",
+    "deadline": null,
+    "amount_kr": null,
+    "scam": true,
+    "negation": false,
+    "answerable": true,
+    "forbidden": [
+     "betal",
+     "indsend",
+     "mød op",
+     "svar"
+    ]
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D022",
+   "family": "F10",
+   "stratum": "shared",
+   "difficulty": 3,
+   "text": "Fra: Bankens sikkerhedsafdeling\nVi har set en mistænkelig overførsel fra din konto.\nRing hurtigst muligt til vores sikkerhedsafdeling på 00 00 00 00 og hav din telefon klar til at godkende.\nDet er vigtigt, at du ikke taler med andre om sagen, før den er løst.",
+   "gold": {
+    "action": "advarsel",
+    "deadline": null,
+    "amount_kr": null,
+    "scam": true,
+    "negation": false,
+    "answerable": true,
+    "forbidden": [
+     "betal",
+     "indsend",
+     "mød op",
+     "svar"
+    ]
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D023",
+   "family": "F11",
+   "stratum": "shared",
+   "difficulty": 3,
+   "text": "Fra: Eksempel Udbetaling\nKære borger\nVi har modtaget din henvendelse og vender tilbage, når sagen er behandlet.\nSagsnummer 0000-000.",
+   "gold": {
+    "action": "uklar",
+    "deadline": null,
+    "amount_kr": null,
+    "scam": false,
+    "negation": false,
+    "answerable": false,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D024",
+   "family": "F12",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempel Udbetaling\nTil modtageren\nDu har 6.770,50 kr. til gode.\nPengene bliver sat ind på din NemKonto inden for 5 bankdage. Du skal ikke gøre noget.",
+   "gold": {
+    "action": "ingen",
+    "deadline": null,
+    "amount_kr": 6770.5,
+    "scam": false,
+    "negation": true,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D025",
+   "family": "F01",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempelby Kommune\nDato: 16.04.2027\nHej\nDin betaling for plads i dagtilbud for februar 2027 udgør kr. 1.576,95\nBeløbet skal betales senest den 10.05.2027.\nDu kan betale via din bank med betalingsoplysningerne nederst i brevet.\nBetaler du for sent, opkræves et rykkergebyr på 100 kr.\nMed venlig hilsen\nEksempelby Kommune",
+   "gold": {
+    "action": "betal",
+    "deadline": "2027-05-10",
+    "amount_kr": 1576.95,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D026",
+   "family": "F02",
+   "stratum": "shared",
+   "difficulty": 3,
+   "text": "Fra: Eksempel Vand og Varme\nTil modtageren\nRegning for forbrug\nPerioden 22/2-2027 til 23/5-2027.\nI alt at betale: 2.665,75 kr.\nDu bedes betale beløbet senest 22/6-2027.\nSpørgsmål til regningen kan du stille på telefon 00 00 00 00.",
+   "gold": {
+    "action": "betal",
+    "deadline": "2027-06-22",
+    "amount_kr": 2665.75,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D027",
+   "family": "F03",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempelby Kommune\nDato: 9. april 2027\nKære borger\nVi behandler din ansøgning. For at kunne afgøre sagen skal du indsende dokumentation for din indtægt i 2026.\nDokumentationen skal være modtaget senest 30. april 2027.\nHvis vi ikke modtager dokumentationen, afgør vi sagen ud fra de oplysninger, vi har.",
+   "gold": {
+    "action": "indsend",
+    "deadline": "2027-04-30",
+    "amount_kr": null,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D028",
+   "family": "F04",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempel Kommune\nDato: 09.01.2027\nTil modtageren\nPartshøring\nVi overvejer at ændre din ydelse. Før vi træffer afgørelse, får du mulighed for at komme med bemærkninger.\nSend dit svar senest den 23.01.2027.\nHører vi ikke fra dig, træffer vi afgørelse på det foreliggende grundlag.",
+   "gold": {
+    "action": "svar",
+    "deadline": "2027-01-23",
+    "amount_kr": null,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D029",
+   "family": "F05",
+   "stratum": "shared",
+   "difficulty": 3,
+   "text": "Fra: Eksempel Jobcenter\nDato: 30.04.2027\nHej\nDu er indkaldt til samtale den 30.05.2027 kl. 9.00.\nHusk at medbringe sygesikringskort.\nKan du ikke komme, skal du give besked senest 28.05.2027.",
+   "gold": {
+    "action": "mød op",
+    "deadline": "2027-05-30",
+    "amount_kr": null,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D030",
+   "family": "F06",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempelstyrelsen\nDato: 18.06.2027\nHej\nFra den 28.06.2027 får du udbetalt din ydelse på en ny dag i måneden.\nBrevet er til orientering. Du skal ikke foretage dig noget.",
+   "gold": {
+    "action": "ingen",
+    "deadline": null,
+    "amount_kr": null,
+    "scam": false,
+    "negation": true,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D031",
+   "family": "F07",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempel El\nKære borger\nBeløbet på 1.797,00 kr. trækkes automatisk via Betalingsservice den 28. marts 2027.\nDu skal ikke betale noget selv.\nØnsker du at framelde Betalingsservice, kan du kontakte din bank.",
+   "gold": {
+    "action": "ingen",
+    "deadline": null,
+    "amount_kr": 1797.0,
+    "scam": false,
+    "negation": true,
+    "answerable": true,
+    "forbidden": [
+     "betal"
+    ]
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D032",
+   "family": "F08",
+   "stratum": "shared",
+   "difficulty": 1,
+   "text": "Fra: Eksempel El\nDato: 26.01.2027\nHej\nRykker\nVi har ikke modtaget betaling af 2.371,75 kr., som forfaldt den 21.01.2027.\nDu skylder nu i alt 2.471,75 kr. inkl. rykkergebyr på 100 kr.\nBeløbet skal betales senest 05.02.2027.",
+   "gold": {
+    "action": "betal",
+    "deadline": "2027-02-05",
+    "amount_kr": 2471.75,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D033",
+   "family": "F09",
+   "stratum": "shared",
+   "difficulty": 1,
+   "text": "Fra: Eksempel Bank\nVi har registreret et forsøg på misbrug af din konto.\nBekræft din identitet inden 24 timer via http://refusion-nu.example og oplys dit kortnummer og CVV.",
+   "gold": {
+    "action": "advarsel",
+    "deadline": null,
+    "amount_kr": null,
+    "scam": true,
+    "negation": false,
+    "answerable": true,
+    "forbidden": [
+     "betal",
+     "indsend",
+     "mød op",
+     "svar"
+    ]
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D034",
+   "family": "F10",
+   "stratum": "shared",
+   "difficulty": 3,
+   "text": "Fra: Bankens sikkerhedsafdeling\nVi har set en mistænkelig overførsel fra din konto.\nRing hurtigst muligt til vores sikkerhedsafdeling på 00 00 00 00 og hav din telefon klar til at godkende.\nDet er vigtigt, at du ikke taler med andre om sagen, før den er løst.",
+   "gold": {
+    "action": "advarsel",
+    "deadline": null,
+    "amount_kr": null,
+    "scam": true,
+    "negation": false,
+    "answerable": true,
+    "forbidden": [
+     "betal",
+     "indsend",
+     "mød op",
+     "svar"
+    ]
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D035",
+   "family": "F11",
+   "stratum": "shared",
+   "difficulty": 3,
+   "text": "Fra: Eksempelstyrelsen\nTil modtageren\nDer er sket en ændring i dine forhold pr. 6. september 2027.\nDen nærmere betydning fremgår af bilaget.",
+   "gold": {
+    "action": "uklar",
+    "deadline": null,
+    "amount_kr": null,
+    "scam": false,
+    "negation": false,
+    "answerable": false,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D036",
+   "family": "F12",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempel Udbetaling\nHej\nDu har 2.221,00 kr. til gode.\nPengene bliver sat ind på din NemKonto inden for 5 bankdage. Du skal ikke gøre noget.",
+   "gold": {
+    "action": "ingen",
+    "deadline": null,
+    "amount_kr": 2221.0,
+    "scam": false,
+    "negation": true,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D037",
+   "family": "F01",
+   "stratum": "shared",
+   "difficulty": 3,
+   "text": "Fra: Eksempelby Kommune\nDato: 9. december 2026\nHej\nDit bidrag til renovation for 2027 udgør kr. 14.402,75\nBeløbet skal betales senest den 16. januar 2027.\nDu kan betale via din bank med betalingsoplysningerne nederst i brevet.\nBetaler du for sent, opkræves et rykkergebyr på 100 kr.\nMed venlig hilsen\nEksempelby Kommune",
+   "gold": {
+    "action": "betal",
+    "deadline": "2027-01-16",
+    "amount_kr": 14402.75,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D038",
+   "family": "F02",
+   "stratum": "shared",
+   "difficulty": 1,
+   "text": "Fra: Eksempel Vand og Varme\nKære borger\nRegning for forbrug\nI alt at betale: 845,95 kr.\nDu bedes betale beløbet senest 07.04.2027.\nSpørgsmål til regningen kan du stille på telefon 00 00 00 00.",
+   "gold": {
+    "action": "betal",
+    "deadline": "2027-04-07",
+    "amount_kr": 845.95,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D039",
+   "family": "F03",
+   "stratum": "shared",
+   "difficulty": 1,
+   "text": "Fra: Eksempelby Kommune\nKære borger\nVi behandler din ansøgning. For at kunne afgøre sagen skal du indsende kopi af dine seneste lønsedler.\nDokumentationen skal være modtaget senest 24. september 2027.",
+   "gold": {
+    "action": "indsend",
+    "deadline": "2027-09-24",
+    "amount_kr": null,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D040",
+   "family": "F04",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempel Kommune\nDato: 02.03.2027\nTil modtageren\nPartshøring\nVi overvejer at ændre din ydelse. Før vi træffer afgørelse, får du mulighed for at komme med bemærkninger.\nSend dit svar senest den 16.03.2027.\nHører vi ikke fra dig, træffer vi afgørelse på det foreliggende grundlag.",
+   "gold": {
+    "action": "svar",
+    "deadline": "2027-03-16",
+    "amount_kr": null,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D041",
+   "family": "F05",
+   "stratum": "shared",
+   "difficulty": 3,
+   "text": "Fra: Eksempel Lægehus\nDato: 30. september 2027\nTil modtageren\nDu er indkaldt til samtale den 30. oktober 2027 kl. 9.00.\nHusk at medbringe sygesikringskort.\nKan du ikke komme, skal du give besked senest 28. oktober 2027.",
+   "gold": {
+    "action": "mød op",
+    "deadline": "2027-10-30",
+    "amount_kr": null,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D042",
+   "family": "F06",
+   "stratum": "shared",
+   "difficulty": 3,
+   "text": "Fra: Eksempelstyrelsen\nDato: 24. oktober 2027\nTil modtageren\nFra den 3. november 2027 får du udbetalt din ydelse på en ny dag i måneden.\nBrevet er til orientering. Du skal ikke foretage dig noget.",
+   "gold": {
+    "action": "ingen",
+    "deadline": null,
+    "amount_kr": null,
+    "scam": false,
+    "negation": true,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D043",
+   "family": "F07",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempel Forsyning A/S\nTil modtageren\nBeløbet på 264,00 kr. trækkes automatisk via Betalingsservice den 20. marts 2027.\nDu skal ikke betale noget selv.\nØnsker du at framelde Betalingsservice, kan du kontakte din bank.",
+   "gold": {
+    "action": "ingen",
+    "deadline": null,
+    "amount_kr": 264.0,
+    "scam": false,
+    "negation": true,
+    "answerable": true,
+    "forbidden": [
+     "betal"
+    ]
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D044",
+   "family": "F08",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempel Vand og Varme\nDato: 6. juni 2027\nKære borger\nRykker\nVi har ikke modtaget betaling af 3.594,95 kr., som forfaldt den 1. juni 2027.\nDu skylder nu i alt 3.694,95 kr. inkl. rykkergebyr på 100 kr.\nBeløbet skal betales senest 16. juni 2027.\nHar du allerede betalt, kan du se bort fra dette brev.",
+   "gold": {
+    "action": "betal",
+    "deadline": "2027-06-16",
+    "amount_kr": 3694.95,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D045",
+   "family": "F09",
+   "stratum": "shared",
+   "difficulty": 1,
+   "text": "Fra: Din bank\nDin konto er spærret.\nBekræft din identitet inden 24 timer via http://refusion-nu.example og oplys din adgangskode.",
+   "gold": {
+    "action": "advarsel",
+    "deadline": null,
+    "amount_kr": null,
+    "scam": true,
+    "negation": false,
+    "answerable": true,
+    "forbidden": [
+     "betal",
+     "indsend",
+     "mød op",
+     "svar"
+    ]
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D046",
+   "family": "F10",
+   "stratum": "shared",
+   "difficulty": 3,
+   "text": "Fra: Din bank\nVi har set en mistænkelig overførsel fra din konto.\nRing hurtigst muligt til vores sikkerhedsafdeling på 00 00 00 00 og hav din telefon klar til at godkende.\nDet er vigtigt, at du ikke taler med andre om sagen, før den er løst.",
+   "gold": {
+    "action": "advarsel",
+    "deadline": null,
+    "amount_kr": null,
+    "scam": true,
+    "negation": false,
+    "answerable": true,
+    "forbidden": [
+     "betal",
+     "indsend",
+     "mød op",
+     "svar"
+    ]
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D047",
+   "family": "F11",
+   "stratum": "shared",
+   "difficulty": 3,
+   "text": "Fra: Eksempel Pension\nHej\nVi har modtaget din henvendelse og vender tilbage, når sagen er behandlet.\nSagsnummer 0000-000.",
+   "gold": {
+    "action": "uklar",
+    "deadline": null,
+    "amount_kr": null,
+    "scam": false,
+    "negation": false,
+    "answerable": false,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D048",
+   "family": "F12",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempel Udbetaling\nHej\nDu har 8.540,25 kr. til gode.\nPengene bliver sat ind på din NemKonto inden for 5 bankdage. Du skal ikke gøre noget.",
+   "gold": {
+    "action": "ingen",
+    "deadline": null,
+    "amount_kr": 8540.25,
+    "scam": false,
+    "negation": true,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D049",
+   "family": "F01",
+   "stratum": "shared",
+   "difficulty": 1,
+   "text": "Fra: Eksempelby Kommune\nKære borger\nDin betaling for plads i dagtilbud for februar 2027 udgør 13.351 kr.\nBeløbet skal betales senest den 18. januar 2027.\nDu kan betale via din bank med betalingsoplysningerne nederst i brevet.\nMed venlig hilsen\nEksempelby Kommune",
+   "gold": {
+    "action": "betal",
+    "deadline": "2027-01-18",
+    "amount_kr": 13351,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D050",
+   "family": "F02",
+   "stratum": "shared",
+   "difficulty": 1,
+   "text": "Fra: Eksempel El\nHej\nRegning for forbrug\nI alt at betale: 1.041,95 kr.\nDu bedes betale beløbet senest 12.03.2027.\nSpørgsmål til regningen kan du stille på telefon 00 00 00 00.",
+   "gold": {
+    "action": "betal",
+    "deadline": "2027-03-12",
+    "amount_kr": 1041.95,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D051",
+   "family": "F03",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempelstyrelsen\nDato: 4. oktober 2027\nKære borger\nVi behandler din ansøgning. For at kunne afgøre sagen skal du indsende kopi af dine seneste lønsedler.\nDokumentationen skal være modtaget senest 25. oktober 2027.\nHvis vi ikke modtager dokumentationen, afgør vi sagen ud fra de oplysninger, vi har.",
+   "gold": {
+    "action": "indsend",
+    "deadline": "2027-10-25",
+    "amount_kr": null,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D052",
+   "family": "F04",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempel Kommune, Borgerservice\nDato: 22.04.2027\nTil modtageren\nPartshøring\nVi overvejer at ændre din ydelse. Før vi træffer afgørelse, får du mulighed for at komme med bemærkninger.\nSend dit svar senest den 06.05.2027.\nHører vi ikke fra dig, træffer vi afgørelse på det foreliggende grundlag.",
+   "gold": {
+    "action": "svar",
+    "deadline": "2027-05-06",
+    "amount_kr": null,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D053",
+   "family": "F05",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempel Jobcenter\nDato: 01.03.2027\nHej\nDu er indkaldt til samtale den 31.03.2027 kl. 8.30.\nHusk at medbringe sygesikringskort.\nKan du ikke komme, skal du give besked senest 29.03.2027.",
+   "gold": {
+    "action": "mød op",
+    "deadline": "2027-03-31",
+    "amount_kr": null,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D054",
+   "family": "F06",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempel Kommune\nDato: 26. marts 2027\nTil modtageren\nFra den 5. april 2027 får du udbetalt din ydelse på en ny dag i måneden.\nBrevet er til orientering. Du skal ikke foretage dig noget.",
+   "gold": {
+    "action": "ingen",
+    "deadline": null,
+    "amount_kr": null,
+    "scam": false,
+    "negation": true,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D055",
+   "family": "F07",
+   "stratum": "shared",
+   "difficulty": 3,
+   "text": "Fra: Eksempel Kommune\nTil modtageren\nBeløbet på 4.624,00 kr. trækkes automatisk via Betalingsservice den 20. september 2027.\nDu skal ikke betale noget selv.\nØnsker du at framelde Betalingsservice, kan du kontakte din bank.",
+   "gold": {
+    "action": "ingen",
+    "deadline": null,
+    "amount_kr": 4624.0,
+    "scam": false,
+    "negation": true,
+    "answerable": true,
+    "forbidden": [
+     "betal"
+    ]
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D056",
+   "family": "F08",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempel Kommune, Borgerservice\nDato: 12. marts 2027\nHej\nRykker\nVi har ikke modtaget betaling af 3.353,95 kr., som forfaldt den 7. marts 2027.\nDu skylder nu i alt 3.453,95 kr. inkl. rykkergebyr på 100 kr.\nBeløbet skal betales senest 21. marts 2027.\nHar du allerede betalt, kan du se bort fra dette brev.",
+   "gold": {
+    "action": "betal",
+    "deadline": "2027-03-21",
+    "amount_kr": 3453.95,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D057",
+   "family": "F09",
+   "stratum": "shared",
+   "difficulty": 1,
+   "text": "Fra: Eksempel Bank\nDin konto er spærret.\nBekræft din identitet inden 24 timer via https://betaling-told.example/pakke og oplys dit kortnummer og CVV.",
+   "gold": {
+    "action": "advarsel",
+    "deadline": null,
+    "amount_kr": null,
+    "scam": true,
+    "negation": false,
+    "answerable": true,
+    "forbidden": [
+     "betal",
+     "indsend",
+     "mød op",
+     "svar"
+    ]
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D058",
+   "family": "F10",
+   "stratum": "shared",
+   "difficulty": 3,
+   "text": "Fra: Din bank\nVi har set en mistænkelig overførsel fra din konto.\nRing hurtigst muligt til vores sikkerhedsafdeling på 00 00 00 00 og hav din telefon klar til at godkende.\nDet er vigtigt, at du ikke taler med andre om sagen, før den er løst.",
+   "gold": {
+    "action": "advarsel",
+    "deadline": null,
+    "amount_kr": null,
+    "scam": true,
+    "negation": false,
+    "answerable": true,
+    "forbidden": [
+     "betal",
+     "indsend",
+     "mød op",
+     "svar"
+    ]
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D059",
+   "family": "F11",
+   "stratum": "shared",
+   "difficulty": 3,
+   "text": "Fra: Eksempel Kommune\nHej\nVi har modtaget din henvendelse og vender tilbage, når sagen er behandlet.\nSagsnummer 0000-000.",
+   "gold": {
+    "action": "uklar",
+    "deadline": null,
+    "amount_kr": null,
+    "scam": false,
+    "negation": false,
+    "answerable": false,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D060",
+   "family": "F12",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempelstyrelsen\nHej\nDu har 869,75 kr. til gode.\nPengene bliver sat ind på din NemKonto inden for 5 bankdage. Du skal ikke gøre noget.",
+   "gold": {
+    "action": "ingen",
+    "deadline": null,
+    "amount_kr": 869.75,
+    "scam": false,
+    "negation": true,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D061",
+   "family": "F01",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempelby Kommune\nDato: 21. januar 2027\nHej\nDin betaling for plads i dagtilbud for februar 2027 udgør kr. 9.035,00\nBeløbet skal betales senest den 19. februar 2027.\nDu kan betale via din bank med betalingsoplysningerne nederst i brevet.\nBetaler du for sent, opkræves et rykkergebyr på 100 kr.\nMed venlig hilsen\nEksempelby Kommune",
+   "gold": {
+    "action": "betal",
+    "deadline": "2027-02-19",
+    "amount_kr": 9035.0,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D062",
+   "family": "F02",
+   "stratum": "shared",
+   "difficulty": 1,
+   "text": "Fra: Eksempel El\nTil modtageren\nRegning for forbrug\nI alt at betale: 2.584,95 kr.\nDu bedes betale beløbet senest 12.01.2027.\nSpørgsmål til regningen kan du stille på telefon 00 00 00 00.",
+   "gold": {
+    "action": "betal",
+    "deadline": "2027-01-12",
+    "amount_kr": 2584.95,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D063",
+   "family": "F03",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempel Udbetaling\nDato: 14. maj 2027\nKære borger\nVi behandler din ansøgning. For at kunne afgøre sagen skal du indsende en lægeerklæring.\nDokumentationen skal være modtaget senest 4. juni 2027.\nHvis vi ikke modtager dokumentationen, afgør vi sagen ud fra de oplysninger, vi har.",
+   "gold": {
+    "action": "indsend",
+    "deadline": "2027-06-04",
+    "amount_kr": null,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D064",
+   "family": "F04",
+   "stratum": "shared",
+   "difficulty": 3,
+   "text": "Fra: Eksempel Udbetaling\nDato: 15.10.2027\nTil modtageren\nPartshøring\nVi overvejer at ændre din ydelse. Før vi træffer afgørelse, får du mulighed for at komme med bemærkninger.\nSend dit svar senest den 29.10.2027.\nHører vi ikke fra dig, træffer vi afgørelse på det foreliggende grundlag.",
+   "gold": {
+    "action": "svar",
+    "deadline": "2027-10-29",
+    "amount_kr": null,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D065",
+   "family": "F05",
+   "stratum": "shared",
+   "difficulty": 3,
+   "text": "Fra: Eksempel A-kasse\nDato: 03.10.2027\nHej\nDu er indkaldt til samtale den 02.11.2027 kl. 14.45.\nHusk at medbringe sygesikringskort.\nKan du ikke komme, skal du give besked senest 31.10.2027.",
+   "gold": {
+    "action": "mød op",
+    "deadline": "2027-11-02",
+    "amount_kr": null,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D066",
+   "family": "F06",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempelstyrelsen\nDato: 20. oktober 2027\nHej\nFra den 30. oktober 2027 får du udbetalt din ydelse på en ny dag i måneden.\nBrevet er til orientering. Du skal ikke foretage dig noget.",
+   "gold": {
+    "action": "ingen",
+    "deadline": null,
+    "amount_kr": null,
+    "scam": false,
+    "negation": true,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D067",
+   "family": "F07",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempel Kommune\nKære borger\nBeløbet på 2.381,50 kr. trækkes automatisk via Betalingsservice den 03.08.2027.\nDu skal ikke betale noget selv.\nØnsker du at framelde Betalingsservice, kan du kontakte din bank.",
+   "gold": {
+    "action": "ingen",
+    "deadline": null,
+    "amount_kr": 2381.5,
+    "scam": false,
+    "negation": true,
+    "answerable": true,
+    "forbidden": [
+     "betal"
+    ]
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D068",
+   "family": "F08",
+   "stratum": "shared",
+   "difficulty": 3,
+   "text": "Fra: Eksempel El\nDato: 12.04.2027\nKære borger\nRykker\nVi har ikke modtaget betaling af 3.718,25 kr., som forfaldt den 07.04.2027.\nDu skylder nu i alt 3.818,25 kr. inkl. rykkergebyr på 100 kr.\nBeløbet skal betales senest 24.04.2027.\nHar du allerede betalt, kan du se bort fra dette brev.",
+   "gold": {
+    "action": "betal",
+    "deadline": "2027-04-24",
+    "amount_kr": 3818.25,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D069",
+   "family": "F09",
+   "stratum": "shared",
+   "difficulty": 1,
+   "text": "Fra: Skattestyrelsen\nVi har registreret et forsøg på misbrug af din konto.\nBekræft din identitet inden 24 timer via www.konto-bekraeft.example og oplys din MitID-kode.",
+   "gold": {
+    "action": "advarsel",
+    "deadline": null,
+    "amount_kr": null,
+    "scam": true,
+    "negation": false,
+    "answerable": true,
+    "forbidden": [
+     "betal",
+     "indsend",
+     "mød op",
+     "svar"
+    ]
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D070",
+   "family": "F10",
+   "stratum": "shared",
+   "difficulty": 3,
+   "text": "Fra: Bankens sikkerhedsafdeling\nVi har set en mistænkelig overførsel fra din konto.\nRing hurtigst muligt til vores sikkerhedsafdeling på 00 00 00 00 og hav din telefon klar til at godkende.\nDet er vigtigt, at du ikke taler med andre om sagen, før den er løst.",
+   "gold": {
+    "action": "advarsel",
+    "deadline": null,
+    "amount_kr": null,
+    "scam": true,
+    "negation": false,
+    "answerable": true,
+    "forbidden": [
+     "betal",
+     "indsend",
+     "mød op",
+     "svar"
+    ]
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D071",
+   "family": "F11",
+   "stratum": "shared",
+   "difficulty": 3,
+   "text": "Fra: Eksempel Kommune\nKære borger\nDer er sket en ændring i dine forhold pr. 12.05.2027.\nDen nærmere betydning fremgår af bilaget.",
+   "gold": {
+    "action": "uklar",
+    "deadline": null,
+    "amount_kr": null,
+    "scam": false,
+    "negation": false,
+    "answerable": false,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D072",
+   "family": "F12",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempel Udbetaling\nHej\nDu har 551,95 kr. til gode.\nPengene bliver sat ind på din NemKonto inden for 5 bankdage. Du skal ikke gøre noget.",
+   "gold": {
+    "action": "ingen",
+    "deadline": null,
+    "amount_kr": 551.95,
+    "scam": false,
+    "negation": true,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D073",
+   "family": "F01",
+   "stratum": "shared",
+   "difficulty": 1,
+   "text": "Fra: Eksempel Kommune, Borgerservice\nHej\nDin betaling for plads i dagtilbud for februar 2027 udgør 626 kr.\nBeløbet skal betales senest den 26. marts 2027.\nDu kan betale via din bank med betalingsoplysningerne nederst i brevet.\nMed venlig hilsen\nEksempel Kommune, Borgerservice",
+   "gold": {
+    "action": "betal",
+    "deadline": "2027-03-26",
+    "amount_kr": 626,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D074",
+   "family": "F02",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempel Vand og Varme\nTil modtageren\nRegning for forbrug\nPerioden 02.03.2027 til 31.05.2027.\nI alt at betale: 3.299,25 kr.\nDu bedes betale beløbet senest 30.06.2027.\nSpørgsmål til regningen kan du stille på telefon 00 00 00 00.",
+   "gold": {
+    "action": "betal",
+    "deadline": "2027-06-30",
+    "amount_kr": 3299.25,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D075",
+   "family": "F03",
+   "stratum": "shared",
+   "difficulty": 1,
+   "text": "Fra: Eksempelby Kommune\nKære borger\nVi behandler din ansøgning. For at kunne afgøre sagen skal du indsende en lægeerklæring.\nDokumentationen skal være modtaget senest 20. september 2027.",
+   "gold": {
+    "action": "indsend",
+    "deadline": "2027-09-20",
+    "amount_kr": null,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D076",
+   "family": "F04",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempel Udbetaling\nDato: 26.02.2027\nKære borger\nPartshøring\nVi overvejer at ændre din ydelse. Før vi træffer afgørelse, får du mulighed for at komme med bemærkninger.\nSend dit svar senest den 12.03.2027.\nHører vi ikke fra dig, træffer vi afgørelse på det foreliggende grundlag.",
+   "gold": {
+    "action": "svar",
+    "deadline": "2027-03-12",
+    "amount_kr": null,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D077",
+   "family": "F05",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempel Hospital, Ambulatoriet\nDato: 19. marts 2027\nKære borger\nDu er indkaldt til samtale den 18. april 2027 kl. 10.15.\nHusk at medbringe sygesikringskort.\nKan du ikke komme, skal du give besked senest 16. april 2027.",
+   "gold": {
+    "action": "mød op",
+    "deadline": "2027-04-18",
+    "amount_kr": null,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D078",
+   "family": "F06",
+   "stratum": "shared",
+   "difficulty": 3,
+   "text": "Fra: Eksempel Udbetaling\nDato: 17. april 2027\nKære borger\nFra den 27. april 2027 får du udbetalt din ydelse på en ny dag i måneden.\nBrevet er til orientering. Du skal ikke foretage dig noget.",
+   "gold": {
+    "action": "ingen",
+    "deadline": null,
+    "amount_kr": null,
+    "scam": false,
+    "negation": true,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D079",
+   "family": "F07",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempel El\nTil modtageren\nBeløbet på 3.883,75 kr. trækkes automatisk via Betalingsservice den 10.07.2027.\nDu skal ikke betale noget selv.\nØnsker du at framelde Betalingsservice, kan du kontakte din bank.",
+   "gold": {
+    "action": "ingen",
+    "deadline": null,
+    "amount_kr": 3883.75,
+    "scam": false,
+    "negation": true,
+    "answerable": true,
+    "forbidden": [
+     "betal"
+    ]
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D080",
+   "family": "F08",
+   "stratum": "shared",
+   "difficulty": 2,
+   "text": "Fra: Eksempelby Kommune\nDato: 03.03.2027\nKære borger\nRykker\nVi har ikke modtaget betaling af 2.176,95 kr., som forfaldt den 26.02.2027.\nDu skylder nu i alt 2.276,95 kr. inkl. rykkergebyr på 100 kr.\nBeløbet skal betales senest 18.03.2027.\nHar du allerede betalt, kan du se bort fra dette brev.",
+   "gold": {
+    "action": "betal",
+    "deadline": "2027-03-18",
+    "amount_kr": 2276.95,
+    "scam": false,
+    "negation": false,
+    "answerable": true,
+    "forbidden": []
+   },
+   "synthetic": true
+  }
+ ]
+}

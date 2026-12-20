@@ -1,0 +1,477 @@
+{
+ "availability": {
+  "help_points": {
+   "E1_100Wh": {
+    "24": 0.1187,
+    "72": 0.0,
+    "168": 0.0
+   },
+   "E2_1280Wh": {
+    "24": 0.9709,
+    "72": 0.9167,
+    "168": 0.5951
+   },
+   "E3_1280Wh_solar100W": {
+    "24": 0.9703,
+    "72": 0.9137,
+    "168": 0.7818
+   }
+  },
+  "devices": {
+   "phone (active)": {
+    "24": 0.1066,
+    "72": 0.0,
+    "168": 0.0
+   },
+   "phone+powerbank (active)": {
+    "24": 0.9276,
+    "72": 0.0886,
+    "168": 0.0
+   },
+   "phone (saver)": {
+    "24": 1.0,
+    "72": 0.6981,
+    "168": 0.18
+   },
+   "phone+powerbank (saver)": {
+    "24": 1.0,
+    "72": 1.0,
+    "168": 0.8865
+   }
+  }
+ },
+ "combined_D1_H4_1ch": [
+  {
+   "setup": "E1_100Wh",
+   "device": "phone (active)",
+   "hours": 24,
+   "hp_running": 0.1187,
+   "device_running": 0.1066,
+   "fail_level_used": null,
+   "delivery_estimate": null,
+   "note": "more than half of help points down: outside simulated grid"
+  },
+  {
+   "setup": "E1_100Wh",
+   "device": "phone (active)",
+   "hours": 72,
+   "hp_running": 0.0,
+   "device_running": 0.0,
+   "fail_level_used": null,
+   "delivery_estimate": null,
+   "note": "more than half of help points down: outside simulated grid"
+  },
+  {
+   "setup": "E1_100Wh",
+   "device": "phone (active)",
+   "hours": 168,
+   "hp_running": 0.0,
+   "device_running": 0.0,
+   "fail_level_used": null,
+   "delivery_estimate": null,
+   "note": "more than half of help points down: outside simulated grid"
+  },
+  {
+   "setup": "E1_100Wh",
+   "device": "phone+powerbank (active)",
+   "hours": 24,
+   "hp_running": 0.1187,
+   "device_running": 0.9276,
+   "fail_level_used": null,
+   "delivery_estimate": null,
+   "note": "more than half of help points down: outside simulated grid"
+  },
+  {
+   "setup": "E1_100Wh",
+   "device": "phone+powerbank (active)",
+   "hours": 72,
+   "hp_running": 0.0,
+   "device_running": 0.0886,
+   "fail_level_used": null,
+   "delivery_estimate": null,
+   "note": "more than half of help points down: outside simulated grid"
+  },
+  {
+   "setup": "E1_100Wh",
+   "device": "phone+powerbank (active)",
+   "hours": 168,
+   "hp_running": 0.0,
+   "device_running": 0.0,
+   "fail_level_used": null,
+   "delivery_estimate": null,
+   "note": "more than half of help points down: outside simulated grid"
+  },
+  {
+   "setup": "E1_100Wh",
+   "device": "phone (saver)",
+   "hours": 24,
+   "hp_running": 0.1187,
+   "device_running": 1.0,
+   "fail_level_used": null,
+   "delivery_estimate": null,
+   "note": "more than half of help points down: outside simulated grid"
+  },
+  {
+   "setup": "E1_100Wh",
+   "device": "phone (saver)",
+   "hours": 72,
+   "hp_running": 0.0,
+   "device_running": 0.6981,
+   "fail_level_used": null,
+   "delivery_estimate": null,
+   "note": "more than half of help points down: outside simulated grid"
+  },
+  {
+   "setup": "E1_100Wh",
+   "device": "phone (saver)",
+   "hours": 168,
+   "hp_running": 0.0,
+   "device_running": 0.18,
+   "fail_level_used": null,
+   "delivery_estimate": null,
+   "note": "more than half of help points down: outside simulated grid"
+  },
+  {
+   "setup": "E1_100Wh",
+   "device": "phone+powerbank (saver)",
+   "hours": 24,
+   "hp_running": 0.1187,
+   "device_running": 1.0,
+   "fail_level_used": null,
+   "delivery_estimate": null,
+   "note": "more than half of help points down: outside simulated grid"
+  },
+  {
+   "setup": "E1_100Wh",
+   "device": "phone+powerbank (saver)",
+   "hours": 72,
+   "hp_running": 0.0,
+   "device_running": 1.0,
+   "fail_level_used": null,
+   "delivery_estimate": null,
+   "note": "more than half of help points down: outside simulated grid"
+  },
+  {
+   "setup": "E1_100Wh",
+   "device": "phone+powerbank (saver)",
+   "hours": 168,
+   "hp_running": 0.0,
+   "device_running": 0.8865,
+   "fail_level_used": null,
+   "delivery_estimate": null,
+   "note": "more than half of help points down: outside simulated grid"
+  },
+  {
+   "setup": "E2_1280Wh",
+   "device": "phone (active)",
+   "hours": 24,
+   "hp_running": 0.971,
+   "device_running": 0.107,
+   "fail_level_used": 0.25,
+   "delivery_estimate": 0.104,
+   "delivery_range": [
+    0.104,
+    0.104
+   ]
+  },
+  {
+   "setup": "E2_1280Wh",
+   "device": "phone (active)",
+   "hours": 72,
+   "hp_running": 0.917,
+   "device_running": 0.0,
+   "fail_level_used": 0.25,
+   "delivery_estimate": 0.0,
+   "delivery_range": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "setup": "E2_1280Wh",
+   "device": "phone (active)",
+   "hours": 168,
+   "hp_running": 0.595,
+   "device_running": 0.0,
+   "fail_level_used": 0.5,
+   "delivery_estimate": 0.0,
+   "delivery_range": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "setup": "E2_1280Wh",
+   "device": "phone+powerbank (active)",
+   "hours": 24,
+   "hp_running": 0.971,
+   "device_running": 0.928,
+   "fail_level_used": 0.25,
+   "delivery_estimate": 0.904,
+   "delivery_range": [
+    0.901,
+    0.907
+   ]
+  },
+  {
+   "setup": "E2_1280Wh",
+   "device": "phone+powerbank (active)",
+   "hours": 72,
+   "hp_running": 0.917,
+   "device_running": 0.089,
+   "fail_level_used": 0.25,
+   "delivery_estimate": 0.086,
+   "delivery_range": [
+    0.086,
+    0.087
+   ]
+  },
+  {
+   "setup": "E2_1280Wh",
+   "device": "phone+powerbank (active)",
+   "hours": 168,
+   "hp_running": 0.595,
+   "device_running": 0.0,
+   "fail_level_used": 0.5,
+   "delivery_estimate": 0.0,
+   "delivery_range": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "setup": "E2_1280Wh",
+   "device": "phone (saver)",
+   "hours": 24,
+   "hp_running": 0.971,
+   "device_running": 1.0,
+   "fail_level_used": 0.25,
+   "delivery_estimate": 0.974,
+   "delivery_range": [
+    0.971,
+    0.978
+   ]
+  },
+  {
+   "setup": "E2_1280Wh",
+   "device": "phone (saver)",
+   "hours": 72,
+   "hp_running": 0.917,
+   "device_running": 0.698,
+   "fail_level_used": 0.25,
+   "delivery_estimate": 0.68,
+   "delivery_range": [
+    0.678,
+    0.683
+   ]
+  },
+  {
+   "setup": "E2_1280Wh",
+   "device": "phone (saver)",
+   "hours": 168,
+   "hp_running": 0.595,
+   "device_running": 0.18,
+   "fail_level_used": 0.5,
+   "delivery_estimate": 0.17,
+   "delivery_range": [
+    0.169,
+    0.171
+   ]
+  },
+  {
+   "setup": "E2_1280Wh",
+   "device": "phone+powerbank (saver)",
+   "hours": 24,
+   "hp_running": 0.971,
+   "device_running": 1.0,
+   "fail_level_used": 0.25,
+   "delivery_estimate": 0.974,
+   "delivery_range": [
+    0.971,
+    0.978
+   ]
+  },
+  {
+   "setup": "E2_1280Wh",
+   "device": "phone+powerbank (saver)",
+   "hours": 72,
+   "hp_running": 0.917,
+   "device_running": 1.0,
+   "fail_level_used": 0.25,
+   "delivery_estimate": 0.974,
+   "delivery_range": [
+    0.971,
+    0.978
+   ]
+  },
+  {
+   "setup": "E2_1280Wh",
+   "device": "phone+powerbank (saver)",
+   "hours": 168,
+   "hp_running": 0.595,
+   "device_running": 0.886,
+   "fail_level_used": 0.5,
+   "delivery_estimate": 0.838,
+   "delivery_range": [
+    0.833,
+    0.844
+   ]
+  },
+  {
+   "setup": "E3_1280Wh_solar100W",
+   "device": "phone (active)",
+   "hours": 24,
+   "hp_running": 0.97,
+   "device_running": 0.107,
+   "fail_level_used": 0.25,
+   "delivery_estimate": 0.104,
+   "delivery_range": [
+    0.104,
+    0.104
+   ]
+  },
+  {
+   "setup": "E3_1280Wh_solar100W",
+   "device": "phone (active)",
+   "hours": 72,
+   "hp_running": 0.914,
+   "device_running": 0.0,
+   "fail_level_used": 0.25,
+   "delivery_estimate": 0.0,
+   "delivery_range": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "setup": "E3_1280Wh_solar100W",
+   "device": "phone (active)",
+   "hours": 168,
+   "hp_running": 0.782,
+   "device_running": 0.0,
+   "fail_level_used": 0.25,
+   "delivery_estimate": 0.0,
+   "delivery_range": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "setup": "E3_1280Wh_solar100W",
+   "device": "phone+powerbank (active)",
+   "hours": 24,
+   "hp_running": 0.97,
+   "device_running": 0.928,
+   "fail_level_used": 0.25,
+   "delivery_estimate": 0.904,
+   "delivery_range": [
+    0.901,
+    0.907
+   ]
+  },
+  {
+   "setup": "E3_1280Wh_solar100W",
+   "device": "phone+powerbank (active)",
+   "hours": 72,
+   "hp_running": 0.914,
+   "device_running": 0.089,
+   "fail_level_used": 0.25,
+   "delivery_estimate": 0.086,
+   "delivery_range": [
+    0.086,
+    0.087
+   ]
+  },
+  {
+   "setup": "E3_1280Wh_solar100W",
+   "device": "phone+powerbank (active)",
+   "hours": 168,
+   "hp_running": 0.782,
+   "device_running": 0.0,
+   "fail_level_used": 0.25,
+   "delivery_estimate": 0.0,
+   "delivery_range": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "setup": "E3_1280Wh_solar100W",
+   "device": "phone (saver)",
+   "hours": 24,
+   "hp_running": 0.97,
+   "device_running": 1.0,
+   "fail_level_used": 0.25,
+   "delivery_estimate": 0.974,
+   "delivery_range": [
+    0.971,
+    0.978
+   ]
+  },
+  {
+   "setup": "E3_1280Wh_solar100W",
+   "device": "phone (saver)",
+   "hours": 72,
+   "hp_running": 0.914,
+   "device_running": 0.698,
+   "fail_level_used": 0.25,
+   "delivery_estimate": 0.68,
+   "delivery_range": [
+    0.678,
+    0.683
+   ]
+  },
+  {
+   "setup": "E3_1280Wh_solar100W",
+   "device": "phone (saver)",
+   "hours": 168,
+   "hp_running": 0.782,
+   "device_running": 0.18,
+   "fail_level_used": 0.25,
+   "delivery_estimate": 0.175,
+   "delivery_range": [
+    0.175,
+    0.176
+   ]
+  },
+  {
+   "setup": "E3_1280Wh_solar100W",
+   "device": "phone+powerbank (saver)",
+   "hours": 24,
+   "hp_running": 0.97,
+   "device_running": 1.0,
+   "fail_level_used": 0.25,
+   "delivery_estimate": 0.974,
+   "delivery_range": [
+    0.971,
+    0.978
+   ]
+  },
+  {
+   "setup": "E3_1280Wh_solar100W",
+   "device": "phone+powerbank (saver)",
+   "hours": 72,
+   "hp_running": 0.914,
+   "device_running": 1.0,
+   "fail_level_used": 0.25,
+   "delivery_estimate": 0.974,
+   "delivery_range": [
+    0.971,
+    0.978
+   ]
+  },
+  {
+   "setup": "E3_1280Wh_solar100W",
+   "device": "phone+powerbank (saver)",
+   "hours": 168,
+   "hp_running": 0.782,
+   "device_running": 0.886,
+   "fail_level_used": 0.25,
+   "delivery_estimate": 0.864,
+   "delivery_range": [
+    0.861,
+    0.867
+   ]
+  }
+ ]
+}

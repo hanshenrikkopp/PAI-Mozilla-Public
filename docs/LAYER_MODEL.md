@@ -1,5 +1,5 @@
 # People-first layered research model
-The layers describe the wider research direction. The Fellowship deliverable is a scoped, standalone subset, not the entire infrastructure. Each layer has distinct evidence and dependencies.
+The layers describe the wider research direction. The Fellowship deliverable is a scoped, standalone research prototype, not the entire infrastructure; see [FELLOWSHIP_SCOPE.md](FELLOWSHIP_SCOPE.md) for how it covers the four areas named in the letter of intent. Each layer has distinct evidence and dependencies.
 
 | Layer | Individual and public benefit | Proposed Fellowship work | Outside the 12-month promise |
 |---|---|---|---|

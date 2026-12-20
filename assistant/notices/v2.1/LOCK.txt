@@ -1,0 +1,7 @@
+P-016 set version v2.1 lock. Written 2026-12-20T15:19:59Z (G03). Corrects the 4 gold-label defects T012, T024,
+T060, T072 (scam variant of F12: text prints the amount without øre, gold now matches). All other notices and the
+development set are byte-identical to v2 (development is not duplicated here: use ../v2/development_da.json).
+Parallel score (rules): S0 58/160 on both; S1 and S4r 112 (v2) -> 116 (v2.1); misleading unchanged.
+Regenerate: python assistant/eval2/generate_notices.py --out <dir>  (test_da.json)
+c6ba9f43e179681e58567b508b2762e7f69fd8013ec69ffd3a84082442d94a87  test_da.json
+5a6d875de36ee84b2b03d1ff80b2b3563032ca1f51e045db53af5045bc74d49e  ../../eval2/generate_notices.py
