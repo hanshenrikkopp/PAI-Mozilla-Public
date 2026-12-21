@@ -41,3 +41,5 @@ This is a model. Its results are not range figures for real radios and are not e
 | `SHA256SUMS` | Hashes of the three data files |
 
 Reproduce: `git checkout bbbcbff && python connect/sim/run_p017.py /tmp/p017_check --workers 4`, then compare `SHA256SUMS` (runs.jsonl differs only in `run_time_s`).
+
+**Erratum, 21 December 2026.** "Local branch only, not pushed" was true when this record was written. The run was published on `main` with PR #36 on 20 December 2026. The record above is otherwise unchanged.
