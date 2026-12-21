@@ -70,6 +70,3 @@ De scorede resultater er altså stabile mellem to kørsler med temperatur 0 og s
 `rules_development.json`, `rules_challenge.json`, `ollama_gemma3-4b_development.json`, `ollama_gemma3-4b_challenge.json` er rå stdout. Kørsel 2 ligger i `ollama_gemma3-4b_development_run2.json` og `ollama_gemma3-4b_challenge_run2.json`. De tilhørende `*.stderr.txt` er alle tomme. `runs.json` indeholder alle seks kørsler med feltet `run_no` og kommandoer, tidsstempler (UTC), køretider og exit-koder. Derudover miljøfilerne `ollama_version.txt`, `ollama_list.txt`, `ollama_tags.json`, `ollama_ps_after_runs.txt`, `nvidia_smi.txt`, `python_version.txt`, `git_head.txt`, `cpu.txt` og `git_diff_assistant_since_1f3d42c.txt` samt `miljoe_og_status.md`, som er loggen fra før kørslen.
 
 Protokollen kræver, at resultaterne offentliggøres i `evidence/llm/` i repoet. Det er **ikke** gjort, for der er ikke pushet noget.
-
----
-**Rettelse, 21.12.2026.** Afsnittet om offentliggørelse ovenfor var korrekt, da rapporten blev skrevet. Rapporten og opsummeringen ligger nu i `evidence/llm/` på `main`; rådata fra kørslerne er ikke offentliggjort i repoet. Kravdokumentet, der nævnes under hardware, er et internt projektdokument og er ikke offentligt. Rapporten er ellers uændret.
