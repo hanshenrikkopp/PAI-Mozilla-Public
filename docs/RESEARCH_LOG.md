@@ -149,3 +149,8 @@ Work done on local branches by an AI assistant (Claude) at the project lead's re
 - All test sets and the rules baseline were written by the same party (the project lead working with an AI assistant). No set is independent.
 - All tests are internal; no external review has taken place.
 - See [AI_USE.md](AI_USE.md) for how AI tools were used.
+
+## 20 December 2026 (evening): PR #36 merged
+
+- **[done]** PR #36 merged into `main` (`902dd82`): former PRs #29–#34, P-016 to P-020, identity proof of concept, compute budget, CI fixes, notice sets v3.1 and v2.1. v3.1 (P-019) replaces the realistic-looking account and phone numbers of v3 with zeros; this sanitization left every score identical. v2.1 (P-016) is a separate correction of four gold labels (T012, T024, T060, T072), not a sanitization: it changes the fully correct count of S1 and S4r from 112 to 116 of 160, with no change in misleading instructions. The registered P-016 result on the locked set v2 stays 112. All 12 CI jobs green. PRs #29–#34 closed as included.
+- **[open]** PR #35 (P-014) stays a draft: data licence, the "lower bound" wording, the date and the interval method must be settled first.

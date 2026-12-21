@@ -91,3 +91,13 @@ Fairness also has a technical side. In an agent-based model of 500 phones, plain
 All DOIs were resolved against Crossref or DataCite on 19 December 2026; none carried a retraction or correction notice. Retraction status could not be checked for the three DataCite records (two arXiv preprints and the TESLA report).
 
 Coverage: the university portals in the source register were not searched one by one; their work is reached through Crossref, OpenAlex and arXiv, which index most of it. Paywalled papers marked "not read in full" are cited only for what their records and abstracts state, and no conclusion above rests on them alone. Full texts were read through a fetch tool's account of each paper, so an exact number should be checked against the paper before it is reused.
+
+## Erratum, 21 December 2026 (protocol numbers in "Ideas to test")
+The "Possible protocol" column above was written before the protocol register existed, and its numbers are not valid. The text above is kept as written. Correct status, per [the protocol register](../protocols/REGISTER.md):
+- **P-006** is reserved for 434 MHz channels and MeshCore-style roles and has no file. The relay-tuning and business-receiver ideas have no protocol number yet.
+- **P-007** is the signed capsule as a QR code, not adaptive SF. Adaptive spreading factor was registered as [P-009](../protocols/P-009_adaptive_spreading_factor.md).
+- **P-008** is the capsule over sound, not TESLA-style trust. The TESLA idea has no protocol number yet.
+
+Each idea gets the next free number only when its protocol file is committed.
+
+**Search record.** The protocol lists the starting search strings and the inclusion criteria. No log of the queries as run, their hit counts, or the screening and exclusion counts was kept, and none is reconstructed here. The reference-status section records that all DOIs were resolved against Crossref or DataCite. LR-001 is therefore a scoping overview, not a systematic review; a later review should keep a PRISMA-ScR-style search and screening log.
