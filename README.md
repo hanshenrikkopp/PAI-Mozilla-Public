@@ -37,7 +37,7 @@ python tools/reproduce_assistant.py      # re-runs the notice-assistant evaluati
 python tools/check_tables.py             # recomputes the published simulation tables from the raw runs (seconds)
 ```
 
-The tests run automatically on Linux, macOS and Windows on every change (see the badge above). The demo prints a synthetic practice notice and two route states. "Route available" and "delivered" are deliberately kept as different states.
+The tests run automatically on Linux, macOS and Windows on every change (see the badge above). [docs/CHECKS.md](docs/CHECKS.md) lists what they show and what still needs people, measurements or external review. The demo prints a synthetic practice notice and two route states. "Route available" and "delivered" are deliberately kept as different states.
 
 ## How the numbers in our application map to this repository
 

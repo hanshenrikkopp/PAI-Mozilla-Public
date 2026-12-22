@@ -6,7 +6,7 @@ Runs the rule systems only (P-016: S0, S1, S4r on the locked v2 test set; P-019:
 locked v3 test set). Systems that need a local language model (S2, S3, S3b, S4m) are not run; they are
 pending in the evidence too. Every output file must be identical to the published one (line endings
 normalised, so that the check also holds on Windows), except environment.json (Python version, platform
-and times), which is not compared.
+and times), which is not compared. A published file that is no longer produced is a mismatch too.
 
 Standard library only. Takes a few seconds. Exit code 0 means everything matched.
 """
@@ -29,6 +29,10 @@ RUNS = [
 ]
 
 
+# Published files that the rule runs do not write: run information and a later, separate analysis.
+NOT_PRODUCED = {"environment.json", "posthoc_injection_counterfactual.json"}
+
+
 def norm(data: bytes) -> bytes:
     return data.replace(b"\r\n", b"\n")
 
@@ -42,6 +46,9 @@ def main() -> int:
                            stdout=subprocess.DEVNULL, env={**os.environ, "PYTHONIOENCODING": "utf-8"})
             new = Path(tmp)
             names = sorted(p.name for p in new.iterdir() if p.name != "environment.json")
+            for fname in sorted({p.name for p in published.iterdir()} - NOT_PRODUCED - set(names)):
+                ok = False
+                print(f"{name}: {evidence}/{fname} was NOT PRODUCED")
             for fname in names:
                 ref = published / fname
                 same = ref.exists() and norm(ref.read_bytes()) == norm((new / fname).read_bytes())
