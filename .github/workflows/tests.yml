@@ -8,6 +8,12 @@ on:
 permissions:
   contents: read
 
+# bash on every system: GitHub starts it with -e, so a failing command stops the step. The Windows default (pwsh)
+# reports only the exit code of the last command and can hide an earlier failure in a multi-line step.
+defaults:
+  run:
+    shell: bash
+
 jobs:
   test:
     strategy:
@@ -87,6 +93,8 @@ jobs:
       - name: Re-run P-002, P-004 and P-005 samples and P-003 in full against the published evidence
         if: matrix.os == 'ubuntu-latest' && matrix.python-version == '3.13'
         run: python tools/reproduce_connect.py
+      - name: Recompute the published simulation tables from the raw runs (no project code)
+        run: python tools/check_tables.py --self-test
       - name: Reproduce simulator results (55 tests)
         run: python tools/reproduce_simulator.py
       - name: Check published hashes

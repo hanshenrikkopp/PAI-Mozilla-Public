@@ -34,6 +34,7 @@ python tools/reproduce_simulator.py
 python assistant/explain.py --example N06
 python tools/reproduce_connect.py        # re-runs samples of the PAI Connect experiments (about 2 minutes)
 python tools/reproduce_assistant.py      # re-runs the notice-assistant evaluations P-016 and P-019 (seconds)
+python tools/check_tables.py             # recomputes the published simulation tables from the raw runs (seconds)
 ```
 
 The tests run automatically on Linux, macOS and Windows on every change (see the badge above). The demo prints a synthetic practice notice and two route states. "Route available" and "delivered" are deliberately kept as different states.
