@@ -8,6 +8,12 @@ on:
 permissions:
   contents: read
 
+# bash on every system: GitHub starts it with -e, so a failing command stops the step. The Windows default (pwsh)
+# reports only the exit code of the last command and can hide an earlier failure in a multi-line step.
+defaults:
+  run:
+    shell: bash
+
 jobs:
   test:
     strategy:
@@ -21,6 +27,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
+      # Proof on this system, not only in the documentation: the step below must be recorded as failed.
+      # It is shown as a failed step with an annotation in every job; that is the intended result.
+      - name: Planted failure (expected to fail, does not stop the job)
+        id: planted
+        continue-on-error: true
+        run: |
+          python -c "raise SystemExit(3)"
+          python -c "print('a later command that succeeds')"
+      - name: Require that the planted failure was noticed
+        run: test "${{ steps.planted.outcome }}" = "failure"
       - name: Run demonstrator tests
         run: python -m unittest discover -s demo -v
       - name: Run demonstrator
@@ -45,7 +61,8 @@ jobs:
       - name: PAI Connect capsule over sound (P-008 section 5 checks, pinned libraries and ffmpeg)
         if: matrix.os == 'ubuntu-latest' && matrix.python-version == '3.13'
         run: |
-          sudo apt-get update && sudo apt-get install -y ffmpeg
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
           python -m pip install -r connect/sound/requirements-p008.txt
           python -m unittest discover -s connect/sound -v
       - name: PAI Connect radio-channel simulation checks (P-002 section 7)
@@ -87,6 +104,10 @@ jobs:
       - name: Re-run P-002, P-004 and P-005 samples and P-003 in full against the published evidence
         if: matrix.os == 'ubuntu-latest' && matrix.python-version == '3.13'
         run: python tools/reproduce_connect.py
+      - name: Recompute the published simulation tables from the raw runs (no project code)
+        run: python tools/check_tables.py --self-test
+      - name: Require that the CI commands fail on a damaged copy of the repository
+        run: python tools/check_exit_codes.py
       - name: Reproduce simulator results (55 tests)
         run: python tools/reproduce_simulator.py
       - name: Check published hashes

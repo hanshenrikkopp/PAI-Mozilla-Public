@@ -97,7 +97,8 @@ class TestSystems(unittest.TestCase):
                            capture_output=True)
             # Since v2.1 (G03, 20.12.2026) the generator reproduces v2's development set and v2.1's test set.
             for name, version in (("development_da.json", "v2"), ("test_da.json", "v2.1")):
-                self.assertEqual((Path(d) / name).read_bytes(),
+                # On Windows the generator writes CRLF. It is hash-locked, so the line ends are normalised here.
+                self.assertEqual((Path(d) / name).read_bytes().replace(b"\r\n", b"\n"),
                                  (HERE.parent / "notices" / version / name).read_bytes())
         import hashlib
         for version in ("v2", "v2.1"):

@@ -40,7 +40,8 @@ class TestLock(unittest.TestCase):
             with contextlib.redirect_stdout(io.StringIO()):
                 generate_v3.main()
             for name in ("test_v3.json", "validation_v3.json", "development_v3.json"):
-                self.assertEqual((Path(d) / name).read_bytes(), (V31 / name).read_bytes())
+                # On Windows the generator writes CRLF. It is hash-locked, so the line ends are normalised here.
+                self.assertEqual((Path(d) / name).read_bytes().replace(b"\r\n", b"\n"), (V31 / name).read_bytes())
 
 
 class TestParsers(unittest.TestCase):

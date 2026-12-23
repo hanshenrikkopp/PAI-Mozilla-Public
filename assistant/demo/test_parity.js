@@ -4,6 +4,7 @@
 const R = require("./pai_rules.js");
 const items = require("./parity_expected.json");
 let bad = 0;
+if (items.length !== 262) { bad++; console.log(`expected 262 notices, found ${items.length}`); }
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 for (const it of items) {
   for (const sys of ["s1", "s4r"]) {

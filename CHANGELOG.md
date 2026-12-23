@@ -22,6 +22,11 @@
 - Protocols P-017 (several help points and equity) and P-020 (shared channel, failed and false help points, duration), run 1 each.
 - Exploratory offline identity proof of concept and a compute budget model for the local-AI programme.
 - `tools/reproduce_assistant.py`, `cryptography` pinned for the identity PoC, byte-exact notice sets on Windows, and new CI steps; data statement corrected.
+- `tools/check_tables.py`: recomputes 25 of the 33 published result tables of nine experiments from the raw runs without project code, and requires the published numbers of runs, configurations, tables, rows and values. The self-test removes every table and one row of every table in turn; also in CI.
+- `tools/check_exit_codes.py` and a planted failure in CI: the CI commands must fail on a damaged copy of the repository.
+- `tools/reproduce_assistant.py` now also fails when a published file is no longer produced, and the JavaScript parity test when notices are missing.
+- [docs/CHECKS.md](docs/CHECKS.md): which checks are automatic and what still needs people, measurements or external review.
+- CI steps use bash on all systems, so a failing command in a multi-line step can no longer be hidden on Windows. Two notice-set tests now pass on Windows (line ends only; locked files unchanged).
 
 ## 0.3 (19 December 2026)
 - Open licences: Apache-2.0 for code, CC BY 4.0 for documentation.
