@@ -23,6 +23,15 @@ PAI is an independent research initiative from Denmark. It asks one question: ca
 
 This is a research preview. It is not a product, not an emergency tool and not an independently validated system. It complements official warning systems and emergency services and does not replace them.
 
+## Research integrity
+
+> **Trust must be the result of critical verification — never a prerequisite for it.**
+> Tillid skal være resultatet af kritisk efterprøvning – aldrig en forudsætning for den.
+
+PAI measures its research against the Danish Code of Conduct for Research Integrity (2026), the ERA Living Guidelines on generative AI in research (October 2026), and NASA's standard and handbook for models and simulations (7009B). PAI uses them voluntarily. It is not certified, approved by or affiliated with any of the organisations behind them, and does not claim full compliance. No result has been independently validated.
+
+[RESEARCH_STANDARDS.md](RESEARCH_STANDARDS.md) lists the versions, what PAI does today, what is missing, and the check that closes every piece of work.
+
 ## Try it in two minutes
 
 Requires Python 3.10 or newer and nothing else. From the repository root:
