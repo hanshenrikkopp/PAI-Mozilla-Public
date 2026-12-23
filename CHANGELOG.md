@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- [RESEARCH_STANDARDS.md](RESEARCH_STANDARDS.md) and a README section on research integrity: the external sources PAI measures itself against, with versions and checksums, what is missing, and a closing check for every change. No result, data or code changes.
 - PAI Connect step S1: compact signed capsule format version 1 (`connect/capsule/`), reference primitives in plain Python checked against published test vectors and pyca/cryptography, 26 tests, capsule test vectors, and a CI step.
 - PAI Connect step S2: pre-registered protocol P-002, a deterministic LoRa channel simulator with the six required checks, and run 1 (1,680 runs) with published results; CI re-runs a sample.
 - PAI Connect step S3: pre-registered protocol P-003, role certificates (120 bytes) and revocations (81 bytes), a verifier, and run 1 on 600 generated messages.
