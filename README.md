@@ -30,7 +30,7 @@ This is a research preview. It is not a product, not an emergency tool and not a
 
 PAI measures its research against the Danish Code of Conduct for Research Integrity (2026), the ERA Living Guidelines on generative AI in research (October 2026), and NASA's standard and handbook for models and simulations (7009B). PAI uses them voluntarily. It is not certified, approved by or affiliated with any of the organisations behind them, and does not claim full compliance. No result has been independently validated.
 
-[RESEARCH_STANDARDS.md](RESEARCH_STANDARDS.md) lists the versions, what PAI does today, what is missing, and the check that closes every piece of work.
+[RESEARCH_STANDARDS.md](RESEARCH_STANDARDS.md) lists the versions, what PAI does today, what is missing, and the closing check that every change gets.
 
 ## Try it in two minutes
 

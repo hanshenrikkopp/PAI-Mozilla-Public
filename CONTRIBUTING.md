@@ -13,7 +13,7 @@ Thank you for your interest. PAI is an early research preview, so the most usefu
 - Use synthetic data only. Never submit real personal data, real messages, credentials or real emergency information.
 - Do not overstate results. Passing tests show that a model behaves as specified, nothing more.
 - Report negative and blocked results; they are part of the research record.
-- Research work ends with the closing check in [RESEARCH_STANDARDS.md](RESEARCH_STANDARDS.md#5-closing-check). Small fixes do not need it.
+- Every change ends with a written closing check, sized to what the change can affect. For a small fix, one line is enough. See [RESEARCH_STANDARDS.md](RESEARCH_STANDARDS.md#5-closing-check).
 - Be kind and constructive. See the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## Making a change

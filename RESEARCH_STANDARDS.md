@@ -1,6 +1,6 @@
 # Research standards and scientific integrity
 
-Version 1.0, 23 December 2026. The same page is kept in PAI-Mozilla-Public, PAI-Research (in Danish) and PAI-Mozilla-Fellowship.
+Version 1.1, 23 December 2026. The same page is kept in PAI-Mozilla-Public, PAI-Research (in Danish) and PAI-Mozilla-Fellowship.
 
 > **Trust must be the result of critical verification — never a prerequisite for it.**
 > Tillid skal være resultatet af kritisk efterprøvning – aldrig en forudsætning for den.
@@ -47,7 +47,7 @@ Notes on versions:
 
 A text in PAI that refers to a source must say which of these it means:
 
-1. **Requirement in a standard:** the numbered "shall" statements in NASA-STD-7009B, written as M&S 17, for example.
+1. **Requirement in a standard:** the numbered "shall" statements in NASA-STD-7009B, written as M&S 17, for example. Revision B has 43 of them. PAI assesses each one separately in its register.
 2. **Recommendation or guidance:** DK-2026, EU-2026, NASA-HDBK-7009B and the "should" statements in NASA-STD-7009B.
 3. **PAI rule:** PAI's own requirement. It must never be presented as coming from an external source.
 
@@ -66,7 +66,15 @@ Laws, such as data protection rules, stand above all three.
 
 ## 5. Closing check
 
-This is a PAI rule. A piece of work is finished only when these six points are answered in writing. "Not done" is a valid answer. An empty field is not.
+This is a PAI rule. **Every change gets a closing check, and every check is written down.** There are no exceptions. The size of the check follows what the change can affect:
+
+| Change | Closing check | Written in |
+|---|---|---|
+| **Small:** spelling, layout or a link. No claim, number, method, source or conclusion is affected | One line: what was changed, and that none of the six points is affected | Commit message or pull request |
+| **Ordinary:** text or code that can affect a claim, a number or the description of a method | The points that are affected are answered. The others are marked "not affected" | Pull request |
+| **Major:** new or changed results, methods, data, sources or public claims, and the end of every work order | All six points are answered in full | Pull request or final report |
+
+If in doubt, use the larger check. "Not done" is a valid answer. An empty field is not.
 
 1. **Versions:** are the sources used still the current ones? Open the publisher's page, and compare version, date and checksum with section 2.
 2. **Requirements:** which sources apply to this work, and where is the evidence?
@@ -79,4 +87,4 @@ This is a PAI rule. A piece of work is finished only when these six points are a
 
 PAI's register of standards is kept in PAI-Research, which is private. A new version of a source is entered there first, and the table in section 2 is then copied unchanged to all three repositories. Earlier versions stay in the Git history. A new version of a standard does not change earlier results.
 
-Other sources used in PAI, such as the European Code of Conduct (ALLEA, 2023), the ACM SIGSOFT Empirical Standards, PRISMA-ScR, FAIR and WCAG 2.2, were not checked again for this version.
+Other sources used in PAI, such as the European Code of Conduct (ALLEA, 2023), the ACM SIGSOFT Empirical Standards, PRISMA-ScR, FAIR and WCAG 2.2, were not checked again for this version. They are registered for a later systematic check of version and relevance.
