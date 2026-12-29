@@ -9,6 +9,10 @@ PAI is an independent research initiative from Denmark. It asks one question: ca
 
 **Reviewing this project? Start with the [five-minute reviewer tour](docs/REVIEWER_TOUR.md)** and the one-page [research dashboard](docs/RESEARCH_DASHBOARD.md). · [Latest quality report](docs/QA_REPORT_2026-12-19.md) · [Kort resumé på letlæst dansk](docs/RESUME_DA.md)
 
+## Research checkpoint — 29 December 2026
+
+The published work remains an early research preview. The current public evidence and results are unchanged. Work continues on methodological verification, reproducibility and prototype planning. Results from internal research will be admitted to the public repository only after evidence, scope and rights checks. No independent expert review, physical radio validation or study with people is documented.
+
 ## What exists today, and what does not
 
 | Area | In this repository today | Not yet done |
@@ -22,6 +26,15 @@ PAI is an independent research initiative from Denmark. It asks one question: ca
 | Independent review | Nothing yet. All tests are internal, and most code, tests and reviews were written with AI assistants ([AI use](docs/AI_USE.md)) | Independent reproduction and review |
 
 This is a research preview. It is not a product, not an emergency tool and not an independently validated system. It complements official warning systems and emergency services and does not replace them.
+
+## Research integrity
+
+> **Trust must be the result of critical verification — never a prerequisite for it.**
+> Tillid skal være resultatet af kritisk efterprøvning – aldrig en forudsætning for den.
+
+PAI measures its research against the Danish Code of Conduct for Research Integrity (2026), the ERA Living Guidelines on generative AI in research (October 2026), and NASA's standard and handbook for models and simulations (7009B). PAI uses them voluntarily. It is not certified, approved by or affiliated with any of the organisations behind them, and does not claim full compliance. No result has been independently validated.
+
+[RESEARCH_STANDARDS.md](RESEARCH_STANDARDS.md) lists the versions, what PAI does today, what is missing, and the closing check that every change gets.
 
 ## Try it in two minutes
 
