@@ -9,6 +9,10 @@ PAI is an independent research initiative from Denmark. It asks one question: ca
 
 **Reviewing this project? Start with the [five-minute reviewer tour](docs/REVIEWER_TOUR.md)** and the one-page [research dashboard](docs/RESEARCH_DASHBOARD.md). · [Latest quality report](docs/QA_REPORT_2026-12-19.md) · [Kort resumé på letlæst dansk](docs/RESUME_DA.md)
 
+## Research checkpoint — 29 December 2026
+
+The published work remains an early research preview. The current public evidence and results are unchanged. Work continues on methodological verification, reproducibility and prototype planning. Results from internal research will be admitted to the public repository only after evidence, scope and rights checks. No independent expert review, physical radio validation or study with people is documented.
+
 ## What exists today, and what does not
 
 | Area | In this repository today | Not yet done |
