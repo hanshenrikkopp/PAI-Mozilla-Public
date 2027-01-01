@@ -9,6 +9,20 @@ PAI is an independent research initiative from Denmark. It asks one question: ca
 
 **Reviewing this project? Start with the [five-minute reviewer tour](docs/REVIEWER_TOUR.md)** and the one-page [research dashboard](docs/RESEARCH_DASHBOARD.md). · [Latest quality report](docs/QA_REPORT_2026-12-19.md) · [Kort resumé på letlæst dansk](docs/RESUME_DA.md)
 
+## Research checkpoint — 1 January 2027
+
+PAI is developing a personal digital safety and preparedness approach for everyday life and disrupted connectivity. The research priorities remain digital self-determination, universal accessibility and privacy: help people understand important information, make their own decisions and stay in contact where a working communication path is available. AI supports rather than replaces human judgment or authenticates information by itself.
+
+Three complementary questions guide the next stage:
+
+- Can accessible, local-first assistance help people identify uncertainty and take appropriate next steps, with or without internet access?
+- Can bounded safety checks, explicit human control and carefully evaluated adaptation support that assistance without introducing unacceptable new risks?
+- Can alternative communication paths preserve contact during disruptions using existing equipment where feasible, with a clear distinction between transmission, technical receipt and a human response?
+
+The existing public notice-assistant and simulated communication results remain the evidence base for this repository. Further internal development tests have identified both promising directions and unresolved safety limitations. They are not independent validation or evidence of readiness for real personal data, an emergency deployment or physical network coverage. Future work will compare simple deterministic baselines with local AI, test failure and recovery, and evaluate accessibility and outcomes with affected communities when ethical and feasible. No new experimental data, implementation details or private project materials are released in this checkpoint.
+
+Related work includes [CaMeL (2025)](https://arxiv.org/abs/2503.18813) on agent security, [AgentDojo (2024)](https://arxiv.org/abs/2406.13352) on adversarial evaluation, and [Briar](https://www.briarproject.org/how-it-works/) on decentralised communication. These demonstrate that individual research directions have precedents; PAI makes no claim to being the first or to having proven superiority.
+
 ## Research checkpoint — 29 December 2026
 
 The published work remains an early research preview. The current public evidence and results are unchanged. Work continues on methodological verification, reproducibility and prototype planning. Results from internal research will be admitted to the public repository only after evidence, scope and rights checks. No independent expert review, physical radio validation or study with people is documented.
